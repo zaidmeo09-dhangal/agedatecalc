@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-23
+last_modified_at: 2026-11-29
 meta_title: "Days From Today Calculator: Add or Subtract Days"
 description: Find the date 90, 60, 30 or any number of days from today, or count back. Add days, weeks, months or years. Free, no sign-up.
 permalink: /days-from-today-calculator/
@@ -34,7 +34,7 @@ schema: |
             "name": "How do I calculate 30 days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pick today as the start date, enter 30, choose days, and pick from now. 30 days from November 22, 2026 is Tuesday, December 22, 2026. The same steps work for any number: change 30 to 7, 15, 60, or 90 and the result updates."
+              "text": "Pick today as the start date, enter 30, choose days, and pick from now. For example, 30 days after Monday, January 5, 2026 is Wednesday, February 4, 2026. The same steps work for any number: change 30 to 7, 15, 60, or 90 and the result updates."
             }
           },
           {
@@ -42,7 +42,7 @@ schema: |
             "name": "What date is 2 weeks from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2 weeks from today is 14 days after today. Counted from Sunday, November 22, 2026, 2 weeks from today is Sunday, December 6, 2026. Use the 2 weeks from today quick pick above, or enter 14 days from now."
+              "text": "2 weeks from today is 14 days after today. For example, 2 weeks after Monday, January 5, 2026 is Monday, January 19, 2026. Use the 2 weeks from today quick pick above, or enter 14 days from now."
             }
           },
           {
@@ -58,7 +58,7 @@ schema: |
             "name": "Can I subtract days to find a past date?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Choose ago as the direction and the calculator counts back. 30 days ago from November 22, 2026 is Friday, October 23, 2026, and 120 days ago is Saturday, July 25, 2026. Weeks, months, and years work the same way in ago mode."
+              "text": "Yes. Choose ago as the direction and the calculator counts back. For example, 30 days before Monday, January 5, 2026 is Saturday, December 6, 2025, and 120 days before is Sunday, September 7, 2025. Weeks, months, and years work the same way in ago mode."
             }
           },
           {
@@ -66,7 +66,7 @@ schema: |
             "name": "What is 100 days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Counted from Sunday, November 22, 2026, 100 days from today is Tuesday, March 2, 2027. That is 14 weeks and 2 days from today."
+              "text": "Use the calculator above for the live answer from today. For example, 100 days after Monday, January 5, 2026 is Wednesday, April 15, 2026. That is 14 weeks and 2 days from the start date."
             }
           },
           {
@@ -74,7 +74,7 @@ schema: |
             "name": "What is 365 days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Counted from Sunday, November 22, 2026, 365 days from today is Monday, November 22, 2027. That is 52 weeks and 1 day, and the weekday moves forward by one because 2027 is not a leap year."
+              "text": "Use the calculator above for the live answer from today. For example, 365 days after Monday, January 5, 2026 is Tuesday, January 5, 2027. That is 52 weeks and 1 day, and the weekday moves forward by one because 2027 is not a leap year."
             }
           },
           {
@@ -82,7 +82,7 @@ schema: |
             "name": "What is 90 days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Counted from Sunday, November 22, 2026, 90 days from today is Saturday, February 20, 2027. That is 12 weeks and 6 days, about three months."
+              "text": "Use the calculator above for the live answer from today, or see the dedicated 90 days from today page for the full breakdown. For example, 90 days after Monday, January 5, 2026 is Sunday, April 5, 2026. That is 12 weeks and 6 days, about three months."
             }
           },
           {
@@ -90,7 +90,7 @@ schema: |
             "name": "What is 60 days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Counted from Sunday, November 22, 2026, 60 days from today is Thursday, January 21, 2027. That is 8 weeks and 4 days, about two months."
+              "text": "Use the calculator above for the live answer from today. For example, 60 days after Monday, January 5, 2026 is Friday, March 6, 2026. That is 8 weeks and 4 days, about two months."
             }
           },
           {
@@ -98,7 +98,7 @@ schema: |
             "name": "What is 180 days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Counted from Sunday, November 22, 2026, 180 days from today is Friday, May 21, 2027. That is 25 weeks and 5 days, about six months."
+              "text": "Use the calculator above for the live answer from today, or see the dedicated 180 days from today page. For example, 180 days after Monday, January 5, 2026 is Saturday, July 4, 2026. That is 25 weeks and 5 days, about six months."
             }
           },
           {
@@ -106,7 +106,7 @@ schema: |
             "name": "What is 7 days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Counted from Sunday, November 22, 2026, 7 days from today is Sunday, November 29, 2026. That is exactly 1 week."
+              "text": "Use the calculator above for the live answer from today. For example, 7 days after Monday, January 5, 2026 is Monday, January 12, 2026. That is exactly 1 week."
             }
           },
           {
@@ -114,7 +114,7 @@ schema: |
             "name": "What is 10 business days from today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Counted from Sunday, November 22, 2026, 10 business days from today is Monday, December 7, 2026. Thanksgiving, November 26, is a federal holiday, so it does not count. Count workdays only with the Business Days Calculator."
+              "text": "This calculator counts calendar days, not business days, so use the Business Days Calculator for workdays only. For example, counted from Sunday, November 22, 2026, 10 business days is Monday, December 7, 2026, because Thanksgiving, November 26, is a federal holiday and does not count."
             }
           },
           {
@@ -123,6 +123,14 @@ schema: |
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Pick any start date in the calculator above and add 120 days. For example, 120 days from November 22, 2026 is Monday, March 22, 2027."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "If my 90-day probation starts on a Friday and the 90th day lands on a weekend, does the deadline move to Monday?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, not by itself. This calculator counts calendar days, so weekends count and the 90th day stays on the weekend date. If your contract or employer counts only workdays, or moves a weekend deadline to Monday, use the Business Days Calculator and check the contract wording first."
             }
           }
         ]
@@ -144,6 +152,7 @@ related_posts:
     </nav>
     <h1>Days From Today <span class="accent">Calculator</span></h1>
     <p class="lead">Add or subtract days, weeks, months, or years from any date. Find what date is 90 days from today, 60 days from today, 30 days from today, or 2 weeks from today, in one click.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="dft-start">Start date</label>
@@ -223,35 +232,29 @@ Pick a start date, enter a number, choose a unit, and pick a direction. From now
 - **Months:** calendar months, with the day clamped to the last day of the target month when the month is shorter. 4 months from October 31 is February 28, not March 3.
 - **Years:** 12 calendar months at a time. February 29, 2028 plus 1 year is February 28, 2029, because 2029 is not a leap year.
 
-## Worked examples from today
+## Worked example: add days to a fixed date
 
-Counted from Sunday, November 22, 2026:
+Start from Monday, January 5, 2026, and add 30 days, step by step:
+
+1. January has 31 days, so 26 days after January 5 is January 31 (January 5 + 26 = January 31).
+2. 4 days are left (30 - 26 = 4), so count 4 days into February: February 4.
+3. The answer is Wednesday, February 4, 2026.
+
+The same steps work for any count from the same start date:
 
 | Question | Answer |
 |---|---|
-| 7 days from today | Sunday, November 29, 2026 |
-| 15 days from today | Monday, December 7, 2026 |
-| 2 weeks from today | Sunday, December 6, 2026 |
-| 35 days from today | Sunday, December 27, 2026 |
-| 25 days from today | Thursday, December 17, 2026 |
-| 22 days from today | Monday, December 14, 2026 |
-| 28 days from today | Sunday, December 20, 2026 |
-| 29 days from today | Monday, December 21, 2026 |
-| 11 days from today | Thursday, December 3, 2026 |
-| 17 days from today | Wednesday, December 9, 2026 |
-| 6 days from today | Saturday, November 28, 2026 |
-| 4 months from today | Monday, March 22, 2027 |
-| 30 days ago from today | Friday, October 23, 2026 |
-| 60 days before today | Wednesday, September 23, 2026 |
-| 120 days ago | Saturday, July 25, 2026 |
-| 100 days back from today | Friday, August 14, 2026 |
-| 33 months ago from today | Thursday, February 22, 2024 |
+| 7 days after January 5, 2026 | Monday, January 12, 2026 |
+| 2 weeks after January 5, 2026 | Monday, January 19, 2026 |
+| 90 days after January 5, 2026 | Sunday, April 5, 2026 |
+
+For the live answer from today, use the calculator above or tap a quick pick. The counts people search for most, 90, 120 and 180 days, each have a dedicated page: [90 days from today]({{ '/blog/90-days-from-today/' | relative_url }}), [120 days from today]({{ '/blog/120-days-from-today/' | relative_url }}) and [180 days from today]({{ '/blog/180-days-from-today/' | relative_url }}).
 
 ## Month ends and leap years
 
 Adding months is the only case where the answer needs a rule. Months have different lengths, so adding months to the 31st can land on a date that does not exist. This calculator clamps to the last day of the target month: 4 months from October 31, 2026 is February 28, 2027, and January 31 plus 1 month is February 28 in a common year, or February 29 in a leap year.
 
-Leap years work the same way. February 29, 2028 plus 1 year is February 28, 2029, because 2029 has no February 29. Adding 4 years from February 29, 2028 lands exactly on February 29, 2032. Not sure if a year is a leap year? Check it with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}).
+Leap years work the same way. February 29, 2028 plus 1 year is February 28, 2029, because 2029 has no February 29. Adding 4 years from February 29, 2028 lands exactly on February 29, 2032. Not sure if a year is a leap year? Check it with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}). The next leap year is 2028; see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full list from 2024 to 2032.
 
 ## Where "days from today" gets used
 
@@ -259,71 +262,26 @@ Leap years work the same way. February 29, 2028 plus 1 year is February 28, 2029
 - **Travel:** a 14-day trip starting today ends 2 weeks from today. Count back from a return flight the same way.
 - **Trials and subscriptions:** a 30-day free trial started today ends 30 days from today. Set the reminder a few days earlier.
 - **Payroll and notice periods:** a 60-day notice or a 90-day probation period lands on a fixed date. Ago mode answers "what date was 60 days before today?" for backdated paperwork.
-- **Business days:** Counted from Sunday, November 22, 2026, 10 business days from today was Monday, December 7, 2026. Thanksgiving, November 26, is a federal holiday, so it does not count. Count workdays only with the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
+- **Business days:** For example, counted from Sunday, November 22, 2026, 10 business days is Monday, December 7, 2026. Thanksgiving, November 26, is a federal holiday, so it does not count. Count workdays only with the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
 - **Anniversaries and milestones:** 100 days back from today or 33 months ago from today are the round numbers people search for when marking a start date.
 
 To measure the gap between two fixed dates instead of counting from today, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}). To count only workdays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}). Counting down to that date instead? Start a live countdown with the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}). If the two points include clock times and you need the span in hours and minutes, use the [Time Duration Calculator]({{ '/time-duration-calculator/' | relative_url }}).
 
-## Days from today at a glance
+## The counts people search for most
 
-The most searched counts, worked out from Sunday, November 22, 2026:
+The quick picks above answer any count from today in one tap, and the calculator above answers from any start date. The three counts people search for most each have a dedicated page with the exact date, the quarter breakdown and the business days:
 
-| Days from today | Date |
-|---|---|
-| 7 days | Sunday, November 29, 2026 |
-| 10 days | Wednesday, December 2, 2026 |
-| 14 days | Sunday, December 6, 2026 |
-| 15 days | Monday, December 7, 2026 |
-| 20 days | Saturday, December 12, 2026 |
-| 21 days | Sunday, December 13, 2026 |
-| 22 days | Monday, December 14, 2026 |
-| 25 days | Thursday, December 17, 2026 |
-| 28 days | Sunday, December 20, 2026 |
-| 30 days | Tuesday, December 22, 2026 |
-| 35 days | Sunday, December 27, 2026 |
-| 45 days | Wednesday, January 6, 2027 |
-| 50 days | Monday, January 11, 2027 |
-| 60 days | Thursday, January 21, 2027 |
-| 90 days | Saturday, February 20, 2027 |
-| 100 days | Tuesday, March 2, 2027 |
-| 120 days | Monday, March 22, 2027 |
-| 150 days | Wednesday, April 21, 2027 |
-| 180 days | Friday, May 21, 2027 |
-| 365 days | Monday, November 22, 2027 |
-
-These dates are fixed to November 22, 2026, and they move by one day every day. For the live count from today, use the calculator above, or tap one of the quick picks. Adding years to a birth date instead? The [Age Calculator]({{ '/age-calculator/' | relative_url }}) works it out in years, months and days.
+- [90 days from today]({{ '/blog/90-days-from-today/' | relative_url }}): 12 weeks and 6 days, about three months.
+- [120 days from today]({{ '/blog/120-days-from-today/' | relative_url }}): 17 weeks and 1 day, about four months.
+- [180 days from today]({{ '/blog/180-days-from-today/' | relative_url }}): 25 weeks and 5 days, about six months.
 
 ## 90 days from today
 
-Counted from Sunday, November 22, 2026, 90 days from today was Saturday, February 20, 2027. That is 12 weeks and 6 days from that date, about three months. A 90-day probation period, payment term, or trial that starts on that date ends on February 20, 2027. Use the calculator above, or tap the 90 days quick pick, for the live answer. For the dedicated page on this count, with the quarter breakdown and the business days, see the [90 days from today page]({{ '/blog/90-days-from-today/' | relative_url }}).
-
-## 60 days from today
-
-Counted from Sunday, November 22, 2026, 60 days from today was Thursday, January 21, 2027. That is 8 weeks and 4 days from that date, about two months. A 60-day notice period starting on that date ends on January 21, 2027.
-
-## 30 days from today
-
-Counted from Sunday, November 22, 2026, 30 days from today was Tuesday, December 22, 2026. That is 4 weeks and 2 days from that date. A 30-day free trial started on that date ends on December 22, 2026, so set the reminder a few days earlier.
-
-## 45 days from today
-
-Counted from Sunday, November 22, 2026, 45 days from today was Wednesday, January 6, 2027. That is 6 weeks and 3 days from that date. A 45-day window starting on that date ends on January 6, 2027.
-
-## 14 days from today
-
-Counted from Sunday, November 22, 2026, 14 days from today was Sunday, December 6, 2026. That is exactly 2 weeks from that date. A 14-day trip or two-week window that starts on that date ends on December 6, 2026. Use the calculator above, or tap the 2 weeks quick pick, for the live answer.
-
-## 28 days from today
-
-Counted from Sunday, November 22, 2026, 28 days from today was Sunday, December 20, 2026. That is exactly 4 weeks from that date. A 28-day cycle or four-week plan that starts on that date ends on December 20, 2026. Use the calculator above, or tap the 28 days quick pick, for the live answer.
-
-## 21 days from today
-
-Counted from Sunday, November 22, 2026, 21 days from today was Sunday, December 13, 2026. That is exactly 3 weeks from that date. A 21-day habit, course or trial that starts on that date ends on December 13, 2026. Use the calculator above, or tap the 21 days quick pick, for the live answer.
+90 days is 12 weeks and 6 days, about three months. A 90-day probation period, payment term, or trial is that long from any start date. Use the calculator above, or tap the 90 days quick pick, for the live answer from today. For the dedicated page on this count, with the exact date, the quarter breakdown and the business days, see the [90 days from today page]({{ '/blog/90-days-from-today/' | relative_url }}).
 
 ## 120 days from today
 
-Counted from Sunday, November 22, 2026, 120 days from today was Monday, March 22, 2027. That is 17 weeks and 1 day from that date, about four months. A 120-day plan that starts on that date ends on March 22, 2027. Use the calculator above, or tap the 120 days quick pick, for the live answer.
+120 days is 17 weeks and 1 day, about four months. Use the calculator above, or tap the 120 days quick pick, for the live answer from any start date. For the dedicated page on this count, with the exact date and the full breakdown, see the [120 days from today page]({{ '/blog/120-days-from-today/' | relative_url }}).
 
 ## 120 days from a date
 
@@ -340,47 +298,7 @@ To find the number of days between any two fixed dates instead of counting forwa
 
 ## 180 days from today
 
-Counted from Sunday, November 22, 2026, 180 days from today was Friday, May 21, 2027. That is 25 weeks and 5 days from that date, about six months. A 180-day visa stay, semester or half-year plan that starts on that date ends on May 21, 2027. Use the calculator above, or tap the 180 days quick pick, for the live answer.
-
-## 10 days from today
-
-Counted from Sunday, November 22, 2026, 10 days from today was Wednesday, December 2, 2026. That is 1 week and 3 days from that date. A 10-day trip or deadline that starts on that date ends on December 2, 2026. Use the calculator above, or tap the 10 days quick pick, for the live answer.
-
-## 7 days from today
-
-Counted from Sunday, November 22, 2026, 7 days from today was Sunday, November 29, 2026. That is exactly 1 week from that date. A one-week deadline or trip that starts on that date ends on November 29, 2026. Use the calculator above, or tap the 7 days quick pick, for the live answer.
-
-## 100 days from today
-
-Counted from Sunday, November 22, 2026, 100 days from today was Tuesday, March 2, 2027. That is 14 weeks and 2 days from that date, about three months. A 100-day plan or countdown that starts on that date ends on March 2, 2027. Use the calculator above, or tap the 100 days quick pick, for the live answer.
-
-## 15 days from today
-
-Counted from Sunday, November 22, 2026, 15 days from today was Monday, December 7, 2026. That is 2 weeks and 1 day from that date. A 15-day trial or half-month deadline that starts on that date ends on December 7, 2026. Use the calculator above, or tap the 15 days quick pick, for the live answer.
-
-## 35 days from today
-
-Counted from Sunday, November 22, 2026, 35 days from today was Sunday, December 27, 2026. That is exactly 5 weeks from that date. A 35-day plan that starts on that date ends on December 27, 2026. Use the calculator above, or tap the 35 days quick pick, for the live answer.
-
-## 20 days from today
-
-Counted from Sunday, November 22, 2026, 20 days from today was Saturday, December 12, 2026. That is 2 weeks and 6 days from that date. A 20-day window that starts on that date ends on December 12, 2026. Use the calculator above, or tap the 20 days quick pick, for the live answer.
-
-## 50 days from today
-
-Counted from Sunday, November 22, 2026, 50 days from today was Monday, January 11, 2027. That is 7 weeks and 1 day from that date, about seven weeks. A 50-day plan that starts on that date ends on January 11, 2027. Use the calculator above, or tap the 50 days quick pick, for the live answer.
-
-## 25 days from today
-
-Counted from Sunday, November 22, 2026, 25 days from today was Thursday, December 17, 2026. That is 3 weeks and 4 days from that date. A 25-day countdown that starts on that date ends on December 17, 2026. Use the calculator above, or tap the 25 days quick pick, for the live answer.
-
-## 22 days from today
-
-Counted from Sunday, November 22, 2026, 22 days from today was Monday, December 14, 2026. That is 3 weeks and 1 day from that date. A 22-day plan that starts on that date ends on December 14, 2026. Use the calculator above, or tap the 22 days quick pick, for the live answer.
-
-## 150 days from today
-
-Counted from Sunday, November 22, 2026, 150 days from today was Wednesday, April 21, 2027. That is 21 weeks and 3 days from that date, about five months. A 150-day plan or countdown that starts on that date ends on April 21, 2027. Use the calculator above, or tap the 150 days quick pick, for the live answer.
+180 days is 25 weeks and 5 days, about six months. A 180-day visa stay, semester or half-year plan is that long from any start date. Use the calculator above, or tap the 180 days quick pick, for the live answer from today. For the dedicated page on this count, with the exact date and the full breakdown, see the [180 days from today page]({{ '/blog/180-days-from-today/' | relative_url }}).
 
 ## Days from today in weeks and months
 
@@ -405,7 +323,7 @@ Days, weeks, and months do not convert evenly, so it helps to know the exact spl
 | 180 days | 25 weeks and 5 days |
 | 365 days | 52 weeks and 1 day |
 
-Months are different, because months have 28 to 31 days. 30 days is about one month, 90 days is about three months, and 365 days is 12 months, but "about" is not exact. If you need a calendar month, use the months unit above instead of guessing 30 days: January 31 plus 1 month is February 28, 2027, because February is shorter and the date clamps to the last day of the month, while January 31 plus 30 days is March 2, 2027. To measure the gap between two fixed dates, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+Months are different, because months have 28 to 31 days. 30 days is about one month, 90 days is about three months, and 365 days is 12 months, but "about" is not exact. A year has 365 days, or 366 in a leap year; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}). If you need a calendar month, use the months unit above instead of guessing 30 days: January 31 plus 1 month is February 28, 2027, because February is shorter and the date clamps to the last day of the month, while January 31 plus 30 days is March 2, 2027. To measure the gap between two fixed dates, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
 
 ## How to add days to a date in Excel
 
@@ -419,6 +337,25 @@ That gives the date 30 days after the date in A1. For the count from today, use 
 
 The same formulas work in Google Sheets. Change 30 to any number: =TODAY()+7 gives 7 days from today, and =TODAY()-30 gives 30 days ago. Format the result cell as a date if it shows a number instead. To add calendar months rather than days, use =EDATE(A1,3), which adds 3 months to the date in A1 and clamps to the last day of the month when needed. For counting only workdays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}). For the full method of counting between two fixed dates, see [how to count days between two dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }}).
 
+## How the math works
+
+The formula is one addition: result date equals start date plus N days, counted on the Gregorian calendar. Weeks are 7 days each, years are 12 calendar months, and months follow the month-end clamp rule in the section above. The rules come from the Gregorian calendar as published by timeanddate.com, which the AgeDateCalc team uses to check every result on this page.
+
+## What each input does
+
+- **Start date:** the date counting starts from. It defaults to today, and you can pick any date instead.
+- **Number:** how many units to add or subtract, from 0 to 10000. Zero returns the start date itself.
+- **Unit:** days, weeks, months or years. Weeks are always 7 days; months and years are calendar months, not 30-day blocks.
+- **Direction:** from now counts forward, ago counts back.
+
+Edge inputs: a number above 10000 is rejected; a negative number cannot be entered; adding months to the 31st clamps to the last day of the target month; February 29 plus 1 year lands on February 28 in a common year.
+
+## What this calculator does not do
+
+- It does not count business days. Weekends and holidays count as days here, so use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) for workdays only.
+- It does not include clock times. For a span between two times, use the [Time Duration Calculator]({{ '/time-duration-calculator/' | relative_url }}).
+- It does not move a deadline that lands on a weekend. A 90th day that falls on a Saturday stays on Saturday unless your contract says otherwise.
+
 ## Frequently asked questions
 
 </div>
@@ -426,11 +363,11 @@ The same formulas work in Google Sheets. Change 30 to any number: =TODAY()+7 giv
 <div class="faq">
 <details>
 <summary>How do I calculate 30 days from today?</summary>
-<p>Pick today as the start date, enter 30, choose days, and pick from now. 30 days from November 22, 2026 is Tuesday, December 22, 2026. The same steps work for any number: change 30 to 7, 15, 60, or 90 and the result updates.</p>
+<p>Pick today as the start date, enter 30, choose days, and pick from now. For example, 30 days after Monday, January 5, 2026 is Wednesday, February 4, 2026. The same steps work for any number: change 30 to 7, 15, 60, or 90 and the result updates.</p>
 </details>
 <details>
 <summary>What date is 2 weeks from today?</summary>
-<p>2 weeks from today is 14 days after today. Counted from Sunday, November 22, 2026, 2 weeks from today is Sunday, December 6, 2026. Use the 2 weeks from today quick pick above, or enter 14 days from now.</p>
+<p>2 weeks from today is 14 days after today. For example, 2 weeks after Monday, January 5, 2026 is Monday, January 19, 2026. Use the 2 weeks from today quick pick above, or enter 14 days from now.</p>
 </details>
 <details>
 <summary>How many days ago was 2020?</summary>
@@ -438,39 +375,43 @@ The same formulas work in Google Sheets. Change 30 to any number: =TODAY()+7 giv
 </details>
 <details>
 <summary>Can I subtract days to find a past date?</summary>
-<p>Yes. Choose ago as the direction and the calculator counts back. 30 days ago from November 22, 2026 is Friday, October 23, 2026, and 120 days ago is Saturday, July 25, 2026. Weeks, months, and years work the same way in ago mode.</p>
+<p>Yes. Choose ago as the direction and the calculator counts back. For example, 30 days before Monday, January 5, 2026 is Saturday, December 6, 2025, and 120 days before is Sunday, September 7, 2025. Weeks, months, and years work the same way in ago mode.</p>
 </details>
 <details>
 <summary>What is 100 days from today?</summary>
-<p>Counted from Sunday, November 22, 2026, 100 days from today is Tuesday, March 2, 2027. That is 14 weeks and 2 days from today.</p>
+<p>Use the calculator above for the live answer from today. For example, 100 days after Monday, January 5, 2026 is Wednesday, April 15, 2026. That is 14 weeks and 2 days from the start date.</p>
 </details>
 <details>
 <summary>What is 365 days from today?</summary>
-<p>Counted from Sunday, November 22, 2026, 365 days from today is Monday, November 22, 2027. That is 52 weeks and 1 day, and the weekday moves forward by one because 2027 is not a leap year.</p>
+<p>Use the calculator above for the live answer from today. For example, 365 days after Monday, January 5, 2026 is Tuesday, January 5, 2027. That is 52 weeks and 1 day, and the weekday moves forward by one because 2027 is not a leap year.</p>
 </details>
 <details>
 <summary>What is 90 days from today?</summary>
-<p>Counted from Sunday, November 22, 2026, 90 days from today is Saturday, February 20, 2027. That is 12 weeks and 6 days, about three months.</p>
+<p>Use the calculator above for the live answer from today, or see the dedicated <a href="/blog/90-days-from-today/">90 days from today</a> page for the full breakdown. For example, 90 days after Monday, January 5, 2026 is Sunday, April 5, 2026. That is 12 weeks and 6 days, about three months.</p>
 </details>
 <details>
 <summary>What is 60 days from today?</summary>
-<p>Counted from Sunday, November 22, 2026, 60 days from today is Thursday, January 21, 2027. That is 8 weeks and 4 days, about two months.</p>
+<p>Use the calculator above for the live answer from today. For example, 60 days after Monday, January 5, 2026 is Friday, March 6, 2026. That is 8 weeks and 4 days, about two months.</p>
 </details>
 <details>
 <summary>What is 180 days from today?</summary>
-<p>Counted from Sunday, November 22, 2026, 180 days from today is Friday, May 21, 2027. That is 25 weeks and 5 days, about six months.</p>
+<p>Use the calculator above for the live answer from today, or see the dedicated <a href="/blog/180-days-from-today/">180 days from today</a> page. For example, 180 days after Monday, January 5, 2026 is Saturday, July 4, 2026. That is 25 weeks and 5 days, about six months.</p>
 </details>
 <details>
 <summary>What is 7 days from today?</summary>
-<p>Counted from Sunday, November 22, 2026, 7 days from today is Sunday, November 29, 2026. That is exactly 1 week.</p>
+<p>Use the calculator above for the live answer from today. For example, 7 days after Monday, January 5, 2026 is Monday, January 12, 2026. That is exactly 1 week.</p>
 </details>
 <details>
 <summary>What is 10 business days from today?</summary>
-<p>Counted from Sunday, November 22, 2026, 10 business days from today is Monday, December 7, 2026. Thanksgiving, November 26, is a federal holiday, so it does not count. Count workdays only with the <a href="/business-days-calculator/">Business Days Calculator</a>.</p>
+<p>This calculator counts calendar days, not business days, so use the <a href="/business-days-calculator/">Business Days Calculator</a> for workdays only. For example, counted from Sunday, November 22, 2026, 10 business days is Monday, December 7, 2026, because Thanksgiving, November 26, is a federal holiday and does not count.</p>
 </details>
 <details>
 <summary>Can I count 120 days from a date I pick?</summary>
-<p>Yes. Pick any start date in the calculator above and add 120 days. For example, 120 days from November 22, 2026 is Monday, March 22, 2027.</p>
+<p>Yes. Pick any start date in the calculator above and add 120 days. For example, 120 days from November 22, 2026 is Monday, March 22, 2027. The dedicated <a href="/blog/120-days-from-today/">120 days from today</a> page covers the full breakdown.</p>
+</details>
+<details>
+<summary>If my 90-day probation starts on a Friday and the 90th day lands on a weekend, does the deadline move to Monday?</summary>
+<p>No, not by itself. This calculator counts calendar days, so weekends count and the 90th day stays on the weekend date. If your contract or employer counts only workdays, or moves a weekend deadline to Monday, use the <a href="/business-days-calculator/">Business Days Calculator</a> and check the contract wording first.</p>
 </details>
 </div>
 
