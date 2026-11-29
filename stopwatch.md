@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-17
+last_modified_at: 2026-11-29
 title: Online Stopwatch with Lap Times - Free
 meta_title: "Online Stopwatch with Lap Times - Free & Precise"
 description: Free online stopwatch with lap and split times. Time workouts, study sessions and races with start, pause, reset and lap recording. No sign-up.
@@ -93,6 +93,14 @@ schema: |
                               "@type": "Answer",
                               "text": "Start and stop on the same kind of cue every time, compare splits within one session, and have the same person press the button for every attempt."
                     }
+          },
+          {
+                    "@type": "Question",
+                    "name": "If I pause the stopwatch, switch tabs, and come back an hour later, will my laps still be there and will the time be right?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Yes, both. The elapsed time comes from timestamps, so the display resyncs to the correct time when you return, and your laps stay on the page as long as the tab stays open. Close the tab or hit Reset and the laps are gone, so copy them first."
+                    }
           }
   ]
       }
@@ -113,6 +121,7 @@ related_posts:
     </nav>
     <h1>Online <span class="accent">Stopwatch</span></h1>
     <p class="lead">A clean stopwatch with lap times. Time workouts, study sessions, races, and anything else.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card" style="text-align:center">
       <div class="mono" id="sw-display" style="font-size:clamp(2.4rem,8vw,3.6rem);font-weight:600;color:var(--teal-deep);margin:8px 0 20px">00:00.00</div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
@@ -147,7 +156,7 @@ Tip: use the **Copy laps** button to save your laps before hitting Reset, becaus
 
 ## How this stopwatch keeps accurate time
 
-This stopwatch measures elapsed time from real timestamps using the browser's high-resolution clock. It does not count ticks, so it cannot drift: even if the browser slows the visible display in a background tab to save battery, the readout jumps to the correct elapsed time the moment you return.
+This stopwatch measures elapsed time from real timestamps using the browser's high-resolution clock. It does not count ticks, so it cannot drift: even if the browser slows the visible display in a background tab to save battery, the readout jumps to the correct elapsed time the moment you return. The formula is one subtraction: elapsed time equals the current timestamp minus the start timestamp, plus any time already banked before a pause.
 
 The browser's `performance.now()` clock resolves down to 100 microseconds in standard browsing (finer in isolated contexts), which is far more precise than the hundredth-second display. The approach follows the same measurement principles documented in [NIST Special Publication 960-12](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50659) on time and frequency measurement.
 
@@ -180,9 +189,26 @@ The Olympics use photo-finish cameras resolving to 1/1000th of a second, and Ome
 - **Classroom:** science experiments, timed quizzes.
 - **Games:** speedrun attempts, puzzle timing.
 
-Timing a race is seconds and minutes. Counting the days between two dates is a different job, and the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) does that.
+Timing a race is seconds and minutes. Counting the days between two dates is a different job, and the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) does that. Counting the days in a year instead? A year has 365 days, or 366 in a leap year, and 2028 is the next leap year; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}) and [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}).
 
 Need to count down to a moment instead of timing up from zero? The [Countdown Timer]({{ '/countdown-timer/' | relative_url }}) is the right tool.
+
+## What each control does
+
+- **Start / Pause:** starts the clock, pauses it, and resumes from the same elapsed time. The button label changes to show the state.
+- **Lap:** records a split without stopping the clock. Each lap lists its own time and the running total.
+- **Copy laps:** copies the lap list as text, ready to paste into a spreadsheet.
+- **Reset:** clears the elapsed time and all laps.
+- **Fullscreen:** expands the stopwatch card to fill the screen.
+
+Edge inputs: pressing Lap while the clock is paused does nothing; pressing Reset erases the laps, so copy them first; the Space shortcut only works when the keyboard focus is not inside a button or input.
+
+## What this stopwatch does not do
+
+- It does not save laps if you close the page. Copy them before you leave.
+- It does not sound an alarm at a set time. To count down to a moment instead, use the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}).
+- It does not record the date or time of day a lap happened, only the elapsed time.
+- It is not certified for official competition. For anything with prizes or records on the line, use approved timing equipment.
 
 ## Frequently asked questions
 
@@ -220,6 +246,10 @@ Need to count down to a moment instead of timing up from zero? The [Countdown Ti
 <details>
 <summary>How do I time something accurately by hand?</summary>
 <p>Start and stop on the same kind of cue every time, for example the flash of a light or the exact moment a foot crosses a line, so your reaction delay cancels out. Compare splits within one session rather than treating any single absolute time as exact. For the fairest comparison, have the same person press the button for every attempt.</p>
+</details>
+<details>
+<summary>If I pause the stopwatch, switch tabs, and come back an hour later, will my laps still be there and will the time be right?</summary>
+<p>Yes, both. The elapsed time comes from timestamps, so the display resyncs to the correct time when you return, and your laps stay on the page as long as the tab stays open. Close the tab or hit Reset and the laps are gone, so copy them first.</p>
 </details>
 </div>
 
