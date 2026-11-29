@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 meta_title: "Business Days Calculator: Count Work Days"
 description: Count business days between two dates, or days worked since any date. Weekends and US federal holidays removed. Free, no sign-up.
 permalink: /business-days-calculator/
@@ -76,6 +76,14 @@ schema: |
               "@type": "Answer",
               "text": "Set the start date to January 1 of this year and the end date to today. This days worked calculator counts the weekdays in between and subtracts US federal holidays when the option is on. Counted from January 1, 2026 to November 22, 2026, the answer is 223 business days with holidays excluded, or 231 weekdays without the holiday subtraction."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I count work days between two dates while excluding weekends, US federal holidays and custom days off?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pick the start and end dates above, keep 'Exclude US federal holidays' ticked, and list any extra days off, such as company holidays, one per line in the custom holidays box in YYYY-MM-DD format. The calculator walks the calendar from the day after the start date through the end date, skipping Saturdays and Sundays, the 11 US federal holidays on their observed dates, and any custom date that falls on a weekday inside the range. Example: Monday, December 21, 2026 to Friday, January 1, 2027 gives 7 business days after Christmas Day and New Year's Day are removed."
+            }
           }
         ]
       }
@@ -95,6 +103,7 @@ related_posts:
     </nav>
     <h1>Business Days <span class="accent">Calculator</span></h1>
     <p class="lead">Count the workdays between two dates, with weekends and US federal holidays removed. See calendar days, weekend days, and exactly which holidays were subtracted.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="bd-start">Start date</label>
@@ -135,6 +144,13 @@ A business day is a weekday, Monday to Friday, that is not a US federal holiday.
 
 Pick a start date and an end date, then click Count Business Days. The result shows business days, total calendar days, weekend days in the range, and the exact holidays subtracted, with names and dates. If you only want weekdays without the holiday subtraction, untick "Exclude US federal holidays". To exclude extra dates, such as company holidays, list them one per line in the custom holidays box; each date inside the range that falls on a weekday is subtracted too.
 
+## What each input means
+
+- **Start date and end date:** the two dates to count between. Enter them in either order; if the later date is entered first, the tool still counts the same range.
+- **Count both dates:** unticked by default, so the count starts the day after the start date and includes the end date. Tick it to count the start date too, which adds exactly one business day when the start date is a workday.
+- **Exclude US federal holidays:** ticked by default. Unticking it counts every weekday, holidays included, so the result is a plain weekday count.
+- **Custom holidays / excluded dates:** extra days off, such as company holidays, one per line in YYYY-MM-DD format. Each date inside the range that falls on a weekday is subtracted too. A date on a weekend, outside the range, or in an invalid format is ignored, and invalid lines are listed under the result.
+
 ## How the count works
 
 The tool walks the calendar one day at a time from the day after the start date through the end date:
@@ -148,7 +164,7 @@ The counting basis is the same as the [Date Difference Calculator]({{ '/date-dif
 
 ## Days worked calculator
 
-If you searched for a days worked calculator, this tool is it. Pick January 1 as the start date and today as the end date, and the business days result is the number of work days you have worked this year, with weekends and US federal holidays removed. To answer how many work days have i worked this year, counted from January 1, 2026 to November 22, 2026, the answer is 223 business days with holidays excluded, or 231 weekdays without the holiday subtraction. Worked this month, counted from November 1 to November 22, 2026, the answer is 14 business days with holidays excluded, or 15 weekdays without the holiday subtraction. Veterans Day, November 11, is a federal holiday, so it is removed from the business day count. Untick the holidays box if your employer does not observe federal holidays, and tick "Count both dates" if you want to count the first day of the year as a worked day too. The full method, with more worked examples, is in our guide on [how to count business days between two dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }}). For the full-year total, see our [guide on how many work days there are in a year]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }}).
+If you searched for a days worked calculator, this tool is it. Pick January 1 as the start date and today as the end date, and the business days result is the number of work days you have worked this year, with weekends and US federal holidays removed. To answer how many work days have i worked this year, counted from January 1, 2026 to November 22, 2026, the answer is 223 business days with holidays excluded, or 231 weekdays without the holiday subtraction. A year has 365 days in a common year and 366 in a leap year, so the yearly total shifts by a day when February has 29 days; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}) for the full count. Worked this month, counted from November 1 to November 22, 2026, the answer is 14 business days with holidays excluded, or 15 weekdays without the holiday subtraction. Veterans Day, November 11, is a federal holiday, so it is removed from the business day count. Untick the holidays box if your employer does not observe federal holidays, and tick "Count both dates" if you want to count the first day of the year as a worked day too. The full method, with more worked examples, is in our guide on [how to count business days between two dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }}). For the full-year total, see our [guide on how many work days there are in a year]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }}).
 
 ## Worked example: Monday, January 5 to Friday, January 16, 2026
 
@@ -214,6 +230,12 @@ These are the 11 US federal holidays under 5 U.S.C. 6103. When a holiday falls o
 
 Counting calendar days to a deadline instead of workdays? Use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}). Planning by week number? Check what week it is with the [Week Number Calculator]({{ '/week-number-calculator/' | relative_url }}).
 
+## What this calculator does not do
+
+- It subtracts US federal holidays only. State holidays are not included, because they vary by state, and school calendars are not covered either.
+- It counts whole days only. It does not handle part-time days, shift patterns or hours worked, and it does not use the time of day.
+- It does not count a holiday twice. When a federal holiday falls on a weekend, only its observed weekday is subtracted. A leap day that falls on a weekday counts as a business day like any other weekday; February 29, 2028 is a Tuesday, so it counts. See [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the next leap years.
+
 ## Business days in Excel
 
 For a spreadsheet, use NETWORKDAYS. Put the start date in A2 and the end date in B2:
@@ -242,12 +264,16 @@ For a spreadsheet, use NETWORKDAYS. Put the start date in A2 and the end date in
 <p>Use NETWORKDAYS. Put the start date in A2 and the end date in B2, then use =NETWORKDAYS(A2, B2) for weekdays only, or =NETWORKDAYS(A2, B2, holidays) with a list of holiday dates to subtract them too. Note that NETWORKDAYS counts both endpoints only when each is a workday, a weekday that is not in the holiday list, so it gives one more than this calculator's default count when the start date is a workday. If the start date is a weekend day or a holiday, the two counts agree.</p>
 </details>
 <details>
+<summary>Why is my count one day different from another tool?</summary>
+<p>Two causes explain nearly every disagreement. First, the counting basis: some tools count the start date and some do not, which shifts every answer by exactly one. Second, the holiday list: some tools subtract only weekends, some subtract US federal holidays, and some use a different country's holidays. Check both before trusting a number.</p>
+</details>
+<details>
 <summary>How many work days have I worked this year?</summary>
 <p>Set the start date to January 1 of this year and the end date to today. This days worked calculator counts the weekdays in between and subtracts US federal holidays when the option is on. Counted from January 1, 2026 to November 22, 2026, the answer is 223 business days with holidays excluded, or 231 weekdays without the holiday subtraction.</p>
 </details>
 <details>
-<summary>Why is my count one day different from another tool?</summary>
-<p>Two causes explain nearly every disagreement. First, the counting basis: some tools count the start date and some do not, which shifts every answer by exactly one. Second, the holiday list: some tools subtract only weekends, some subtract US federal holidays, and some use a different country's holidays. Check both before trusting a number.</p>
+<summary>How do I count work days between two dates while excluding weekends, US federal holidays and custom days off?</summary>
+<p>Pick the start and end dates above, keep 'Exclude US federal holidays' ticked, and list any extra days off, such as company holidays, one per line in the custom holidays box in YYYY-MM-DD format. The calculator walks the calendar from the day after the start date through the end date, skipping Saturdays and Sundays, the 11 US federal holidays on their observed dates, and any custom date that falls on a weekday inside the range. Example: Monday, December 21, 2026 to Friday, January 1, 2027 gives 7 business days after Christmas Day and New Year's Day are removed.</p>
 </details>
 </div>
 
