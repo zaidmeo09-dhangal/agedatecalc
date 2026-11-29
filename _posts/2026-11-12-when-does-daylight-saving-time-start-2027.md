@@ -3,7 +3,7 @@ layout: post
 title: "When Does Daylight Saving Time Start in 2027?"
 slug: when-does-daylight-saving-time-start-2027
 date: '2026-11-12'
-last_modified_at: 2026-11-23
+last_modified_at: 2026-11-29
 status: Published
 author: AgeDateCalc Team
 category: Time & Time Zones
@@ -16,7 +16,7 @@ secondary_keywords:
 - daylight savings time start 2027
 - spring forward 2027
 - DST start date 2027
-meta_title: "When Does Daylight Savings Time Start in 2027?"
+meta_title: "When Does Daylight Saving Time Start in 2027?"
 meta_description: "Daylight savings time starts Sunday, March 14, 2027 at 2:00 AM. Dates by state, who skips it, Europe dates, and the Sunshine Protection Act status."
 excerpt: "Daylight savings time starts Sunday, March 14, 2027 at 2:00 AM. Dates by state, who skips it, Europe dates, and the Sunshine Protection Act status."
 featured_image: /assets/images/when-does-daylight-saving-time-start-2027.webp
