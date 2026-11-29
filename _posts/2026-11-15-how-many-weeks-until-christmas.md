@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "How Many Weeks Until Christmas? 2026 Countdown"
+title: "Weeks Until Christmas 2026: Full Weeks and Days Left"
 slug: how-many-weeks-until-christmas
 date: '2026-11-15'
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 status: Published
 author: AgeDateCalc Team
 category: Countdowns
@@ -16,9 +16,9 @@ secondary_keywords:
 - weeks until Christmas 2026
 - Christmas countdown 2026
 - how many Fridays until Christmas
-meta_title: "How Many Weeks Until Christmas? 2026 Countdown"
-meta_description: "Count the weeks, days, weekends and business days left until Christmas 2026, with a week-by-week plan and Christmas dates from 2026 to 2030."
-excerpt: "Count the weeks, days, weekends and business days left until Christmas 2026, with a week-by-week plan and Christmas dates from 2026 to 2030."
+meta_title: "Weeks Until Christmas 2026: Full Weeks and Days Left"
+meta_description: "Christmas 2026 is coming in weeks, not days. See full weeks left, leftover days, business days and a week-by-week plan to December 25."
+excerpt: "Christmas 2026 is coming in weeks, not days. See full weeks left, leftover days, business days and a week-by-week plan to December 25."
 featured_image: /assets/images/how-many-weeks-until-christmas.webp
 image_alt: A white wooden advent calendar with numbered drawers and lighted miniature houses on top
 read_time: 6 min read
