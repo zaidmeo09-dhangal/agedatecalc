@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 meta_title: "Date Difference Calculator: Days Between Two Dates"
 description: Use this age calculator between two dates to find the age in years, months, and days, or count the exact days between them. Fast, free, no sign-up.
 permalink: /date-difference-calculator/
@@ -124,6 +124,14 @@ schema: |
               "@type": "Answer",
               "text": "19,912 days is 54 years, 6 months, and 5 days. Counted back from November 22, 2026, 19,912 days ago was Wednesday, May 17, 1972. The span includes 13 leap days."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I find the exact number of days, weeks and months between two dates, including leap years, month ends and the inclusive or exclusive count?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enter both dates above in any order. The calculator counts full years first, then full months on calendar anchors, then leftover days, so month ends and leap years come out exact, and it shows the total days and weeks too. By default the end date is counted and the start date is not, so March 1 to March 2 is 1 day; tick the inclusive box to count both dates, which adds exactly one day. Example: August 22, 1985 to May 15, 1990 is 4 years, 8 months, 23 days, or 1,727 days."
+            }
           }
         ]
       }
@@ -145,6 +153,7 @@ related_posts:
     </nav>
     <h1>Date Difference <span class="accent">Calculator</span></h1>
     <p class="lead">An age calculator between two dates: find the exact years, months, and days between any two dates, or count total days, weeks, and months.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="dd-start">Start date</label>
@@ -191,6 +200,12 @@ Use it for age gaps between two people, someone's age on a specific day, tenure,
 **Date difference mode:** pick a start date and an end date, then click Calculate Difference. It shows the gap in years, months, and days, plus total days and weeks.
 
 **Add/subtract mode:** pick a starting date, enter how many days to add (or a negative number to subtract), and get the resulting date. Handy for a question like "what date is 90 days from today?"
+
+## What each input means
+
+- **Start date and end date:** the two calendar dates to compare. Enter them in either order; if the later date is entered first, the tool still gives the correct gap. Entering the same date twice gives 0 days.
+- **Count both start and end dates (inclusive):** unticked by default, so the end date is counted and the start date is not. Tick it to count both dates, which adds exactly one day to the result.
+- **Add or subtract mode:** pick a starting date in "Start from" and enter the days in "Days". A positive number moves forward and a negative number moves back, so -30 means 30 days earlier. Leaving a date blank, or entering no number of days, shows a prompt instead of a result.
 
 ## How the calculator counts years, months, and days
 
@@ -243,11 +258,17 @@ Because it counts whole calendar days, time zones cannot move its answers.
 ## Edge cases the calculator handles
 
 - **Leap years:** fully included in day counts. A leap year is any year divisible by 4, except century years, which must also be divisible by 400. So 2024 and 2000 were leap years, but 1900 was not and 2100 will not be. Learn more in [what is a leap year]({{ '/blog/what-is-a-leap-year/' | relative_url }}).
-- **February 29 birthdays:** counted on March 1 in non-leap years, the most common legal convention.
+- **February 29 birthdays:** counted on March 1 in non-leap years, the most common legal convention. The next leap year is 2028; see [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full 2028 list.
 - **Month ends:** January 31 to March 1 resolves against the real calendar, not a fixed 30-day month.
 - **Same date twice:** returns 0 days, 0 weeks, 0 years.
 - **Reversed dates:** entering the later date first still gives the correct gap.
 - **Spreadsheet warning:** Microsoft Excel intentionally treats 1900 as a leap year (it was not) for compatibility with Lotus 1-2-3, so day counts from spreadsheets can be off by one for dates between January 1, 1900 and March 1, 1900. A dedicated calculator does not have this bug.
+
+## What this tool does not do
+
+- It counts whole calendar days only. It does not count hours, minutes or seconds, and it does not use the time of day attached to a date.
+- Its business-day result excludes weekends only. It does not subtract US federal holidays; use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) when holidays must come out too.
+- It does not convert time zones. If your dates come with times written in the 12-hour clock, convert them first with our [AM/PM vs 24-hour clock guide]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}), then count the days.
 
 ## Add and subtract mode, explained
 
@@ -353,6 +374,10 @@ Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 
 <details>
 <summary>How long is 19,912 days?</summary>
 <p>19,912 days is 54 years, 6 months, and 5 days. Counted back from November 22, 2026, 19,912 days ago was Wednesday, May 17, 1972. The span includes 13 leap days.</p>
+</details>
+<details>
+<summary>How do I find the exact number of days, weeks and months between two dates, including leap years, month ends and the inclusive or exclusive count?</summary>
+<p>Enter both dates above in any order. The calculator counts full years first, then full months on calendar anchors, then leftover days, so month ends and leap years come out exact, and it shows the total days and weeks too. By default the end date is counted and the start date is not, so March 1 to March 2 is 1 day; tick the inclusive box to count both dates, which adds exactly one day. Example: August 22, 1985 to May 15, 1990 is 4 years, 8 months, 23 days, or 1,727 days.</p>
 </details>
 </div>
 
