@@ -1,9 +1,9 @@
 ---
 layout: post
-title: How to Count Days Between Two Dates (Manual Method)
+title: "Count Days Between Dates by Hand: Manual Method"
 slug: how-to-count-days-between-dates
 date: '2026-10-23'
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 status: Published
 author: AgeDateCalc Team
 category: Date Arithmetic
@@ -15,9 +15,9 @@ primary_keyword: how to count days between two dates
 secondary_keywords:
 - days between two dates calculator
 - inclusive vs exclusive counting
-meta_title: How to Count Days Between Two Dates - Guide
-meta_description: Learn the manual method for counting days between dates, when to include the end date, and the common mistakes that throw counts off by one day.
-excerpt: Learn the manual method for counting days between dates, when to include the end date, and the common mistakes that throw counts off by one day.
+meta_title: "Count Days Between Dates by Hand: Manual Method"
+meta_description: "Count days between two dates without a calculator. Learn the manual method, the inclusive versus exclusive trap and the mistakes that cost a day."
+excerpt: "Count days between two dates without a calculator. Learn the manual method, the inclusive versus exclusive trap and the mistakes that cost a day."
 featured_image: /assets/images/how-to-count-days-between-dates.webp
 image_alt: A desk with two calendar pages side by side and a hand marking a date with a pen, counting the days between two dates
 read_time: 6 min read
