@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-19
+last_modified_at: 2026-11-29
 meta_title: "Time Duration Calculator: Hours Between Two Times"
 description: Find the time duration between two times in hours, minutes and seconds. Add or subtract time, handle overnight spans. Free, no sign-up.
 permalink: /time-duration-calculator/
@@ -84,6 +84,14 @@ schema: |
               "@type": "Answer",
               "text": "Enter the date and time for both points. November 19, 2026 9:00 AM to November 21, 2026 5:30 PM is 2 days 8 hours 30 minutes, which is 56.5 hours or 3,390 minutes."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "If my shift starts at 10 PM, ends at 6 AM, and crosses a daylight saving change, does the calculator give 8 hours or 7 hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It gives 8 hours. The calculator subtracts the two clock times exactly as entered and does not adjust for daylight saving, so on a spring-forward night the real elapsed time is 7 hours while the clock-time span reads 8 hours. Tick the overnight box, and check the DST date before you use the figure for pay."
+            }
           }
         ]
       }
@@ -104,6 +112,7 @@ related_posts:
     </nav>
     <h1>Time Duration <span class="accent">Calculator</span></h1>
     <p class="lead">Find the time between two times in hours, minutes and seconds. Measure a shift, a flight, or a meeting, including overnight spans.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="tdc-start">Start date and time</label>
@@ -139,7 +148,7 @@ related_posts:
 
 ## How this calculator works
 
-Enter a start date and time and an end date and time. The calculator subtracts the start from the end and shows the duration in days, hours, minutes and seconds, plus the totals in hours, minutes and seconds.
+Enter a start date and time and an end date and time. The formula is one subtraction: duration equals end time minus start time. The result is then split into days, hours, minutes and seconds, and shown as totals in hours, minutes and seconds.
 
 - **Same day:** 9:00 AM to 5:00 PM is 8 hours.
 - **Same start and end:** the duration is 0.
@@ -159,6 +168,8 @@ Enter a start date and time and an end date and time. The calculator subtracts t
 | Nov 19, 2026 9:00 AM to Nov 21, 2026 5:30 PM | 2 days 8 hours 30 minutes |
 
 The long example is 56.5 hours in total, or 3,390 minutes, or 203,400 seconds. The 8:30 AM to 12:45 PM example is 4.25 hours, or 255 minutes, or 15,300 seconds.
+
+Worked through, the 8:30 AM to 12:45 PM example runs: 8:30 AM to 12:30 PM is 4 hours, plus 15 minutes to 12:45 PM, giving 4 hours 15 minutes. In minutes that is 4 times 60 plus 15, which is 255 minutes, and in decimal hours it is 255 divided by 60, which is 4.25 hours.
 
 ## Overnight spans
 
@@ -199,6 +210,22 @@ For a display that keeps hours past 24, use:
 
 The square brackets around h stop Excel from resetting the hour count after 24 hours. The same formulas work in Google Sheets. If the end time is on the next day, put the full date and time in both cells, not just the time, or the result goes negative.
 
+## What each input does
+
+- **Start date and time:** the moment the span begins.
+- **End date and time:** the moment the span ends.
+- **End time is on the next day (overnight):** tick this when the end time falls on the next day, so 10:00 PM to 6:00 AM reads as 8 hours instead of a negative number.
+
+Edge inputs: the same start and end gives 0 seconds; an end before the start without the overnight box is rejected with a message instead of silently flipping to the next day; an end more than a day before the start stays rejected even with the box ticked; seconds are included when the times have them.
+
+## What this calculator does not do
+
+- It does not convert between time zones. It measures clock time as entered, so to move a time from one zone to another use the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}).
+- It does not adjust for daylight saving. A span that crosses a spring-forward night reads one hour longer in clock time than the real elapsed time, so check the DST date before you use the figure for pay.
+- It does not count business hours only. For workdays between two dates, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
+- It does not round for payroll. The totals are exact, so apply your own rounding rule, for example to the nearest 15 minutes, after the calculation.
+- For spans over a year, remember a year is 365 days, or 366 in a leap year; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}). 2028 is the next leap year, see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}).
+
 ## Frequently asked questions
 
 </div>
@@ -231,6 +258,10 @@ The square brackets around h stop Excel from resetting the hour count after 24 h
 <details>
 <summary>How do I calculate a datetime difference?</summary>
 <p>Enter the date and time for both points. November 19, 2026 9:00 AM to November 21, 2026 5:30 PM is 2 days 8 hours 30 minutes, which is 56.5 hours or 3,390 minutes.</p>
+</details>
+<details>
+<summary>If my shift starts at 10 PM, ends at 6 AM, and crosses a daylight saving change, does the calculator give 8 hours or 7 hours?</summary>
+<p>It gives 8 hours. The calculator subtracts the two clock times exactly as entered and does not adjust for daylight saving, so on a spring-forward night the real elapsed time is 7 hours while the clock-time span reads 8 hours. Tick the overnight box, and check the DST date before you use the figure for pay.</p>
 </details>
 </div>
 
