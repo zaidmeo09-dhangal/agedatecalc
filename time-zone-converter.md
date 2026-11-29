@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-17
+last_modified_at: 2026-11-29
 meta_title: "Time Zone Converter - Convert Time Between World Time Zones"
 description: Convert any time between world time zones instantly. Compare cities, check UTC offsets and daylight saving changes. Free, no sign-up.
 permalink: /time-zone-converter/
@@ -92,6 +92,14 @@ schema: |
                               "@type": "Answer",
                               "text": "Because Europe and the US change clocks in different weeks. In spring 2027, the US springs forward on March 14 while Europe waits until March 28, so from March 14 to 27 the New York-London gap is 4 hours instead of the usual 5. The same mismatch happened in fall 2026, when Europe fell back on October 25 and the US on November 1. It happens twice a year, in spring and fall, and is the most common cause of transatlantic scheduling errors."
                     }
+          },
+          {
+                    "@type": "Question",
+                    "name": "If I schedule a weekly meeting at 9 AM New York time with colleagues in London, will it stay at the same London time after daylight saving changes?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "Mostly, but not in the mismatch weeks. New York and London change clocks in different weeks, so from March 14 to 27, 2027 the London time shifts an hour earlier relative to New York, and the same happens in reverse in late October. Set the meeting in UTC in your calendar, and check it in the week after each change."
+                    }
           }
   ]
       }
@@ -112,6 +120,7 @@ related_posts:
     </nav>
     <h1>Time Zone <span class="accent">Converter</span></h1>
     <p class="lead">This time zone converter instantly converts any time between world time zones. Never miss a meeting across borders again.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="tz-datetime">Date and time <span style="font-weight:400;color:var(--muted)">(in the From time zone)</span></label>
@@ -150,7 +159,7 @@ Pick the source time zone and the time, pick the target zone, and the converter 
 
 ## How to convert time zones by hand
 
-Use UTC as a pivot. First convert your time to UTC by reversing your zone's offset, then apply the target zone's offset.
+Use UTC as a pivot. The formula is: target time equals source time minus the source offset plus the target offset. First convert your time to UTC by reversing your zone's offset, then apply the target zone's offset. The offsets come from the IANA time zone database, which the converter reads from your browser.
 
 Worked example with this time zone converter's logic: 2:00 PM in California in January (PST, UTC-8) to Berlin. Add 8 hours to reach 10:00 PM UTC, then add 1 hour for Berlin (CET, UTC+1). The answer is 11:00 PM the same day. Going through UTC avoids the sign errors of direct subtraction. For the full step-by-step method, see our [guide on how to convert time zones]({{ '/blog/how-to-convert-time-zones/' | relative_url }}).
 
@@ -218,6 +227,22 @@ For the full background on how zones work, see [Time Zones Explained]({{ '/blog/
 
 Note how Phoenix shifts relative to New York between seasons while Los Angeles does not: that is the no-DST effect in action. Reading converted times in 12-hour form and mixing up AM and PM? Our guide on [AM/PM vs 24-hour clock]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}) clears it up.
 
+## What each input does
+
+- **Date and time:** the time you want to convert, read in the From time zone, not your device time zone.
+- **From time zone:** the zone the entered time is currently in.
+- **To time zone:** the zone you want the answer in.
+- **Swap zones:** exchanges From and To and re-runs the conversion.
+
+Edge inputs: a time inside the spring-forward gap (2:00 AM to 2:59 AM on the change day) does not exist, and the converter says so instead of guessing; a time inside the fall-back hour (1:00 AM to 1:59 AM) happens twice, and the converter asks you to pick the first or second occurrence; picking the same zone on both sides returns the same time.
+
+## What this converter does not do
+
+- It converts clock time only. It does not schedule the meeting, send an invite, or check whether anyone is awake.
+- It lists 25 zones. A zone that is not listed cannot be converted here, so pick the nearest listed city in the same zone.
+- It works to the minute. Seconds are not part of the conversion.
+- Leap years do not change UTC offsets, but they add February 29. A year has 365 days, or 366 in a leap year; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}), and 2028 is the next leap year, see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}).
+
 ## Frequently asked questions
 
 </div>
@@ -254,6 +279,10 @@ Note how Phoenix shifts relative to New York between seasons while Los Angeles d
 <details>
 <summary>Why was my New York to London meeting off by an hour?</summary>
 <p>Because Europe and the US change clocks in different weeks. In spring 2027, the US springs forward on March 14 while Europe waits until March 28, so from March 14 to 27 the New York-London gap is 4 hours instead of the usual 5. The same mismatch happened in fall 2026, when Europe fell back on October 25 and the US on November 1. It happens twice a year, in spring and fall, and is the most common cause of transatlantic scheduling errors.</p>
+</details>
+<details>
+<summary>If I schedule a weekly meeting at 9 AM New York time with colleagues in London, will it stay at the same London time after daylight saving changes?</summary>
+<p>Mostly, but not in the mismatch weeks. New York and London change clocks in different weeks, so from March 14 to 27, 2027 the London time shifts an hour earlier relative to New York, and the same happens in reverse in late October. Set the meeting in UTC in your calendar, and check it in the week after each change.</p>
 </details>
 </div>
 
