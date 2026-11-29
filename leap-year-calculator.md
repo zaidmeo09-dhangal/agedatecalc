@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 meta_title: "Leap Year Calculator: Is This a Leap Year?"
 description: Check if any year is a leap year and list leap years in a range. See the three rules, the next leap year, and February 29 dates. Free, no sign-up.
 permalink: /leap-year-calculator/
@@ -92,6 +92,14 @@ schema: |
               "@type": "Answer",
               "text": "Put the year in cell A1 and use =IF(OR(MOD(A1,400)=0,AND(MOD(A1,4)=0,MOD(A1,100)<>0)),\"Leap year\",\"Not a leap year\"). It works in both Excel and Google Sheets, and it follows the same three rules as the checker on this page."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I check if a year is a leap year, including century years like 1900, 2000 and 2100, and find the next February 29?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Divide the year by 4 first. If it does not divide evenly, it is not a leap year. If it does, check whether it is a century year: a century year is a leap year only when it is also divisible by 400, so 2000 was a leap year but 1900 was not and 2100 will not be. Enter any year above and the checker applies all three rules and tells you the next February 29. Example: 2028 divides by 4 and is not a century year, so it is a leap year, and February 29, 2028 falls on a Tuesday."
+            }
           }
         ]
       }
@@ -112,6 +120,7 @@ related_posts:
     </nav>
     <h1>Leap Year <span class="accent">Calculator</span></h1>
     <p class="lead">Check whether any year is a leap year, and list every leap year in a range. The next leap year is 2028, with February 29 falling on a Tuesday.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="ly-year">Check a year</label>
@@ -150,7 +159,13 @@ A leap year is a year with 366 days instead of 365, with February 29 added. Thre
 | 2 | Year divisible by 100 (a century year) | Not a leap year |
 | 3 | Century year also divisible by 400 | Leap year after all |
 
-Rule 3 is the one people forget. It is why 2000 was a leap year but 1900 was not, and why 2100 will not be. The Gregorian calendar produces 97 leap years in every 400-year cycle.
+Rule 3 is the one people forget. It is why 2000 was a leap year but 1900 was not, and why 2100 will not be. The Gregorian calendar produces 97 leap years in every 400-year cycle. These are the Gregorian calendar rules, and the February 29 weekdays on this page were checked against timeanddate.com, one of the sources this site checks its dates against.
+
+## What each input means
+
+- **Check a year:** a single whole year from 1 to 9999. Years outside that range, a blank field, or a non-number show a prompt to enter a year from 1 to 9999 instead of a result.
+- **From year and To year:** the range to list leap years in. Enter them in either order; if the later year is entered first, the tool still lists the same range.
+- **Range limit:** ranges are limited to 200 years so the list stays readable. A wider range shows a prompt to narrow it. A range with no leap year in it says so and names the next leap year after the range.
 
 ## Worked example: 2024 to 2032
 
@@ -216,6 +231,12 @@ People born on February 29 are sometimes called leaplings. In non-leap years the
 
 Leap Day also carries an old tradition in Ireland and the UK: February 29 is the day when, by custom, a woman may propose marriage. To see how many days a year has with and without a Leap Day, see [how many days in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}).
 
+## What this tool does not do
+
+- It applies the Gregorian rules to every year, including years before the Gregorian calendar began in 1582. It does not use the older Julian calendar, under which every year divisible by 4 was a leap year.
+- It does not tell you the weekday of any date except February 29 in a leap year. For other dates, use the [Age Calculator]({{ '/age-calculator/' | relative_url }}) for birth weekdays or the [Week Number Calculator]({{ '/week-number-calculator/' | relative_url }}) for the week a date falls in.
+- It does not count days between dates or work out ages. To measure the gap between two dates, including any leap days inside it, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+
 ## Frequently asked questions
 
 </div>
@@ -252,6 +273,10 @@ Leap Day also carries an old tradition in Ireland and the UK: February 29 is the
 <details>
 <summary>What is the Excel formula for a leap year?</summary>
 <p>Put the year in cell A1 and use =IF(OR(MOD(A1,400)=0,AND(MOD(A1,4)=0,MOD(A1,100)&lt;&gt;0)),"Leap year","Not a leap year"). It works in both Excel and Google Sheets, and it follows the same three rules as the checker above.</p>
+</details>
+<details>
+<summary>How do I check if a year is a leap year, including century years like 1900, 2000 and 2100, and find the next February 29?</summary>
+<p>Divide the year by 4 first. If it does not divide evenly, it is not a leap year. If it does, check whether it is a century year: a century year is a leap year only when it is also divisible by 400, so 2000 was a leap year but 1900 was not and 2100 will not be. Enter any year above and the checker applies all three rules and tells you the next February 29. Example: 2028 divides by 4 and is not a century year, so it is a leap year, and February 29, 2028 falls on a Tuesday.</p>
 </details>
 </div>
 
