@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 title: Countdown Timer - Online Countdown to Any Date
 meta_title: "Countdown Timer Online: Count Down to Any Date and Time"
 description: Start a free live countdown to any date and time. Track birthdays, exams, holidays and launches in days, hours, minutes and seconds.
@@ -99,7 +99,7 @@ schema: |
                     "name": "How do I count the days till a date?",
                     "acceptedAnswer": {
                               "@type": "Answer",
-                              "text": "Enter the date above and this online countdown calculator shows the days till date live, in days, hours, minutes, and seconds. For the plain number without the ticking display, the Date Difference Calculator gives the same day count. Example: counted from November 22, 2026, May 22, 2027 is 181 days away."
+                              "text": "Enter the date above and this online countdown calculator shows the days till date live, in days, hours, minutes, and seconds. For the plain number without the ticking display, the Date Difference Calculator gives the same day count. Example: counted from January 1, 2027, May 22, 2027 is 141 days away."
                     }
           },
           {
@@ -107,7 +107,7 @@ schema: |
                     "name": "How many days until New Year?",
                     "acceptedAnswer": {
                               "@type": "Answer",
-                              "text": "Counted from Sunday, November 22, 2026, there are 40 days until New Year, Friday, January 1, 2027. Enter January 1, 2027 above, or use the New Year 2027 preset, to watch the live countdown in days, hours, minutes, and seconds."
+                              "text": "New Year 2027 falls on Friday, January 1, 2027. Enter January 1, 2027 above, or use the New Year 2027 preset, to watch the live countdown in days, hours, minutes, and seconds. For the full count and a week-by-week plan, see the How Many Days Until New Year 2027 guide."
                     }
           },
           {
@@ -131,7 +131,15 @@ schema: |
                     "name": "How do I count days till a date?",
                     "acceptedAnswer": {
                               "@type": "Answer",
-                              "text": "Pick the date in the Countdown Timer above and read the days figure. For example, May 22, 2027 is 181 days away from November 22, 2026."
+                              "text": "Pick the date in the Countdown Timer above and read the days figure. For example, May 22, 2027 is 141 days after January 1, 2027."
+                    }
+          },
+          {
+                    "@type": "Question",
+                    "name": "If I set a countdown to New Year for someone in another time zone, will it end at midnight where they are or where I am?",
+                    "acceptedAnswer": {
+                              "@type": "Answer",
+                              "text": "At midnight where they are. The share link stores the date and time without a time zone, so each device counts down to that date and time in its own local time. If you want everyone to hit zero at the same instant, agree on one time zone first, for example midnight Eastern, and convert it with the Time Zone Converter before you share the link."
                     }
           }
   ]
@@ -153,6 +161,7 @@ related_posts:
     </nav>
     <h1>Countdown <span class="accent">Timer</span></h1>
     <p class="lead">Pick a future date and watch the time tick down, live. Perfect for birthdays, exams, holidays, and launches.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="cd-name">Event name (optional)</label>
@@ -197,27 +206,27 @@ Jump straight in with a pre-built countdown. Each link opens the timer already s
 - [Valentine's Day 2027, February 14]({{ '/countdown-timer/' | relative_url }}?to=2027-02-14T00:00&label=Valentine%27s%20Day%202027)
 - [Independence Day 2027, July 4]({{ '/countdown-timer/' | relative_url }}?to=2027-07-04T00:00&label=Independence%20Day%202027)
 
-For the full Valentine's Day breakdown, with the weeks, weekdays and business days left, see the [Valentine's Day 2027 count]({{ '/blog/how-many-days-until-valentines-day/' | relative_url }}). Counting down to a birthday? The [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}) starts from your date of birth and shows the age you will turn.
+For the full Valentine's Day breakdown, with the weeks, weekdays and business days left, see the [Valentine's Day 2027 count]({{ '/blog/how-many-days-until-valentines-day/' | relative_url }}). Counting down to a birthday? The [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}) starts from your date of birth and shows the age you will turn. To work out your exact age today first, use the [Age Calculator]({{ '/age-calculator/' | relative_url }}).
 
 ## Days until a date: worked examples
 
-The most common countdown question is simply "how many days till" a date. Counted from November 22, 2026:
+The most common countdown question is simply "how many days till" a date. Worked out from January 1, 2027, which is a Friday:
 
-- **How many days till May 22?** May 22, 2027 is 181 days away.
-- **How many days until June 10?** June 10, 2027 is 200 days away.
-- **How many days until October 1?** October 1, 2027 is 313 days away.
+- **How many days till May 22?** May 22, 2027 is 141 days away: January has 30 days left after the 1st, plus 28 in February, 31 in March, 30 in April, and 22 in May (30 + 28 + 31 + 30 + 22 = 141).
+- **How many days until June 10?** June 10, 2027 is 160 days away.
+- **How many days until October 1?** October 1, 2027 is 273 days away.
 
 Enter any of these dates above to watch the live countdown, or use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) for the plain day count without the ticking display. For quick picks like 7 days from today or 2 weeks from today, the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) is faster.
 
-If you are asking how many weeks until christmas, counted from November 22, 2026 the answer is 4 weeks and 5 days: Christmas Day, Friday, December 25, 2026, is 33 days away.
+If you are asking how many weeks until Christmas, see [how many days until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}) for the full count in weeks, weekdays and business days.
 
 ## Days until New Year
 
-How many days until new year? Counted from Sunday, November 22, 2026, there are 40 days until New Year, Friday, January 1, 2027. [Start the New Year 2027 countdown]({{ '/countdown-timer/' | relative_url }}?to=2027-01-01T00:00&label=New%20Year%202027) to watch it tick down live, or pick any New Year date above. January 1, 2027 is a Friday, so the holiday falls at the end of a working week in the US. For the full count and a week-by-week plan, read [How Many Days Until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }}).
+How many days until New Year? New Year 2027 falls on Friday, January 1, 2027. [Start the New Year 2027 countdown]({{ '/countdown-timer/' | relative_url }}?to=2027-01-01T00:00&label=New%20Year%202027) to watch it tick down live, or pick any New Year date above. January 1, 2027 is a Friday, so the holiday falls at the end of a working week in the US. For the full count and a week-by-week plan, read [How Many Days Until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }}).
 
 ## Countdown to midnight
 
-A countdown to midnight ends at 00:00, the first second of the next day. The most searched one is the New Year midnight: set the timer to January 1, 2027 at 00:00 and it reaches zero as the year turns, the moment the Times Square ball drops at 11:59 PM Eastern on December 31, 2026. [Start the New Year midnight countdown]({{ '/countdown-timer/' | relative_url }}?to=2027-01-01T00:00&label=New%20Year%202027). For tonight, set the timer to tomorrow at 00:00. Counted from November 22, 2026, midnight tonight is Monday, November 23, 2026 at 00:00. A countdown to a bare date already assumes midnight at the start of that date, so picking January 1, 2027 without a time is the same midnight countdown..
+A countdown to midnight ends at 00:00, the first second of the next day. The most searched one is the New Year midnight: set the timer to January 1, 2027 at 00:00 and it reaches zero as the year turns, the moment the Times Square ball drops at 11:59 PM Eastern on December 31, 2026. [Start the New Year midnight countdown]({{ '/countdown-timer/' | relative_url }}?to=2027-01-01T00:00&label=New%20Year%202027). For tonight, set the timer to tomorrow at 00:00. Midnight is 12:00 AM in 12-hour form, and our [AM/PM vs 24-hour clock guide]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}) shows how midnight is written in both systems. A countdown to a bare date already assumes midnight at the start of that date, so picking January 1, 2027 without a time is the same midnight countdown.
 
 ## Online countdown calculator
 
@@ -225,7 +234,7 @@ An online countdown calculator is a free tool that counts the days, hours, minut
 
 To use it, enter the date in the Countdown Timer above, or pick a preset such as Thanksgiving 2026 or New Year 2027. The timer shows the remaining days first, then hours, minutes and seconds underneath, and you can copy a share link to send the same countdown to anyone.
 
-For example, counted from November 22, 2026, May 22, 2027 is 181 days away. Enter that date above to watch the live countdown, or use the Date Difference Calculator for the plain day count without the ticking display.
+For example, counted from January 1, 2027, May 22, 2027 is 141 days away. Enter that date above to watch the live countdown, or use the Date Difference Calculator for the plain day count without the ticking display.
 
 ## How the countdown stays accurate
 
@@ -244,7 +253,7 @@ What to expect in each situation:
 
 ## Worked example: counting down to Christmas 2027
 
-Set the timer on January 1, 2027 for Christmas Day, December 25, 2027, and it shows 358 days. December 25 is the 359th day of 2027, which is not a leap year, so the gap from January 1 is 358 days, and Christmas Day itself falls on a Saturday. As each midnight passes, the day count drops by one while the hours, minutes, and seconds keep ticking underneath. Counting down to this Christmas instead? See [how many days until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}).
+Set the timer on January 1, 2027 for Christmas Day, December 25, 2027, and it shows 358 days. December 25 is the 359th day of 2027, which is not a leap year, so the gap from January 1 is 358 days, and Christmas Day itself falls on a Saturday. A common year has 365 days and a leap year has 366; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}). As each midnight passes, the day count drops by one while the hours, minutes, and seconds keep ticking underneath. Counting down to this Christmas instead? See [how many days until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}).
 
 A second check: from Independence Day, July 4, 2027 to New Year, January 1, 2028 is 181 days. Both counts come from the same calendar math the Date Difference Calculator uses, so the two tools always agree.
 
@@ -265,6 +274,26 @@ For the raw number of days until an event without the live ticking, the [Date Di
 ## Daylight saving note
 
 If your countdown crosses a daylight saving change, the day count stays correct but the hour display shifts by one. The timer handles this automatically because it works from absolute timestamps, not wall-clock arithmetic.
+
+## What each input does
+
+- **Event name (optional):** a label for the display and the share link only. It changes nothing about the count.
+- **Target date and time:** the exact moment the countdown ends. A bare date means midnight at the start of that date.
+- **Start Countdown:** starts the live ticking display, which updates every second.
+- **Copy share link:** copies a link that carries the date and label, so anyone who opens it sees the same countdown.
+
+Edge inputs: an empty date shows a reminder to pick one; a past date shows that the date has passed instead of counting up; a target seconds away shows 0 days, 0 hours, 0 minutes and a few seconds.
+
+## How the countdown is calculated
+
+The formula is one subtraction: remaining time equals the target timestamp minus the current timestamp. The result is then split into days, hours, minutes and seconds (86,400 seconds per day, 3,600 per hour, 60 per minute). Your device clock supplies the current time, and it stays correct through NTP, the protocol NIST uses to distribute official US time. The page never counts ticks, so display errors cannot accumulate.
+
+## What this countdown does not do
+
+- It does not send an alarm, email or text when the countdown finishes. Keep the tab open if you need the on-screen finish signal.
+- It does not count business days only. For workdays between two dates, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
+- It does not convert the target between time zones. The share link stores the date and time without a time zone, so each device counts down to that moment in its own local time. Convert first with the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) if everyone must hit zero at the same instant.
+- It cannot count down to February 29 in a common year, because that date does not exist. The next February 29 is in 2028; see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}).
 
 ## Frequently asked questions
 
@@ -300,20 +329,20 @@ If your countdown crosses a daylight saving change, the day count stays correct 
 <p>A countdown targets a calendar moment (Christmas morning, a launch at 9 AM). A regular timer counts down a duration from now (25 minutes, 2 hours). This page does the first; for the second, a stopwatch or duration timer is the right tool.</p>
 </details>
 <details>
+<summary>Will it notify me when the countdown finishes?</summary>
+<p>The page shows a clear "time's up" state when the moment arrives, but browser pages cannot reliably play alarms after the tab is closed or the device sleeps: operating systems suspend background pages and may block the sound. Keep the tab open if you need the on-screen finish signal.</p>
+</details>
+<details>
 <summary>How do I count the days till a date?</summary>
-<p>Enter the date above and this online countdown calculator shows the days till date live, in days, hours, minutes, and seconds. For the plain number without the ticking display, the Date Difference Calculator gives the same day count. Example: counted from November 22, 2026, May 22, 2027 is 181 days away.</p>
+<p>Enter the date above and this online countdown calculator shows the days till date live, in days, hours, minutes, and seconds. For the plain number without the ticking display, the Date Difference Calculator gives the same day count. Example: counted from January 1, 2027, May 22, 2027 is 141 days away.</p>
 </details>
 <details>
 <summary>How many days until New Year?</summary>
-<p>Counted from Sunday, November 22, 2026, there are 40 days until New Year, Friday, January 1, 2027. Enter January 1, 2027 above, or use the New Year 2027 preset, to watch the live countdown in days, hours, minutes, and seconds.</p>
+<p>New Year 2027 falls on Friday, January 1, 2027. Enter January 1, 2027 above, or use the <a href="/countdown-timer/?to=2027-01-01T00:00&label=New%20Year%202027">New Year 2027 preset</a>, to watch the live countdown in days, hours, minutes, and seconds. For the full count and a week-by-week plan, see <a href="/blog/how-many-days-until-new-year/">How Many Days Until New Year 2027</a>.</p>
 </details>
 <details>
 <summary>What is a countdown to midnight?</summary>
 <p>A countdown to midnight ends at 00:00, the first second of the next day. The most searched one is the New Year midnight: set the timer to January 1, 2027 at 00:00 and it reaches zero as the year turns. A countdown to a bare date already assumes midnight at the start of that date.</p>
-</details>
-<details>
-<summary>Will it notify me when the countdown finishes?</summary>
-<p>The page shows a clear "time's up" state when the moment arrives, but browser pages cannot reliably play alarms after the tab is closed or the device sleeps: operating systems suspend background pages and may block the sound. Keep the tab open if you need the on-screen finish signal.</p>
 </details>
 <details>
 <summary>What is an online countdown calculator?</summary>
@@ -321,7 +350,11 @@ If your countdown crosses a daylight saving change, the day count stays correct 
 </details>
 <details>
 <summary>How do I count days till a date?</summary>
-<p>Pick the date in the Countdown Timer above and read the days figure. For example, May 22, 2027 is 181 days away from November 22, 2026.</p>
+<p>Pick the date in the Countdown Timer above and read the days figure. For example, May 22, 2027 is 141 days after January 1, 2027.</p>
+</details>
+<details>
+<summary>If I set a countdown to New Year for someone in another time zone, will it end at midnight where they are or where I am?</summary>
+<p>At midnight where they are. The share link stores the date and time without a time zone, so each device counts down to that date and time in its own local time. If you want everyone to hit zero at the same instant, agree on one time zone first, for example midnight Eastern, and convert it with the <a href="/time-zone-converter/">Time Zone Converter</a> before you share the link.</p>
 </details>
 </div>
 
