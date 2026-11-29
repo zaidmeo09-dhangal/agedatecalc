@@ -2,8 +2,8 @@
 layout: default
 title: About AgeDateCalc | Free Date and Time Tools
 meta_title: About AgeDateCalc - Free Date and Time Tools
-description: Learn what AgeDateCalc is, who builds it, and how our eleven free date and time tools work. No sign-up. Anonymous analytics only, and your dates stay in your browser unless you share them.
-last_modified_at: 2026-11-24
+description: What is AgeDateCalc, who builds it, and how do the eleven free date and time tools work? No sign-up, and your dates stay in your browser.
+last_modified_at: 2026-11-29
 permalink: /about/
 schema: |
   {
@@ -54,13 +54,20 @@ schema: |
       <h2><span class="licon">📐</span> How dates are calculated</h2>
       <p>All calculations follow the Gregorian calendar, the calendar used in the United States, the United Kingdom, and Canada. A normal year has 365 days, and a leap year has 366 days, with the extra day added as February 29.</p>
       <p>A year is a leap year if it can be divided by 4, except for century years such as 1900, which must be divisible by 400 to count as leap years. That is why 2024 was a leap year, 1900 was not, and 2000 was. Our tools apply this rule every time, so ages and day counts stay correct across February 29 and across year boundaries.</p>
-      <p style="margin-bottom:0">Time zone and daylight saving calculations use current standard time and daylight saving rules. Clocks move forward in spring and back in fall in the regions that observe daylight saving, and our converter applies the rule in force on the date you enter, not a fixed offset. That matters most around the changeover dates, when a fixed offset would give the wrong time.</p>
+      <p>Time zone and daylight saving calculations use current standard time and daylight saving rules. Clocks move forward in spring and back in fall in the regions that observe daylight saving, and our converter applies the rule in force on the date you enter, not a fixed offset. That matters most around the changeover dates, when a fixed offset would give the wrong time.</p>
+      <p style="margin-bottom:0">Date counts use calendar math on real calendar anchors, and day counts use UTC civil arithmetic, so time zones and daylight saving cannot shift a date by a day. The tools never use approximations like 365.25 days per year. Months land on calendar anchors, so a month from January 31 lands on the last day of February, and leap years are handled by the real calendar rules above.</p>
     </div>
 
     <div class="legal-card legal-summary">
       <h2><span class="licon">✅</span> Sources and method</h2>
       <p>Every result is checked with real dates before it goes live. We test each tool with known dates, including February 29 in leap years, year boundaries, and daylight saving changeovers, and we check the results against official sources before publishing a tool or an update.</p>
+      <p>Our guides name the official sources they rely on. Depending on the topic, those sources include the U.S. Social Security Administration, the Office of Personnel Management, the National Institute of Standards and Technology, IANA, timeanddate.com, Congress.gov, the CDC, Cornell LII, and govinfo. Each guide cites the sources for its own topic, and the math in a guide matches the math its tool does.</p>
       <p style="margin-bottom:0">If a calculation ever looks wrong, tell us through the contact page with the exact dates you entered. The AgeDateCalc Team reads every message and checks every report against the same method before fixing it.</p>
+    </div>
+
+    <div class="legal-card legal-summary">
+      <h2><span class="licon">👥</span> Meet the team</h2>
+      <p style="margin-bottom:0">The site is built and maintained by the <a href="{{ '/team/' | relative_url }}">AgeDateCalc Team</a>, a small team that builds and verifies the tools and guides. You can reach the team at <a href="mailto:hello@agedatecalc.com">hello@agedatecalc.com</a> or through the <a href="{{ '/contact/' | relative_url }}">contact page</a>.</p>
     </div>
 
     <h2 class="section-title">What we offer</h2>
