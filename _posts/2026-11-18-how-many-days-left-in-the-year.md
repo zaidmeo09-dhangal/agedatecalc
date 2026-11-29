@@ -3,7 +3,7 @@ layout: post
 title: "How Many Days Are Left in the Year? 2026 Count"
 slug: how-many-days-left-in-the-year
 date: '2026-11-18'
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 status: Published
 author: AgeDateCalc Team
 category: Countdowns
@@ -18,8 +18,8 @@ secondary_keywords:
 - days left in 2026
 - how many weeks left in 2026
 meta_title: "How Many Days Are Left in the Year? 2026 Count"
-meta_description: "Count the days, business days and weekends left in 2026, with the year progress, a month-by-month table and a week-by-week year-end plan."
-excerpt: "Count the days, business days and weekends left in 2026, with the year progress, a month-by-month table and a week-by-week year-end plan."
+meta_description: "See how much of 2026 is left: days, business days and weekends, year progress by month, holidays left and a week-by-week year-end plan."
+excerpt: "See how much of 2026 is left: days, business days and weekends, year progress by month, holidays left and a week-by-week year-end plan."
 featured_image: /assets/images/how-many-days-left-in-the-year.webp
 image_alt: A classic brass hourglass with sand running down on a wooden table against a dark background
 read_time: 6 min read
