@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "How to Count Business Days Between Two Dates"
+title: "Business Days Between Two Dates: Count Work Days Only"
 slug: how-to-count-business-days-between-two-dates
 date: '2026-11-12'
-last_modified_at: 2026-11-13
+last_modified_at: 2026-11-29
 status: Published
 author: AgeDateCalc Team
 category: Business Days
@@ -16,9 +16,9 @@ secondary_keywords:
 - business days between two dates
 - count workdays between dates
 - NETWORKDAYS formula
-meta_title: "How to Count Business Days Between Two Dates"
-meta_description: "Count business days between two dates by removing weekends and US federal holidays. Three-step method, 2027 holiday list, and a NETWORKDAYS example."
-excerpt: "Count business days between two dates by removing weekends and US federal holidays. Three-step method, 2027 holiday list, and a NETWORKDAYS example."
+meta_title: "Business Days Between Two Dates: Count Work Days Only"
+meta_description: "Work out business days between two dates by hand. Skip weekends and US federal holidays with a three-step method, the 2027 holiday list and NETWORKDAYS."
+excerpt: "Work out business days between two dates by hand. Skip weekends and US federal holidays with a three-step method, the 2027 holiday list and NETWORKDAYS."
 featured_image: /assets/images/how-to-count-business-days-between-two-dates.webp
 image_alt: A tidy office desk with a laptop, planner and calendar for planning workdays
 read_time: 7 min read
