@@ -3,7 +3,7 @@ layout: post
 title: "How to Convert Time Zones: UTC Method and Examples"
 slug: how-to-convert-time-zones
 date: '2026-11-22'
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 status: Published
 author: AgeDateCalc Team
 category: Time & Time Zones
@@ -50,7 +50,13 @@ faqs_raw: 'What is the formula to convert time zones?
 
   How do I convert a time zone for a past or future date?
 
-  Look up the offset that applied on that exact date, because daylight saving moves offsets twice a year. The IANA time zone database holds the full history of every offset change.'
+  Look up the offset that applied on that exact date, because daylight saving moves offsets twice a year. The IANA time zone database holds the full history of every offset change.
+
+  ---
+
+  How do I convert a meeting time across time zones, handle daylight saving and the date line, and still send an invite everyone reads correctly?
+
+  Convert the proposed time to UTC first, then add each destination offset, and check the offset that applied on the meeting date, because daylight saving moves it twice a year. If the conversion crosses the date line, check the date as well as the time, then send the invite from a calendar app with the UTC time in the message, for example 2:00 PM UTC, and write the offset next to each local time so nobody reads the abbreviation two ways.'
 permalink: /blog/how-to-convert-time-zones/
 tool_url: /time-zone-converter/
 tool_name: Time Zone Converter
@@ -62,9 +68,7 @@ To convert a time zone, convert the source time to UTC first, then add the desti
 
 ## The UTC method in 2 steps
 
-Step 1: take the source time and subtract the source offset to get UTC. A place at UTC-5 is 5 hours behind UTC, so subtracting a negative offset adds 5 hours. Step 2: take that UTC time and add the destination offset. UTC+0 stays the same, UTC-8 loses 8 hours, and UTC+5:30 gains 5 hours and 30 minutes.
-
-Do not skip UTC and count straight from one city to the other. That works only when you already know the gap, and the gap changes twice a year with daylight saving. Of the methods to convert time zones that guides use, the UTC method never depends on remembering a gap.
+The method has two steps: subtract the source offset to reach UTC, then add the destination offset. That is the whole method. Do not skip UTC and count straight from one city to the other, because the gap changes twice a year with daylight saving. The [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) page shows the same steps worked through in its hand method, so check any conversion there before you send an invite.
 
 ## Worked example 1: New York to London, winter
 
@@ -96,7 +100,7 @@ The UTC method handles these zones the same way, because the offset is just a nu
 
 Crossing the International Date Line changes the date as well as the time. Monday, July 20, 2026, 3:00 PM in Honolulu is Tuesday, July 21, 2026, 1:00 PM in Auckland. The clock times look close, 3:00 PM and 1:00 PM, but the real gap is 22 hours, and the two cities are on different days.
 
-Honolulu is UTC-10 and Auckland is on New Zealand Standard Time in July, UTC+12. So 3:00 PM Monday minus UTC-10 equals 1:00 AM Tuesday UTC, plus UTC+12 equals 1:00 PM Tuesday in Auckland. After every conversion, check the date, not just the time: landing on the wrong day is worse than landing an hour off. If the date did move, the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) counts the exact days between the two dates.
+Honolulu is UTC-10 and Auckland is on New Zealand Standard Time in July, UTC+12. So 3:00 PM Monday minus UTC-10 equals 1:00 AM Tuesday UTC, plus UTC+12 equals 1:00 PM Tuesday in Auckland. After every conversion, check the date, not just the time: landing on the wrong day is worse than landing an hour off. The same date shift matters for birthdays: if you were born near the date line, the [Age Calculator]({{ '/age-calculator/' | relative_url }}) works from your birth date to give your exact age. If the date did move, the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) counts the exact days between the two dates.
 
 ## Abbreviations that lie
 
@@ -106,9 +110,7 @@ Write the UTC offset every time, for example 3:00 PM EST (UTC-5) or 3:00 PM IST 
 
 ## Scheduling meetings across time zones
 
-Pick the date first, then convert everyone to UTC, then send the invite from a calendar app. The date matters because daylight saving can move the gap before the meeting happens. In January, when all three are on standard time, the window that suits New York, London and Los Angeles is 9:00 AM to 12:00 PM in New York, 2:00 PM to 5:00 PM in London and 6:00 AM to 9:00 AM in Los Angeles.
-
-Send the invite from a calendar app, not a message, so each person sees the time in their own zone and the app moves it if daylight saving changes. Put the UTC time in the message too, for example 2:00 PM UTC. And keep the [AM/PM vs 24-Hour Clock](/blog/am-pm-vs-24-hour-clock/) difference in mind: 2:00 PM is 14:00, and a 12-hour clock with no AM or PM is a missed meeting.
+Pick the date first, then convert everyone to UTC, then send the invite from a calendar app so each person sees the time in their own zone and the app moves it if daylight saving changes. The date matters because daylight saving can move the gap before the meeting happens. The [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) page lists the best meeting hours across US time zones, so check the window there before you book. Put the UTC time in the message too, for example 2:00 PM UTC. And keep the [AM/PM vs 24-Hour Clock](/blog/am-pm-vs-24-hour-clock/) difference in mind: 2:00 PM is 14:00, and a 12-hour clock with no AM or PM is a missed meeting.
 
 ## Offset table: US, UK, Canada and EU
 
@@ -123,7 +125,7 @@ Send the invite from a calendar app, not a message, so each person sees the time
 | Paris | CET, UTC+1 | CEST, UTC+2 |
 | Berlin | CET, UTC+1 | CEST, UTC+2 |
 
-Standard time is winter; daylight saving is summer.
+Standard time is winter; daylight saving is summer. Year length matters for dates too: 2027 is a common year with 365 days, and [How Many Days Are in a Year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}) explains how a leap year adds a day and shifts later dates.
 
 ## FAQ
 
@@ -146,6 +148,10 @@ It changes the date as well as the time. A time late in the day on one side of t
 ### How do I convert a time zone for a past or future date?
 
 Look up the offset that applied on that exact date, because daylight saving moves offsets twice a year. The IANA time zone database holds the full history of every offset change.
+
+### How do I convert a meeting time across time zones, handle daylight saving and the date line, and still send an invite everyone reads correctly?
+
+Convert the proposed time to UTC first, then add each destination offset, and check the offset that applied on the meeting date, because daylight saving moves it twice a year. If the conversion crosses the date line, check the date as well as the time, then send the invite from a calendar app with the UTC time in the message, for example 2:00 PM UTC, and write the offset next to each local time so nobody reads the abbreviation two ways.
 
 Sources: [IANA Time Zone Database](https://www.iana.org/time-zones) and [NIST](https://www.nist.gov/pml/time-and-frequency-division).
 
