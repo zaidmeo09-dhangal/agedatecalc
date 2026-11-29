@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-22
+last_modified_at: 2026-11-29
 meta_title: "Birthday Countdown: Days Until Your Birthday"
 description: Count down to your next birthday in days, hours, minutes and seconds. See the weekday of your next birthday and the age you will turn. Free, no sign-up.
 permalink: /birthday-countdown/
@@ -74,7 +74,7 @@ schema: |
             "name": "How do I calculate the days until my next birthday?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Find the next occurrence of your birth month and day. If this year's birthday has already passed, use next year's date, then subtract today. For example, counted from Sunday, November 22, 2026, someone born on June 15 has their next birthday on Tuesday, June 15, 2027, which is 205 days away. Enter your date of birth on this page and the countdown does it live."
+              "text": "Find the next occurrence of your birth month and day. If this year's birthday has already passed, use next year's date, then subtract today. For example, counted from Friday, January 1, 2027, someone born on June 15 has their next birthday on Tuesday, June 15, 2027, which is 165 days away. Enter your date of birth on this page and the countdown does it live."
             }
           },
           {
@@ -90,7 +90,15 @@ schema: |
             "name": "When is my next milestone birthday?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Milestone birthdays in the US are 18, 21, 30, 40, 50, 65, and 100. At 18 you can vote, at 21 you can buy alcohol, at 30 you can serve in the US Senate, at 40 federal age discrimination protection begins, at 50 you can join AARP, and at 65 Medicare eligibility begins. Enter your date of birth on this page and the countdown shows the age you will turn, so you can see which milestone comes next."
+              "text": "Milestone birthdays in the US are 18, 21, 30, 40, 50, 65, and 100. At 18 you can vote, at 21 you can buy alcohol, at 30 you can serve in the US Senate, at 40 federal age discrimination protection begins, at 50 you can join AARP, and at 65 Medicare eligibility begins. Enter your date of birth above and the countdown shows the age you will turn, so you can see which milestone comes next."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "If my birthday is on December 31 and I check the countdown on January 1, will it show 364 days or 365 days?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "364 days. January 1, 2027 to December 31, 2027 is 364 days, because 2027 is not a leap year and the count runs from the start of January 1 to the start of December 31. Enter your date of birth above and the live countdown shows the exact figure for today."
             }
           }
         ]
@@ -112,6 +120,7 @@ related_posts:
     </nav>
     <h1>Birthday <span class="accent">Countdown</span></h1>
     <p class="lead">How long until your next birthday? Enter your date of birth and watch the days, hours, minutes, and seconds tick down, live.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="bc-dob">Your date of birth</label>
@@ -139,15 +148,15 @@ Your next birthday is the next occurrence of your birth month and day. The count
 
 ## Worked example: born June 15, 1990
 
-Take someone born on June 15, 1990. Their next birthday after November 22, 2026 is Tuesday, June 15, 2027, which is 205 days later, and they turn 37. The weekday moves because 365 days is 52 weeks plus one day, so a birthday lands one weekday later each year, or two weekdays later after a leap year.
+Take someone born on June 15, 1990. Their next birthday after January 1, 2027 is Tuesday, June 15, 2027, which is 165 days later, and they turn 37. The weekday moves because 365 days is 52 weeks plus one day, so a birthday lands one weekday later each year, or two weekdays later after a leap year.
 
 ## What weekday will your birthday be?
 
-Birthdays move forward one weekday each year, or two weekdays after a leap year. That is why the same date is rarely on the same weekday two years in a row, and why a birthday that falls on a weekend one year is usually on a weekday the next. If you want a birthday on a Saturday, this countdown tells you which year to watch for.
+Birthdays move forward one weekday each year, or two weekdays after a leap year. That is why the same date is rarely on the same weekday two years in a row, and why a birthday that falls on a weekend one year is usually on a weekday the next. A common year has 365 days and a leap year has 366; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}). If you want a birthday on a Saturday, this countdown tells you which year to watch for.
 
 ## February 29 birthdays
 
-If you were born on February 29, your birthday only exists in leap years. In non-leap years this countdown counts to March 1, the most common legal convention, and the same one our [Age Calculator]({{ '/age-calculator/' | relative_url }}) uses. The next February 29 is in 2028, which falls on a Tuesday. To check any year, use the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}).
+If you were born on February 29, your birthday only exists in leap years. In non-leap years this countdown counts to March 1, the most common legal convention, and the same one our [Age Calculator]({{ '/age-calculator/' | relative_url }}) uses. The next February 29 is in 2028, which falls on a Tuesday. To check any year, use the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}), or see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full list of leap years from 2024 to 2032.
 
 ## What is a golden birthday?
 
@@ -166,11 +175,11 @@ For example, someone born on June 15, 1990 had their golden birthday on Wednesda
 
 Take your birth month and day, then find the next time that date comes around:
 
-1. **Start from today.** Counted from Sunday, November 22, 2026, the next birthday for someone born on June 15 is in 2027, because June 15, 2026 has already passed.
+1. **Start from today.** Counted from Friday, January 1, 2027, the next birthday for someone born on June 15 is in 2027, because June 15, 2026 has already passed.
 2. **If this year's birthday has already passed, use next year's date.** If it has not happened yet, use this year's date.
 3. **Subtract today from that date.** The result is the number of days until your next birthday.
 
-Worked example: someone born on June 15, 1990 has their next birthday on Tuesday, June 15, 2027, which is 205 days after November 22, 2026, and they turn 37. Enter your own date of birth in the countdown above and the tool does the same steps live, ticking down in days, hours, minutes, and seconds.
+Worked example: someone born on June 15, 1990 has their next birthday on Tuesday, June 15, 2027, which is 165 days after January 1, 2027, and they turn 37. Enter your own date of birth in the countdown above and the tool does the same steps live, ticking down in days, hours, minutes, and seconds. The countdown ends at midnight, which is 12:00 AM; our [AM/PM vs 24-hour clock guide]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}) explains how midnight is written in both systems.
 
 You can do the same count in a spreadsheet. Put your date of birth in cell A1 and use this formula, which works in both Excel and Google Sheets:
 
@@ -191,7 +200,7 @@ Some birthdays change what you can legally do in the US. These are the ones peop
 | 50 | You can join AARP. |
 | 65 | Medicare eligibility begins. |
 
-Laws vary by state for things like driving and marriage, so check your state for those. The countdown above shows the age you will turn, so a milestone year is easy to spot. For the full guide to working out an exact age, see [how to calculate age]({{ '/blog/how-to-calculate-age/' | relative_url }}).
+Laws vary by state for things like driving and marriage, so check your state for those. The countdown above shows the age you will turn, so a milestone year is easy to spot. For the full guide to working out an exact age, see [how to calculate age]({{ '/blog/how-to-calculate-age/' | relative_url }}). The milestone ages follow US federal law: voting at 18 under the 26th Amendment, drinking at 21 under the National Minimum Drinking Age Act, Senate service at 30 under the US Constitution, age discrimination protection at 40 under the Age Discrimination in Employment Act, and Medicare eligibility at 65 under the Social Security Administration.
 
 ## Golden birthdays for every birth day
 
@@ -214,6 +223,19 @@ These two tools answer different questions. The birthday countdown answers "how 
 Use the countdown when you are planning: a party, a gift, a trip, or a reminder. Use the age calculator when you need your exact age: a form, an application, a milestone, or a simple "how old am I?" check.
 
 Both tools use the same date math, so they never disagree. Your next birthday from the countdown and your age from the age calculator are two views of the same birth date. If you want the gap between any two dates instead, the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) covers that.
+
+## What the countdown needs from you
+
+The only input is your date of birth. The tool finds your next birthday, works out the age you will turn, and ticks down to midnight at the start of that day in your local time. The rule is: take the next occurrence of your birth month and day, use this year if it has not happened yet and next year if it has, then subtract today.
+
+Edge inputs: a date of birth in the future is rejected; a birthday that falls today shows a happy birthday message instead of a countdown; a February 29 birthday counts to March 1 in a common year and to February 29 itself in a leap year.
+
+## What this countdown does not do
+
+- It does not count down to a time of day. The countdown always ends at midnight at the start of your birthday.
+- It does not store your date of birth anywhere. It stays in your browser unless you click Copy share link, which puts it in the link URL.
+- It does not check state laws. The milestone ages in the table are US federal ages; driving, marriage and other ages vary by state.
+- It does not count business days. For delivery windows counted in workdays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
 
 ## Frequently asked questions
 
@@ -242,7 +264,7 @@ Both tools use the same date math, so they never disagree. Your next birthday fr
 </details>
 <details>
 <summary>How do I calculate the days until my next birthday?</summary>
-<p>Find the next occurrence of your birth month and day. If this year's birthday has already passed, use next year's date, then subtract today. For example, counted from Sunday, November 22, 2026, someone born on June 15 has their next birthday on Tuesday, June 15, 2027, which is 205 days away. Enter your date of birth above and the countdown does it live.</p>
+<p>Find the next occurrence of your birth month and day. If this year's birthday has already passed, use next year's date, then subtract today. For example, counted from Friday, January 1, 2027, someone born on June 15 has their next birthday on Tuesday, June 15, 2027, which is 165 days away. Enter your date of birth above and the countdown does it live.</p>
 </details>
 <details>
 <summary>What is a golden birthday?</summary>
@@ -251,6 +273,10 @@ Both tools use the same date math, so they never disagree. Your next birthday fr
 <details>
 <summary>When is my next milestone birthday?</summary>
 <p>Milestone birthdays in the US are 18, 21, 30, 40, 50, 65, and 100. At 18 you can vote, at 21 you can buy alcohol, at 30 you can serve in the US Senate, at 40 federal age discrimination protection begins, at 50 you can join AARP, and at 65 Medicare eligibility begins. Enter your date of birth above and the countdown shows the age you will turn, so you can see which milestone comes next.</p>
+</details>
+<details>
+<summary>If my birthday is on December 31 and I check the countdown on January 1, will it show 364 days or 365 days?</summary>
+<p>364 days. January 1, 2027 to December 31, 2027 is 364 days, because 2027 is not a leap year and the count runs from the start of January 1 to the start of December 31. Enter your date of birth above and the live countdown shows the exact figure for today.</p>
 </details>
 </div>
 
