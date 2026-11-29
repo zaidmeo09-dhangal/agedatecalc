@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-17
+last_modified_at: 2026-11-29
 meta_title: "Age Calculator - Exact Age in Years, Months and Days"
 description: Calculate your exact age from your date of birth in years, months and days. See total days lived, your weekday born and days until your next birthday. Free.
 permalink: /age-calculator/
@@ -100,6 +100,14 @@ schema: |
               "@type": "Answer",
               "text": "Subtract 21 from the year you want to turn 21. To turn 21 in 2026, you must be born in 2005. To turn 21 in 2027, you must be born in 2006. If you search for the date born to be 21, the rule is the same: your birth year is the target year minus 21. In the US, 21 is the legal age for buying alcohol."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I work out my exact age in years, months and days from my date of birth, including leap years and month ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Count full years from your birth date first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative, and leap days are counted exactly because the count walks the real calendar. Example: born June 15, 1990, measured October 19, 2026, the answer is 36 years, 4 months, 4 days, or 13,275 days. Enter your birth date above and the calculator does the same counting for you."
+            }
           }
         ]
       }
@@ -120,6 +128,7 @@ related_posts:
     </nav>
     <h1>Age <span class="accent">Calculator</span></h1>
     <p class="lead">Enter your date of birth to get your exact age in years, months, and days, plus total days lived and your next birthday countdown.</p>
+    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="tool-dob">Date of birth</label>
@@ -150,6 +159,10 @@ Comparing two dates instead of a birth date and today? The [Date Difference Calc
 
 Want to save or share the result? Use the Copy share link button to get a link that reopens your exact calculation.
 
+## What the date of birth input means
+
+Enter the full date of birth: day, month and year. The calculator uses calendar dates only, so no time of day is needed and time zones cannot change the answer. A date in the future is not accepted, because an age from a future birth date does not exist yet, so the tool asks for a valid date in the past instead. Leaving the field blank shows a prompt to pick a date first. Your birth date stays in your browser and is never sent to a server, unless you click Copy share link, which puts it in the link URL.
+
 ## How the calculator counts your age
 
 The tool counts whole calendar years, then whole calendar months, then leftover days:
@@ -159,7 +172,7 @@ The tool counts whole calendar years, then whole calendar months, then leftover 
 3. Then count the leftover days.
 4. Months land on calendar anchors: a month from January 31 lands on the last day of February, so the leftover days never go negative.
 
-No approximations like 365.25 days per year, so month ends and leap years come out exact. For the full manual method with harder cases, see our guide on [how to calculate your exact age]({{ '/blog/how-to-calculate-age/' | relative_url }}).
+No approximations like 365.25 days per year, so month ends and leap years come out exact. The counting follows the Gregorian calendar, the same calendar your phone uses. The retirement ages in the table below come from the SSA, linked there. For the full manual method with harder cases, see our guide on [how to calculate your exact age]({{ '/blog/how-to-calculate-age/' | relative_url }}).
 
 ## Worked example, step by step
 
@@ -169,7 +182,7 @@ Born **June 15, 1990**, measured **October 19, 2026**:
 2. 4 full months reach October 15, 2026.
 3. 4 leftover days reach October 19, 2026.
 
-The answer is **36 years, 4 months, 4 days**, or **13,275 days** in total. June 15, 1990 was a Friday.
+The answer is **36 years, 4 months, 4 days**, or **13,275 days** in total. June 15, 1990 was a Friday. That total counts every day including leap days; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}) for why some years have 366 days.
 
 Notice the same count one day earlier, on October 14: three full months reach September 15, and 29 leftover days reach October 14, giving 3 months and 29 days instead. Adding days to a date instead? Try the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}).
 
@@ -177,7 +190,7 @@ Notice the same count one day earlier, on October 14: three full months reach Se
 
 Leap day birthdays are handled with the most common convention: in non-leap years, your birthday is counted on March 1. Your total days lived remain exact regardless.
 
-Example: born February 29, 2012, you are still 12 on February 28, 2025, and turn 13 on March 1. A leap year is any year divisible by 4, except century years, which must also be divisible by 400. Learn more in [what is a leap year]({{ '/blog/what-is-a-leap-year/' | relative_url }}), or check any year with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}).
+Example: born February 29, 2012, you are still 12 on February 28, 2025, and turn 13 on March 1. A leap year is any year divisible by 4, except century years, which must also be divisible by 400. Learn more in [what is a leap year]({{ '/blog/what-is-a-leap-year/' | relative_url }}), or check any year with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}). The next February 29 is in 2028; see [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full 2028 list.
 
 ## Why age calculators sometimes disagree
 
@@ -186,6 +199,12 @@ Three causes explain nearly every disagreement:
 1. **Month-end handling.** January 31 to February 28 is counted as one month by some tools and 28 days by others.
 2. **February 29 birthdays.** Some tools advance the birthday on February 28 in non-leap years, others on March 1.
 3. **Time-zone effects near midnight.** Tools that use timestamps instead of calendar dates can flip the result by a day around midnight. This calculator uses calendar dates only, so time zones cannot move its answers.
+
+## What this tool does not do
+
+- It always measures from your birth date to today. To find your age on a specific past or future date, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+- It counts whole calendar days only. It does not count hours, minutes or seconds of age, and it does not use the time of day you were born.
+- It does not give legal advice. The retirement and legal ages on this page are general US milestones; the SSA counts you as reaching an age the day before your birthday, and local rules can differ.
 
 ## Your age and US retirement milestones
 
@@ -255,12 +274,16 @@ Replace birth_date with the cell holding the date of birth. Microsoft warns agai
 <p>No. The calculation runs entirely in your browser. Your birth date is never sent to a server, saved in a database, or used for anything except producing your result on the page. The only exception is if you click Copy share link, which puts your birth date in the link URL. Closing the tab erases it.</p>
 </details>
 <details>
+<summary>How do I calculate age by hand in years, months, and days?</summary>
+<p>Count full years first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative. Example: October 19, 2026 minus June 15, 1990 gives 36 years, 4 months, 4 days. Our <a href="/blog/how-to-calculate-age/">step-by-step guide</a> walks through harder cases like month ends.</p>
+</details>
+<details>
 <summary>What year was I born in to turn 21?</summary>
 <p>Subtract 21 from the year you want to turn 21. To turn 21 in 2026, you must be born in 2005. To turn 21 in 2027, you must be born in 2006. If you search for the date born to be 21, the rule is the same: your birth year is the target year minus 21. In the US, 21 is the legal age for buying alcohol, and it is also the age on the milestones table above.</p>
 </details>
 <details>
-<summary>How do I calculate age by hand in years, months, and days?</summary>
-<p>Count full years first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative. Example: October 19, 2026 minus June 15, 1990 gives 36 years, 4 months, 4 days. Our <a href="/blog/how-to-calculate-age/">step-by-step guide</a> walks through harder cases like month ends.</p>
+<summary>How do I work out my exact age in years, months and days from my date of birth, including leap years and month ends?</summary>
+<p>Count full years from your birth date first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative, and leap days are counted exactly because the count walks the real calendar. Example: born June 15, 1990, measured October 19, 2026, the answer is 36 years, 4 months, 4 days, or 13,275 days. Enter your birth date above and the calculator does the same counting for you.</p>
 </details>
 </div>
 
