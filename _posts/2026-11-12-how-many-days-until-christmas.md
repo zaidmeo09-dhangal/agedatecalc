@@ -3,7 +3,7 @@ layout: post
 title: "How Many Days Until Christmas? 2026 Countdown"
 slug: how-many-days-until-christmas
 date: '2026-11-12'
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 status: Published
 author: AgeDateCalc Team
 category: Countdowns
@@ -99,7 +99,7 @@ The answer depends on what you are counting. All three counts below start from N
 | Weekdays | Monday to Friday, November 23 to December 25, 2026 | 25 |
 | Business days | Weekdays minus Thanksgiving, November 26, 2026, and Christmas Day | 23 |
 
-The 33 counts every day up to and including Christmas Day. The 32 counts only the days before it. Of those 32 days, 24 are weekdays and 8 are weekend days. Thanksgiving falls on Thursday, November 26, 2026, so removing it from the weekdays, and removing Christmas Day itself, leaves 23 business days for shopping, shipping, and work before Christmas.
+The 33 counts every day up to and including Christmas Day. The 32 counts only the days before it. Of those 32 days, 24 are weekdays and 8 are weekend days. Thanksgiving falls on Thursday, November 26, 2026, so removing it from the weekdays, and removing Christmas Day itself, leaves 23 business days for shopping, shipping, and work before Christmas. For the shopping count alone, see [how many shopping days until Christmas 2026]({{ '/blog/how-many-shopping-days-until-christmas-2026/' | relative_url }}), which counts the Monday to Saturday shopping days through Christmas Eve and gives the USPS mail-by dates.
 
 <img src="{{ '/assets/images/how-many-days-until-christmas-stocking.webp' | relative_url }}" alt="A red Christmas stocking and shiny red ornaments hanging on a Christmas tree" width="1200" height="630" loading="lazy">
 
