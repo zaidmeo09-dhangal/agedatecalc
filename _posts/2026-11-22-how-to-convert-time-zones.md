@@ -3,9 +3,9 @@ layout: post
 title: "How to Convert Time Zones: UTC Method and Examples"
 slug: how-to-convert-time-zones
 date: '2026-11-22'
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Time & Time Zones
 tags:
 - how to convert time zones
