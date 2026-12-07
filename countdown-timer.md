@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 title: Countdown Timer - Online Countdown to Any Date
 meta_title: "Countdown Timer Online: Count Down to Any Date and Time"
 description: Start a free live countdown to any date and time. Track birthdays, exams, holidays and launches in days, hours, minutes and seconds.
@@ -218,7 +218,7 @@ The most common countdown question is simply "how many days till" a date. Worked
 
 Enter any of these dates above to watch the live countdown, or use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) for the plain day count without the ticking display. For quick picks like 7 days from today or 2 weeks from today, the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) is faster.
 
-If you are asking how many weeks until Christmas, see [how many days until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}) for the full count in weeks, weekdays and business days.
+If you are asking how many weeks until Christmas, see [how many days until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}) for the full count in weeks, weekdays and business days. If you are shopping for Christmas 2026, see [how many shopping days until Christmas 2026]({{ '/blog/how-many-shopping-days-until-christmas-2026/' | relative_url }}), with the week-by-week shopping count and the USPS mail-by dates.
 
 ## Days until New Year
 
