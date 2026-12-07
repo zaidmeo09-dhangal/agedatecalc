@@ -161,7 +161,7 @@ Each checkpoint is one Friday with one job. If you miss one, pick the plan up at
 - **December 18, 13 days left:** wrap gifts, confirm plans, buy food that keeps.
 - **December 25, 6 days left:** Christmas Day. Enjoy it, then do the final New Year prep in the week that follows.
 
-For the full New Year count and plan, read [How Many Days Until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }}). For the Christmas count, read [How Many Weeks Until Christmas]({{ '/blog/how-many-weeks-until-christmas/' | relative_url }}). For the total days in the year, including leap years, read [How Many Days in a Year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}).
+For the full New Year count and plan, read [How Many Days Until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }}). For the Christmas count, read [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}). For the total days in the year, including leap years, read [How Many Days in a Year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}).
 
 ## FAQ
 
@@ -188,7 +188,7 @@ Yes. December 31, 2026 is a Thursday and it is not a federal holiday, so it coun
 ## Related guides
 
 - [How Many Days Until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }})
-- [How Many Weeks Until Christmas]({{ '/blog/how-many-weeks-until-christmas/' | relative_url }})
+- [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }})
 - [How Many Days in a Year]({{ '/blog/how-many-days-in-a-year/' | relative_url }})
 - [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }})
 
