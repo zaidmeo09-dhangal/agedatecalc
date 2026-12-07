@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 title: Online Stopwatch with Lap Times - Free
 meta_title: "Online Stopwatch with Lap Times - Free & Precise"
 description: Free online stopwatch with lap and split times. Time workouts, study sessions and races with start, pause, reset and lap recording. No sign-up.
@@ -121,7 +121,7 @@ related_posts:
     </nav>
     <h1>Online <span class="accent">Stopwatch</span></h1>
     <p class="lead">A clean stopwatch with lap times. Time workouts, study sessions, races, and anything else.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card" style="text-align:center">
       <div class="mono" id="sw-display" style="font-size:clamp(2.4rem,8vw,3.6rem);font-weight:600;color:var(--teal-deep);margin:8px 0 20px">00:00.00</div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
