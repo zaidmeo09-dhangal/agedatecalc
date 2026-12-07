@@ -3,9 +3,9 @@ layout: post
 title: "What Is a Golden Birthday? Meaning and Dates"
 slug: what-is-a-golden-birthday
 date: '2026-11-21'
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Age & Birthday
 tags:
 - what is a golden birthday
