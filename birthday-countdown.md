@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 meta_title: "Birthday Countdown: Days Until Your Birthday"
 description: Count down to your next birthday in days, hours, minutes and seconds. See the weekday of your next birthday and the age you will turn. Free, no sign-up.
 permalink: /birthday-countdown/
@@ -120,7 +120,7 @@ related_posts:
     </nav>
     <h1>Birthday <span class="accent">Countdown</span></h1>
     <p class="lead">How long until your next birthday? Enter your date of birth and watch the days, hours, minutes, and seconds tick down, live.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="bc-dob">Your date of birth</label>
