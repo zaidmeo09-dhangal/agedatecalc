@@ -3,9 +3,9 @@ layout: post
 title: "How Many Days Until New Year 2027? Countdown"
 slug: how-many-days-until-new-year
 date: '2026-11-17'
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Countdowns
 tags:
 - days until New Year
