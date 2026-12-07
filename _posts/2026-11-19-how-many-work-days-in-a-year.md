@@ -3,9 +3,9 @@ layout: post
 title: "How Many Work Days in a Year? 2026 US Count"
 slug: how-many-work-days-in-a-year
 date: '2026-11-19'
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Business Days
 tags:
 - work days in a year
