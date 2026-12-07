@@ -3,9 +3,9 @@ layout: post
 title: "180 Days From Today: What Date Is It and How to Plan"
 slug: 180-days-from-today
 date: '2026-11-27'
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Date Arithmetic
 tags:
 - 180 days from today
