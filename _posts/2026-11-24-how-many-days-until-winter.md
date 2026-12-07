@@ -3,9 +3,9 @@ layout: post
 title: "How Many Days Until Winter? 2026 Solstice Date"
 slug: how-many-days-until-winter
 date: '2026-11-24'
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Countdowns
 tags:
 - how many days until winter
