@@ -3,9 +3,9 @@ layout: post
 title: "What Is 90 Days From Today? Date and Countdown"
 slug: 90-days-from-today
 date: '2026-11-23'
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Date Arithmetic
 tags:
 - 90 days from today
