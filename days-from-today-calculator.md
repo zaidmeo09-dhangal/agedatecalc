@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 meta_title: "Days From Today Calculator: Add or Subtract Days"
 description: Find the date 90, 60, 30 or any number of days from today, or count back. Add days, weeks, months or years. Free, no sign-up.
 permalink: /days-from-today-calculator/
@@ -152,7 +152,7 @@ related_posts:
     </nav>
     <h1>Days From Today <span class="accent">Calculator</span></h1>
     <p class="lead">Add or subtract days, weeks, months, or years from any date. Find what date is 90 days from today, 60 days from today, 30 days from today, or 2 weeks from today, in one click.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="dft-start">Start date</label>
