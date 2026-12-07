@@ -161,7 +161,7 @@ related_posts:
     </nav>
     <h1>Countdown <span class="accent">Timer</span></h1>
     <p class="lead">Pick a future date and watch the time tick down, live. Perfect for birthdays, exams, holidays, and launches.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="cd-name">Event name (optional)</label>
