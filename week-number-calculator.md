@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 meta_title: "Week Number Calculator: What Week Is It Now?"
 description: Find the ISO week number of any date, with the week Monday to Sunday range and the day of the year. See what week it is now, free, no sign-up.
 permalink: /week-number-calculator/
@@ -119,7 +119,7 @@ related_posts:
     </nav>
     <h1>Week Number <span class="accent">Calculator</span></h1>
     <p class="lead">Find the ISO week number of any date, with the week's Monday to Sunday range, the day of the year, and the weeks left in the year.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="wn-date">Date</label>
