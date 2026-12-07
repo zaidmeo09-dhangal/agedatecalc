@@ -102,7 +102,7 @@ Two things can still change the number for a real workplace. State holidays are 
 
 ## How many business days are left in December
 
-As of Sunday, December 6, 2026, there are 18 business days left in December including today, and 18 after today. The last business day of 2026 is Thursday, December 31, which is also the last business day of the year.
+As of Monday, December 7, 2026, there are 18 business days left in December including today, and 17 after today. The last business day of 2026 is Thursday, December 31, which is also the last business day of the year.
 
 | Event | Date | Days from December 1 |
 |---|---|---|
