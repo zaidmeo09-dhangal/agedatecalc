@@ -181,7 +181,6 @@ From December 1, 2027 there are 21 shopping days. Christmas Day 2027 falls on Sa
 ## Related guides
 
 - [How Many Days Until Christmas? 2026 Countdown]({{ '/blog/how-many-days-until-christmas/' | relative_url }})
-- [How Many Weeks Until Christmas? 2026 Countdown]({{ '/blog/how-many-weeks-until-christmas/' | relative_url }})
 - [How Many Days Until New Year 2027? Countdown]({{ '/blog/how-many-days-until-new-year/' | relative_url }})
 - [How Many Days Are Left in the Year? 2026 Count]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }})
 - [How Many Business Days in December 2026: 22 Work Days]({{ '/blog/how-many-business-days-in-december-2026/' | relative_url }})
