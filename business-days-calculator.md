@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 meta_title: "Business Days Calculator: Count Work Days"
 description: Count business days between two dates, or days worked since any date. Weekends and US federal holidays removed. Free, no sign-up.
 permalink: /business-days-calculator/
@@ -170,7 +170,7 @@ If you searched for a days worked calculator, this tool is it. Pick January 1 as
 
 January 5, 2026 is a Monday and January 16, 2026 is a Friday. The range covers 11 calendar days. Counting the weekdays after the start date gives Tuesday January 6 through Friday January 16, which is 9 weekdays. No federal holiday falls in that range, so the answer is **9 business days**.
 
-A second example with holidays: Monday, December 21, 2026 to Friday, January 1, 2027 covers 11 calendar days. The weekdays after the start date are 9, but Christmas Day (Friday, December 25) and New Year's Day (Friday, January 1) are both federal holidays, so the answer is **7 business days**.
+A second example with holidays: Monday, December 21, 2026 to Friday, January 1, 2027 covers 11 calendar days. The weekdays after the start date are 9, but Christmas Day (Friday, December 25) and New Year's Day (Friday, January 1) are both federal holidays, so the answer is **7 business days**. For the full December picture, see [how many business days are in December 2026]({{ '/blog/how-many-business-days-in-december-2026/' | relative_url }}): 22 work days, with the week-by-week count and the Christmas Day effect.
 
 ## The one-day trap: include the end date or not
 
