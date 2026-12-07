@@ -92,7 +92,7 @@ Christmas sits inside the same span. Christmas Day, Friday, December 25, 2026, i
 
 Christmas Day is 33 days away on November 22, and it is the last holiday before New Year. New Year is exactly 7 days after Christmas, on the same weekday, Friday. That makes Christmas Day the 1-week checkpoint in the plan below: when Christmas arrives, New Year is one week out.
 
-Plan both holidays together: the shopping, travel and time off you arrange for Christmas mostly carry over to New Year. Read [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}) for the Christmas count and [How Many Weeks Until Christmas]({{ '/blog/how-many-weeks-until-christmas/' | relative_url }}) for the week-by-week Christmas plan.
+Plan both holidays together: the shopping, travel and time off you arrange for Christmas mostly carry over to New Year. Read [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}) for the Christmas count and the week-by-week Christmas plan.
 
 ## New Year dates 2027 to 2031
 
@@ -148,7 +148,6 @@ At 11:59 PM Eastern on December 31, 2026. The first ball drop was in 1907. New Y
 
 - [How Many Days Are Left in the Year]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }})
 - [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }})
-- [How Many Weeks Until Christmas]({{ '/blog/how-many-weeks-until-christmas/' | relative_url }})
 - [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }})
 - [How to Count Days Between Two Dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }})
 
