@@ -167,7 +167,6 @@ No. Black Friday, November 27, 2026, is not a federal holiday. Federal offices a
 ## Related guides
 
 - [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }})
-- [How Many Weeks Until Christmas]({{ '/blog/how-many-weeks-until-christmas/' | relative_url }})
 - [How Many Days Are Left in the Year? 2026 Count]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }})
 - [How Many Work Days in a Year? 2026 US Count]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }})
 - [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }})
