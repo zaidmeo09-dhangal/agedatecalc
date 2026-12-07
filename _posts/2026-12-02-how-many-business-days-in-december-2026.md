@@ -3,7 +3,7 @@ layout: post
 title: "How Many Business Days in December 2026: 22 Work Days"
 slug: how-many-business-days-in-december-2026
 date: '2026-12-02'
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 status: Published
 author: AgeDateCalc Team
 category: Business Days
@@ -34,7 +34,7 @@ faqs_raw: 'How many business days are in December 2026?
 
   How many business days are left in December 2026?
 
-  18 including Sunday, December 6, 2026, and 18 after today. The last business day of the year is Thursday, December 31, 2026.
+  18 including today, Monday, December 7, 2026, and 17 after today. The last business day of the year is Thursday, December 31, 2026.
 
   ---
 
@@ -154,7 +154,7 @@ December 2027 has 21 business days, one fewer than December 2026. The month agai
 
 **How many business days are left in December 2026?**
 
-18 including Sunday, December 6, 2026, and 18 after today. The last business day of the year is Thursday, December 31, 2026.
+18 including today, Monday, December 7, 2026, and 17 after today. The last business day of the year is Thursday, December 31, 2026.
 
 **Is Christmas Eve a business day in 2026?**
 
