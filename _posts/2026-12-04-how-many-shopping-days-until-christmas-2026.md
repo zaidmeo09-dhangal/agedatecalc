@@ -3,9 +3,9 @@ layout: post
 title: "How Many Shopping Days Until Christmas 2026?"
 slug: how-many-shopping-days-until-christmas-2026
 date: '2026-12-04'
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Countdowns
 tags:
 - how many shopping days until christmas 2026
