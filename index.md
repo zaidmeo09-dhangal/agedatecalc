@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 title: Age Date Calculator - Free Date and Time Tools
 meta_title: "Age Date Calculator - Free Date and Time Tools"
 description: "Age Date Calculator: find your exact age, count days between dates, run countdowns, use a stopwatch, and convert time zones. Free, no sign-up."
@@ -295,6 +295,7 @@ schema: |
     <p>Most visitors come here with one date question in mind, and the answer is usually a calculation, not a long read. The <a href="{{ '/age-calculator/' | relative_url }}">Age Calculator</a> gives your exact age in years, months, and days from a date of birth, with total days lived and the countdown to your next birthday alongside it.</p>
     <p>If the question is about the year itself, our guide on <a href="{{ '/blog/how-many-days-in-a-year/' | relative_url }}">how many days are in a year</a> explains when a year has 365 days and when it has 366, and why the leap year rules make the difference. For time, the <a href="{{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}">AM/PM vs 24-hour clock guide</a> shows how to convert between 12-hour and 24-hour time without mixing up midnight and noon.</p>
     <p>Leap years cause their own confusion, so the guide on <a href="{{ '/blog/is-2028-a-leap-year/' | relative_url }}">whether 2028 is a leap year</a> lists the leap years from 2024 to 2032, gives the 2028 dates, and explains what a leap year means for February 29 birthdays. Each guide links to the tool that does the same math for any date you enter.</p>
+    <p>December brings its own counting questions. Our guide on <a href="{{ '/blog/how-many-business-days-in-december-2026/' | relative_url }}">how many business days are in December 2026</a> gives the 22 work days with the week-by-week count, and our guide on <a href="{{ '/blog/how-many-shopping-days-until-christmas-2026/' | relative_url }}">how many shopping days until Christmas 2026</a> counts the Monday to Saturday shopping days through Christmas Eve, with the USPS mail-by dates alongside the count.</p>
   </div>
 </section>
 
