@@ -3,9 +3,9 @@ layout: post
 title: Time Zones Explained - UTC, GMT, and Daylight Saving
 slug: time-zones-explained
 date: '2026-10-25'
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Time & Time Zones
 tags:
 - time zones
