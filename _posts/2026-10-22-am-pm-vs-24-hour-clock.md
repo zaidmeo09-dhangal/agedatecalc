@@ -3,9 +3,9 @@ layout: post
 title: AM/PM vs 24-Hour Clock - Complete Conversion Guide
 slug: am-pm-vs-24-hour-clock
 date: '2026-10-22'
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Time & Time Zones
 tags:
 - 24 hour clock
