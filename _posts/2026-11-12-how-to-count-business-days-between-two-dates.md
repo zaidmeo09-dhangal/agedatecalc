@@ -3,7 +3,7 @@ layout: post
 title: "Business Days Between Two Dates: Count Work Days Only"
 slug: how-to-count-business-days-between-two-dates
 date: '2026-11-12'
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 status: Published
 author: AgeDateCalc Team
 category: Business Days
@@ -114,7 +114,7 @@ That counts weekdays only, including each endpoint that is a workday. To subtrac
 
 **Worked example:** start date Monday, January 11, 2027 in A2, end date Friday, January 22, 2027 in B2, and a holiday list holding January 18, 2027. The formula returns **9**, matching the hand count above: 10 weekdays minus Martin Luther King Jr. Day.
 
-For a month total, point the formula at the first and last day of the month. November 2026 runs from November 1 to November 30, and `=NETWORKDAYS(DATE(2026,11,1), DATE(2026,11,30), DATE(2026,11,26))` returns **20**: 21 weekdays minus Thanksgiving on November 26, 2026.
+For a month total, point the formula at the first and last day of the month. November 2026 runs from November 1 to November 30, and `=NETWORKDAYS(DATE(2026,11,1), DATE(2026,11,30), DATE(2026,11,26))` returns **20**: 21 weekdays minus Thanksgiving on November 26, 2026. For December 2026, the month total is 22 business days, worked out week by week in our guide on [how many business days are in December 2026]({{ '/blog/how-many-business-days-in-december-2026/' | relative_url }}).
 
 Two things to know about NETWORKDAYS. First, it counts an endpoint only when that day is a workday, a weekday that is not on the holiday list. When the start date is a workday it gives one more than a count that starts the day after the start date. But if the start date is a Saturday, a Sunday or a holiday, it adds nothing, so the gap can be 0. For example, NETWORKDAYS from Saturday, January 16 to Friday, January 22, 2027, with January 18 on the holiday list, returns 4, the same as a count that starts the day after the start date. A same day start and end returns 1 on a weekday and 0 on a weekend day or a holiday. Our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) counts from the day after the start date by default, so for January 11 to January 22, 2027 it gives 8, and ticking the include box gives 9. Second, NETWORKDAYS ignores the holiday list unless the cells hold real dates, so check with `=ISNUMBER()` before you trust the answer.
 
