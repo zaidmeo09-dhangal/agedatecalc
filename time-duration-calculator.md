@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 meta_title: "Time Duration Calculator: Hours Between Two Times"
 description: Find the time duration between two times in hours, minutes and seconds. Add or subtract time, handle overnight spans. Free, no sign-up.
 permalink: /time-duration-calculator/
@@ -112,7 +112,7 @@ related_posts:
     </nav>
     <h1>Time Duration <span class="accent">Calculator</span></h1>
     <p class="lead">Find the time between two times in hours, minutes and seconds. Measure a shift, a flight, or a meeting, including overnight spans.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="tdc-start">Start date and time</label>
