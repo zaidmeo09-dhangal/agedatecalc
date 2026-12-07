@@ -3,9 +3,9 @@ layout: post
 title: How Many Days Are in a Year? 365 vs 366 Explained
 slug: how-many-days-in-a-year
 date: '2026-10-24'
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Calendar
 tags:
 - days in a year
