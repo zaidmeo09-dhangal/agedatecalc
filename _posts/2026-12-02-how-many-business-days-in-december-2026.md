@@ -5,7 +5,7 @@ slug: how-many-business-days-in-december-2026
 date: '2026-12-02'
 last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Business Days
 tags:
 - how many business days in december 2026
