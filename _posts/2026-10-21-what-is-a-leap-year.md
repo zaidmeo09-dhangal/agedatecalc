@@ -3,9 +3,9 @@ layout: post
 title: What Is a Leap Year? Simple Rules Explained
 slug: what-is-a-leap-year
 date: '2026-10-21'
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Calendar
 tags:
 - leap year
