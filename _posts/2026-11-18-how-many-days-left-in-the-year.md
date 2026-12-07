@@ -3,9 +3,9 @@ layout: post
 title: "How Many Days Are Left in the Year? 2026 Count"
 slug: how-many-days-left-in-the-year
 date: '2026-11-18'
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Countdowns
 tags:
 - days left in the year
