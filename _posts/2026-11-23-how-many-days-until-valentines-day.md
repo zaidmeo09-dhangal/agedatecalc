@@ -3,9 +3,9 @@ layout: post
 title: "How Many Days Until Valentine's Day? 2027 Dates"
 slug: how-many-days-until-valentines-day
 date: '2026-11-23'
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Countdowns
 tags:
 - how many days until valentine's day
