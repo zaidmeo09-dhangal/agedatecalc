@@ -3,9 +3,9 @@ layout: post
 title: "How to Calculate Age in Excel: DATEDIF Formula"
 slug: how-to-calculate-age-in-excel
 date: '2026-11-12'
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Age & Birthday
 tags:
 - calculate age in Excel
