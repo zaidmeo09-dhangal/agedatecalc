@@ -3,9 +3,9 @@ layout: post
 title: "When Does Daylight Saving Time Start in 2027?"
 slug: when-does-daylight-saving-time-start-2027
 date: '2026-11-12'
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Time & Time Zones
 tags:
 - daylight saving time 2027
