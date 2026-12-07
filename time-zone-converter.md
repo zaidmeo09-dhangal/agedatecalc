@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 meta_title: "Time Zone Converter - Convert Time Between World Time Zones"
 description: Convert any time between world time zones instantly. Compare cities, check UTC offsets and daylight saving changes. Free, no sign-up.
 permalink: /time-zone-converter/
@@ -120,7 +120,7 @@ related_posts:
     </nav>
     <h1>Time Zone <span class="accent">Converter</span></h1>
     <p class="lead">This time zone converter instantly converts any time between world time zones. Never miss a meeting across borders again.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="tz-datetime">Date and time <span style="font-weight:400;color:var(--muted)">(in the From time zone)</span></label>
