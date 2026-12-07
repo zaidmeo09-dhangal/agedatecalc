@@ -3,9 +3,9 @@ layout: post
 title: "Count Days Between Dates by Hand: Manual Method"
 slug: how-to-count-days-between-dates
 date: '2026-10-23'
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Date Arithmetic
 tags:
 - days between dates
