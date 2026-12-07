@@ -3,7 +3,7 @@ layout: default
 title: About AgeDateCalc | Free Date and Time Tools
 meta_title: About AgeDateCalc - Free Date and Time Tools
 description: What is AgeDateCalc, who builds it, and how do the eleven free date and time tools work? No sign-up, and your dates stay in your browser.
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 permalink: /about/
 schema: |
   {
@@ -67,7 +67,7 @@ schema: |
 
     <div class="legal-card legal-summary">
       <h2><span class="licon">👥</span> Meet the team</h2>
-      <p style="margin-bottom:0">The site is built and maintained by the <a href="{{ '/team/' | relative_url }}">AgeDateCalc Team</a>, a small team that builds and verifies the tools and guides. You can reach the team at <a href="mailto:hello@agedatecalc.com">hello@agedatecalc.com</a> or through the <a href="{{ '/contact/' | relative_url }}">contact page</a>.</p>
+      <p style="margin-bottom:0">The site is built and maintained by the <a href="{{ '/team/' | relative_url }}">AgeDateCalc Team</a>, a small team that builds and verifies the tools and guides. Blog guides are published under the editorial pen name Daniel Carter. Each guide is researched and edited by the AgeDateCalc team. You can reach the team at <a href="mailto:hello@agedatecalc.com">hello@agedatecalc.com</a> or through the <a href="{{ '/contact/' | relative_url }}">contact page</a>.</p>
     </div>
 
     <h2 class="section-title">What we offer</h2>
