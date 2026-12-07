@@ -3,7 +3,7 @@ layout: default
 title: Meet the AgeDateCalc Team Behind the Tools
 meta_title: Meet the AgeDateCalc Team Behind the Tools
 description: Meet the AgeDateCalc Team behind the free date and time tools and guides, and learn how we build, check, and review every result before it goes live.
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 permalink: /team/
 schema: |
   {
@@ -29,7 +29,7 @@ schema: |
 
     <div class="legal-card legal-summary">
       <h2><span class="licon">👋</span> Who we are</h2>
-      <p style="margin-bottom:0">AgeDateCalc is built and maintained by the AgeDateCalc Team, a small team that makes free online tools. We do not publish personal names on this site. What matters here is the work: every tool and guide on this site is built, tested, and reviewed by the team before it goes live.</p>
+      <p style="margin-bottom:0">AgeDateCalc is built and maintained by the AgeDateCalc Team, a small team that makes free online tools. Blog guides are published under the editorial pen name Daniel Carter. Each guide is researched and edited by the AgeDateCalc team. Daniel writes and reviews practical guides about exact age, days between dates, countdowns, time zones, business days, leap years and week numbers. Through AgeDateCalc, he has reviewed 11 browser-based date and time calculators and 26 guides, checking formulas, input handling, rounding, examples, assumptions and stated limitations. What matters here is the work: every tool and guide on this site is built, tested, and reviewed by the team before it goes live.</p>
     </div>
 
     <div class="legal-card legal-summary">
