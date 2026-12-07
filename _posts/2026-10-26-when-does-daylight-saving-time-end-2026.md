@@ -3,9 +3,9 @@ layout: post
 title: When Does Daylight Saving Time End in 2027?
 slug: when-does-daylight-saving-time-end
 date: '2026-10-26'
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Time & Time Zones
 tags:
 - daylight saving time
