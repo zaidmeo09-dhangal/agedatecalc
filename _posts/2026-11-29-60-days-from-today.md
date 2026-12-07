@@ -3,9 +3,9 @@ layout: post
 title: "60 Days From Today: Date, Weeks and New Year Plan"
 slug: 60-days-from-today
 date: '2026-11-29'
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Date Arithmetic
 tags:
 - 60 days from today
