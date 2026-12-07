@@ -5,7 +5,7 @@ slug: how-to-count-business-days-between-two-dates
 date: '2026-11-12'
 last_modified_at: 2026-12-07
 status: Published
-author: AgeDateCalc Team
+author: Daniel Carter
 category: Business Days
 tags:
 - business days calculator
