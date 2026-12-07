@@ -1,6 +1,6 @@
 ---
 layout: default
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-07
 meta_title: "Date Difference Calculator: Days Between Two Dates"
 description: Use this age calculator between two dates to find the age in years, months, and days, or count the exact days between them. Fast, free, no sign-up.
 permalink: /date-difference-calculator/
@@ -153,7 +153,7 @@ related_posts:
     </nav>
     <h1>Date Difference <span class="accent">Calculator</span></h1>
     <p class="lead">An age calculator between two dates: find the exact years, months, and days between any two dates, or count total days, weeks, and months.</p>
-    <p class="byline">By the AgeDateCalc Team. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
+    <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="dd-start">Start date</label>
