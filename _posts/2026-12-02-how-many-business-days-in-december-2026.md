@@ -3,7 +3,7 @@ layout: post
 title: "How Many Business Days in December 2026: 22 Work Days"
 slug: how-many-business-days-in-december-2026
 date: '2026-12-02'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 status: Published
 author: Daniel Carter
 category: Business Days
