@@ -2,7 +2,7 @@
 layout: default
 title: "Privacy Policy: How AgeDateCalc Handles Data"
 meta_title: "Privacy Policy: How AgeDateCalc Handles Data"
-description: How AgeDateCalc handles your data, cookies, and analytics. Our tools run in your browser, and your tool inputs stay there unless you click Copy share link, which puts them in the link URL.
+description: How AgeDateCalc handles your data, cookies, and analytics. Our tools run in your browser, and your inputs stay there unless you share a link.
 last_modified_at: 2026-11-24
 permalink: /privacy-policy/
 schema: |
