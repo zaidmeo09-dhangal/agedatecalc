@@ -29,7 +29,7 @@ schema: |
 
     <div class="legal-card legal-summary">
       <h2><span class="licon">👋</span> Who builds this</h2>
-      <p>AgeDateCalc is built and maintained by a small team that makes free online tools. Every tool is hand-built, tested with real dates, and checked against official sources before it goes live. The tools run entirely in your browser, so your dates stay on your device unless you click Copy share link, which puts them in the link URL. We measure anonymous page views with Google Analytics 4, and everything here is free on purpose.</p>
+      <p>AgeDateCalc is built and maintained by a small team that makes free online tools. Every tool is hand-built, tested with real dates, and checked against official sources before it goes live. The tools run entirely in your browser, so your dates stay on your device. Dates of birth are never put in a link. Some other tools offer a share link that carries the dates you chose for that calculation, so only share those with people you trust. We measure anonymous page views with Google Analytics 4, and everything here is free on purpose.</p>
     </div>
 
     <div class="legal-card legal-summary">
@@ -144,7 +144,7 @@ schema: |
       <div class="feature">
         <div class="tool-icon" style="margin:0 auto">🛡️</div>
         <h3>Private by Design</h3>
-        <p>Tools run entirely in your browser. Your dates and inputs stay on your device unless you click Copy share link, which puts them in the link URL. We use Google Analytics 4 to measure anonymous page views only. See the <a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a> for details.</p>
+        <p>Tools run entirely in your browser. Your dates and inputs stay on your device. Dates of birth are never put in a link. We use Google Analytics 4 to measure anonymous page views only. See the <a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a> for details.</p>
       </div>
     </div>
 
