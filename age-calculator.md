@@ -1,10 +1,10 @@
 ---
-layout: default
-last_modified_at: 2026-12-07
-meta_title: "Age Calculator - Exact Age in Years, Months and Days"
-description: Calculate your exact age from your date of birth in years, months and days. See total days lived, your weekday born and days until your next birthday. Free.
-permalink: /age-calculator/
-breadcrumb: Age Calculator
+layout: "default"
+last_modified_at: 2026-12-13
+meta_title: "Age Calculator | Calculate Age Today or on Any Date"
+description: "Calculate your age today or on a past or future date. See your age in years, months and days, total days, birth weekday and next birthday."
+permalink: "/age-calculator/"
+breadcrumb: "Age Calculator"
 schema: |
   {
     "@context": "https://schema.org",
@@ -31,82 +31,50 @@ schema: |
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How is exact age calculated?",
+            "name": "Can I calculate my age using only my birth year?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Subtract the birth date from the target date using calendar math: full years first, then full months, then leftover days. Months land on calendar anchors, so a month from January 31 lands on the last day of February and the day count never goes negative. Example: born June 15, 1990, measured October 19, 2026. That is 36 years, 4 months, and 4 days, or 13,275 days in total."
+              "text": "You can estimate your age within a one-year range. Subtract the birth year from the reference year. If the birthday has not occurred by the reference date, the person is one year younger. The full birth date is needed for an exact calendar age."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I find my age on a specific past or future date?",
+            "name": "How many days old am I?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. This calculator always works from today. For the gap between any two dates, use the Date Difference Calculator."
+              "text": "Enter your birth date, keep today's reference date (or clear the field), and check Total days lived. For another reference date, check Total days to reference date. These counts use actual calendar days, including leap days."
             }
           },
           {
             "@type": "Question",
-            "name": "Which day of the week was I born on?",
+            "name": "Is my age in months the same as the months in my exact age?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The calculator shows the weekday of your birth date automatically. For example, June 15, 1990 was a Friday."
+              "text": "No. If your calendar age is 3 years and 5 months, you have completed 41 months in total. The 5 months are only the part of your age beyond the three completed years."
             }
           },
           {
             "@type": "Question",
-            "name": "Why do two age calculators show different ages?",
+            "name": "Why does the calculator reject my date of birth?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Three causes explain nearly every disagreement. First, month-end handling. Second, February 29 birthdays. Third, time-zone effects near midnight when a tool uses timestamps instead of calendar dates."
+              "text": "Check that you entered a real calendar date and the correct birth year. A date such as February 30 is invalid, a birth date cannot be in the future, and the reference date cannot be before the birth date."
             }
           },
           {
             "@type": "Question",
-            "name": "What happens if I was born on February 29?",
+            "name": "What if my birthday is today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your age still increases every year, not every four years. In non-leap years this calculator counts your birthday on March 1, the most common legal convention. Example: born February 29, 2012, you are still 12 on February 28, 2025, turning 13 on March 1."
+              "text": "With today selected as the reference date, the calculator shows your newly completed age in years, with zero remaining months and days. The days-to-birthday result is zero for that day."
             }
           },
           {
             "@type": "Question",
-            "name": "Why does subtracting birth years give the wrong age?",
+            "name": "Why might two age calculators show slightly different ages?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Because it ignores whether the birthday has happened yet this year. If this year's birthday has not arrived yet, subtract one from the year difference."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is my date of birth stored anywhere?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The calculation runs entirely in your browser. Your birth date is never sent to a server, saved in a database, or used for anything except producing your result on the page. The only exception is if you click Copy share link, which puts your birth date in the link URL."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I calculate age by hand in years, months, and days?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Count full years first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative. Example: October 19, 2026 minus June 15, 1990 gives 36 years, 4 months, 4 days. Our step-by-step guide walks through harder cases like month ends."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What year was I born in to turn 21?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Subtract 21 from the year you want to turn 21. To turn 21 in 2026, you must be born in 2005. To turn 21 in 2027, you must be born in 2006. If you search for the date born to be 21, the rule is the same: your birth year is the target year minus 21. In the US, 21 is the legal age for buying alcohol."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I work out my exact age in years, months and days from my date of birth, including leap years and month ends?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Count full years from your birth date first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative, and leap days are counted exactly because the count walks the real calendar. Example: born June 15, 1990, measured October 19, 2026, the answer is 36 years, 4 months, 4 days, or 13,275 days. Enter your birth date above and the calculator does the same counting for you."
+              "text": "They may use different conventions for February 29 birthdays or month-end dates. They can also use different reference dates. Check the date each tool is calculating for and how it handles these exceptions."
             }
           }
         ]
@@ -127,195 +95,159 @@ related_posts:
       <span>{{ page.breadcrumb }}</span>
     </nav>
     <h1>Age <span class="accent">Calculator</span></h1>
-    <p class="lead">Enter your date of birth to get your exact age in years, months, and days, plus total days lived and your next birthday countdown.</p>
+    <p class="lead">How old am I today, or how old will I be on another date? Enter your date of birth and choose a reference date if you need your age at a particular time. This free online age calculator shows your calendar age in years, months, and days, total months, weeks and days elapsed, birth weekday, and the next birthday relative to your selected date.</p>
     <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
-        <label for="tool-dob">Date of birth</label>
+        <label for="tool-dob">Date of Birth</label>
         <input type="date" id="tool-dob">
       </div>
+      <div class="field" id="age-on-date">
+        <label for="tool-ref">Age on this date (optional)</label>
+        <input type="date" id="tool-ref" data-auto-today data-rerun-button="tool-calc-btn" data-rerun-if="tool-dob" data-rerun-result="tool-age-result" aria-describedby="tool-ref-hint">
+        <p class="result-note" id="tool-ref-hint" style="font-size:.82rem;margin-top:4px">Age on this date defaults to today. Choose a past or future date, or clear it to use today.</p>
+      </div>
       <button class="btn btn-primary btn-block" id="tool-calc-btn" type="button">Calculate My Age</button>
-      <div id="tool-age-result"></div>
-      <p class="result-note" style="font-size:.82rem;margin-top:12px">Calendar dates only. No time-zone effects. Your birth date stays in your browser unless you click Copy share link, which puts it in the link URL.</p>
+      <div id="tool-age-result" aria-live="polite"></div>
     </div>
   </div>
 </section>
 
 <div class="prose" markdown="1">
 
-<p class="result-note" style="font-size:.85rem">Guide updated October 2026.</p>
+## How to Calculate Your Age Today or on a Specific Date
 
-## What is your exact age?
+Your current age is the time between your birth date and today's date. You can also use a past or future reference date to calculate your age at that point. You gain one full year of age when your birthday anniversary arrives, not on January 1.
 
-Your exact age is the time from your date of birth to today, counted in full years, then full months, then leftover days. It is more precise than subtracting birth years, because it accounts for whether your birthday has happened yet this year, plus leap years and varying month lengths.
+To calculate your age from your date of birth:
+- Enter your birth month, day, and year in the date field.
+- Keep the prefilled date for your current age, or choose the past or future reference date you need. You can also clear the field to use today. Select Calculate My Age.
+- Read your age on the displayed reference date and the additional results.
 
-## How to use the Age Calculator
+You can enter your own birth date or someone else's. Use the full date rather than just a birth year to get the correct answer.
 
-1. Pick your date of birth using the date picker above.
-2. Click **Calculate My Age**.
-3. Read your exact age, total days lived, the weekday you were born on, and how many days remain until your next birthday. For a live ticking countdown to that day, use the [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}).
+## Understand Your Age Calculator Results
 
-Comparing two dates instead of a birth date and today? The [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) does that.
+The same age can be expressed in several ways. The years, months, and days result tells you your calendar age on the selected date, while the totals measure the interval from your birth date to that date.
 
-Want to save or share the result? Use the Copy share link button to get a link that reopens your exact calculation.
+### Age in Years, Months, and Days
 
-## What the date of birth input means
+Years represent completed birthday anniversaries. Months and days show the remaining calendar time. If your result is 28 years, 4 months, and 9 days, you are 28 years old on the selected date.
 
-Enter the full date of birth: day, month and year. The calculator uses calendar dates only, so no time of day is needed and time zones cannot change the answer. A date in the future is not accepted, because an age from a future birth date does not exist yet, so the tool asks for a valid date in the past instead. Leaving the field blank shows a prompt to pick a date first. Your birth date stays in your browser and is never sent to a server, unless you click Copy share link, which puts it in the link URL.
+### Total Months, Weeks, and Days Elapsed
 
-## How the calculator counts your age
+Total months count completed calendar months across the entire interval, not just the months shown next to your age in years. Total weeks are groups of seven completed days. Total days count the actual calendar days from birth through the selected date, without counting the birth date as an extra day.
 
-The tool counts whole calendar years, then whole calendar months, then leftover days:
+For example, an age of 1,000 days is also 142 full weeks and 6 additional days. The number of days does not include an extra day for the birth date itself.
 
-1. Count full years from the birth date first.
-2. Then count full months from where the years stopped.
-3. Then count the leftover days.
-4. Months land on calendar anchors: a month from January 31 lands on the last day of February, so the leftover days never go negative.
+### Birth Weekday and Next Birthday
 
-No approximations like 365.25 days per year, so month ends and leap years come out exact. The counting follows the Gregorian calendar, the same calendar your phone uses. The retirement ages in the table below come from the SSA, linked there. For the full manual method with harder cases, see our guide on [how to calculate your exact age]({{ '/blog/how-to-calculate-age/' | relative_url }}).
+Your birth weekday never changes. The days-to-birthday result counts the calendar days from your selected reference date to the birthday on or after that date. If the selected date is your birthday, the count is zero. These values describe the reference date, not necessarily today.
 
-## Worked example, step by step
+## A Worked Age Calculation Example
 
-Born **June 15, 1990**, measured **October 19, 2026**:
+Imagine you were born on June 15, 1990, and checked your age on December 13, 2026. You would have turned 36 on June 15 of that year. Five more calendar months take you to November 15, and another 28 days take you to December 13.
 
-1. 36 full years reach June 15, 2026.
-2. 4 full months reach October 15, 2026.
-3. 4 leftover days reach October 19, 2026.
+Here is the complete result for those dates:
+- Calendar age: 36 years, 5 months, and 28 days
+- Total months: 437
+- Total weeks: 1,904 full weeks
+- Total days lived: 13,330
+- Day of birth: Friday
+- Next birthday: June 15, 2027
+- Days until that birthday: 184
 
-The answer is **36 years, 4 months, 4 days**, or **13,275 days** in total. June 15, 1990 was a Friday. That total counts every day including leap days; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}) for why some years have 366 days.
+These figures use December 13, 2026, as a fixed reference date. Select your own date for a calculation that applies to you.
 
-Notice the same count one day earlier, on October 14: three full months reach September 15, and 29 leftover days reach October 14, giving 3 months and 29 days instead. Adding days to a date instead? Try the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}).
+## How to Calculate Age by Birth Date Manually
 
-## Born on February 29?
+For most birthdays, subtract your birth year from the reference year, then check whether your birthday has occurred by the reference date. If it has not, subtract one from the answer.
 
-Leap day birthdays are handled with the most common convention: in non-leap years, your birthday is counted on March 1. Your total days lived remain exact regardless.
+To get the remaining months and days, count the completed calendar months since your last birthday and then count the days left over. Do not assume every month has 30 days. February and other short months need to be handled according to their actual length.
 
-Example: born February 29, 2012, you are still 12 on February 28, 2025, and turn 13 on March 1. A leap year is any year divisible by 4, except century years, which must also be divisible by 400. Learn more in [what is a leap year]({{ '/blog/what-is-a-leap-year/' | relative_url }}), or check any year with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}). The next February 29 is in 2028; see [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full 2028 list.
+### What Happens With Leap Years and Short Months?
 
-## Why age calculators sometimes disagree
+This age calculator uses the Gregorian calendar. When a month does not have the original day of the month, it uses the last available day for the monthly calculation. For example, someone born January 31, 2025, is 1 year and 1 month old on February 28, 2026.
 
-Three causes explain nearly every disagreement:
+In non-leap years, this calculator counts a February 29 birthday on March 1. The legal birthday date varies by jurisdiction, so check local rules for official documents. Total day counts use real calendar days and are unaffected. This birthday convention differs from the month-end adjustment used for adding calendar months or years.
 
-1. **Month-end handling.** January 31 to February 28 is counted as one month by some tools and 28 days by others.
-2. **February 29 birthdays.** Some tools advance the birthday on February 28 in non-leap years, others on March 1.
-3. **Time-zone effects near midnight.** Tools that use timestamps instead of calendar dates can flip the result by a day around midnight. This calculator uses calendar dates only, so time zones cannot move its answers.
+## Calculate a Baby's or Child's Age in Months
 
-## What this tool does not do
+A whole number of years often leaves out information that parents and caregivers need. A child who is one year old could be anywhere from 12 to nearly 24 months old. Use the total months result when a form or record asks for age in months.
 
-- It always measures from your birth date to today. To find your age on a specific past or future date, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
-- It counts whole calendar days only. It does not count hours, minutes or seconds of age, and it does not use the time of day you were born.
-- It does not give legal advice. The retirement and legal ages on this page are general US milestones; the SSA counts you as reaching an age the day before your birthday, and local rules can differ.
+For example, a child born August 20, 2024, was 1 year, 4 months, and 16 days old on January 5, 2026. That is 16 completed months and 16 additional days, or 503 total days. This is a calendar age calculation, not an assessment of a child's development.
 
-## Your age and US retirement milestones
+## When an Exact Age Is Useful
 
-Your birth date also determines your Social Security timeline. Under current law ([SSA.gov](https://www.ssa.gov/benefits/retirement/planner/ageincrease.html)):
+A birthday calculator is useful when you need to check a family member's age before buying a birthday card, complete a form that asks for your current age, record a child's age in months, or keep track of how long you have lived.
 
-| Birth year | Full retirement age |
-|---|---|
-| 1943-1954 | 66 |
-| 1955-1959 | 66 and 2-10 months (graduated) |
-| 1960 or later | 67 |
+Always check whether a form asks for your age today or on a particular cutoff date. For example, if you were born on June 15, 1990, you were 29 years, 6 months, and 17 days old on January 1, 2020, and will be 40 on June 15, 2030. Select the required reference date to check your age at a past event or future milestone. To measure an interval between two dates that are not birth and reference dates, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}). To plan your next celebration, try the [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}).
 
-Key ages: **62** is the earliest you can claim (with a permanent reduction), **67** is full retirement age for anyone born in 1960 or later, and **70** is the maximum benefit age, with benefits growing about 8 percent per year past full retirement age. Born in 1990? Your full retirement age is 67, landing in 2057.
+## What This Calculator Can and Cannot Tell You
 
-Social Security note: the SSA counts you as reaching an age the day before your birthday. If you turn 62 on June 15, the SSA treats you as 62 on June 14, so your earliest claiming month starts a day earlier than the birthday itself.
+This is a date-based age calculator. It measures chronological age, not biological age or health. It does not require your birth time, so any hours or minutes calculated from calendar days are estimates, not your precise lifetime measured to the minute.
 
-## US legal age milestones at a glance
+The life-in-numbers section is shown only for today's date. Its heartbeats and breaths are illustrative estimates based on fixed assumptions of 70 heartbeats and 16 breaths per minute. They are not measurements of your actual body or medical information.
 
-| Age | Milestone |
-|---|---|
-| 16 | Driving age in most states |
-| 18 | Legal majority, voting age |
-| 21 | Alcohol purchase age |
-| 62 | Earliest Social Security claiming age |
-| 65 | Medicare eligibility |
-| 67 | Full Social Security retirement age (born 1960+) |
-| 70 | Maximum Social Security benefit age |
+Your full birth date is personal information. Copy result copies the answer as text without the birth date. Copy tool link copies a plain link to this calculator without dates. Neither control puts your birth date in a link. Be careful with screenshots that contain personal information.
 
-## Calculate age in Excel or Google Sheets
-
-For a spreadsheet, the DATEDIF function does the same borrowing math:
-
-`=DATEDIF(birth_date, TODAY(), "Y") & " years, " & DATEDIF(birth_date, TODAY(), "YM") & " months, " & (TODAY() - EDATE(birth_date, DATEDIF(birth_date, TODAY(), "Y") * 12 + DATEDIF(birth_date, TODAY(), "YM"))) & " days"`
-
-Replace birth_date with the cell holding the date of birth. Microsoft warns against the "MD" unit because it can return a negative number, a zero, or an inaccurate result, so the days part above uses EDATE instead: EDATE moves the birth date forward by the completed years and months, and subtracting that date from today leaves the remaining days. See our full [how to calculate age in Excel]({{ '/blog/how-to-calculate-age-in-excel/' | relative_url }}) guide for three worked examples. Note that Excel intentionally treats 1900 as a leap year for old compatibility reasons, so avoid dates before March 1, 1900 in spreadsheets.
-
-## Frequently asked questions
+## Frequently Asked Questions
 
 </div>
 
 <div class="faq">
 <details>
-<summary>How is exact age calculated?</summary>
-<p>Subtract the birth date from the target date using calendar math: full years first, then full months, then leftover days. Months land on calendar anchors, so a month from January 31 lands on the last day of February and the day count never goes negative. Example: born June 15, 1990, measured October 19, 2026. That is 36 years, 4 months, and 4 days, or 13,275 days in total.</p>
+<summary>Can I calculate my age using only my birth year?</summary>
+<p>You can estimate your age within a one-year range. Subtract the birth year from the reference year. If the birthday has not occurred by the reference date, the person is one year younger. The full birth date is needed for an exact calendar age.</p>
 </details>
 <details>
-<summary>Can I find my age on a specific past or future date?</summary>
-<p>No. The Age Calculator always works from today, so it answers "how old am I right now?" For the gap between any two dates, including a future or past target date, the <a href="/date-difference-calculator/">Date Difference Calculator</a> is the faster tool.</p>
+<summary>How many days old am I?</summary>
+<p>Enter your birth date, keep today's reference date (or clear the field), and check Total days lived. For another reference date, check Total days to reference date. These counts use actual calendar days, including leap days.</p>
 </details>
 <details>
-<summary>Which day of the week was I born on?</summary>
-<p>The calculator shows the weekday of your birth date automatically. For example, June 15, 1990 was a Friday. The weekday comes from the proleptic Gregorian calendar, the same system your phone's calendar app uses, so it matches any standard calendar.</p>
+<summary>Is my age in months the same as the months in my exact age?</summary>
+<p>No. If your calendar age is 3 years and 5 months, you have completed 41 months in total. The 5 months are only the part of your age beyond the three completed years.</p>
 </details>
 <details>
-<summary>Why do two age calculators show different ages?</summary>
-<p>Three causes explain nearly every disagreement. First, month-end handling: January 31 to February 28 is counted as one month by some tools and 28 days by others. Second, February 29 birthdays, which some tools advance on February 28 and others on March 1. Third, time-zone effects near midnight when a tool uses timestamps instead of calendar dates.</p>
+<summary>Why does the calculator reject my date of birth?</summary>
+<p>Check that you entered a real calendar date and the correct birth year. A date such as February 30 is invalid, a birth date cannot be in the future, and the reference date cannot be before the birth date.</p>
 </details>
 <details>
-<summary>What happens if I was born on February 29?</summary>
-<p>Your age still increases every year, not every four years. In non-leap years this calculator counts your birthday on March 1, the most common legal convention (some regions use February 28, so check local rules for official documents). Example: born February 29, 2012, you are still 12 on February 28, 2025, turning 13 on March 1.</p>
+<summary>What if my birthday is today?</summary>
+<p>With today selected as the reference date, the calculator shows your newly completed age in years, with zero remaining months and days. The days-to-birthday result is zero for that day.</p>
 </details>
 <details>
-<summary>Why does subtracting birth years give the wrong age?</summary>
-<p>Because it ignores whether the birthday has happened yet this year. Someone born in October 1990 asking in March 2026 gets 36 by subtraction but is actually 35. Always check the month and day: if this year's birthday has not arrived yet, subtract one from the year difference.</p>
-</details>
-<details>
-<summary>Is my date of birth stored anywhere?</summary>
-<p>No. The calculation runs entirely in your browser. Your birth date is never sent to a server, saved in a database, or used for anything except producing your result on the page. The only exception is if you click Copy share link, which puts your birth date in the link URL. Closing the tab erases it.</p>
-</details>
-<details>
-<summary>How do I calculate age by hand in years, months, and days?</summary>
-<p>Count full years first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative. Example: October 19, 2026 minus June 15, 1990 gives 36 years, 4 months, 4 days. Our <a href="/blog/how-to-calculate-age/">step-by-step guide</a> walks through harder cases like month ends.</p>
-</details>
-<details>
-<summary>What year was I born in to turn 21?</summary>
-<p>Subtract 21 from the year you want to turn 21. To turn 21 in 2026, you must be born in 2005. To turn 21 in 2027, you must be born in 2006. If you search for the date born to be 21, the rule is the same: your birth year is the target year minus 21. In the US, 21 is the legal age for buying alcohol, and it is also the age on the milestones table above.</p>
-</details>
-<details>
-<summary>How do I work out my exact age in years, months and days from my date of birth, including leap years and month ends?</summary>
-<p>Count full years from your birth date first, then full months on calendar anchors, then leftover days. A month from January 31 lands on the last day of February, so the day count never goes negative, and leap days are counted exactly because the count walks the real calendar. Example: born June 15, 1990, measured October 19, 2026, the answer is 36 years, 4 months, 4 days, or 13,275 days. Enter your birth date above and the calculator does the same counting for you.</p>
+<summary>Why might two age calculators show slightly different ages?</summary>
+<p>They may use different conventions for February 29 birthdays or month-end dates. They can also use different reference dates. Check the date each tool is calculating for and how it handles these exceptions.</p>
 </details>
 </div>
 
-<div class="wrap">
-<h2>Related tools</h2>
-<div class="tools-grid tools-grid-4">
-  <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
-    <div class="tool-icon">📅</div>
-    <h3>Date Difference Calculator</h3>
-    <p>Days, weeks, months between any two dates.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
-    <div class="tool-icon">⏳</div>
-    <h3>Countdown Timer</h3>
-    <p>Live countdown to any future date and time.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/stopwatch/' | relative_url }}">
-    <div class="tool-icon">⏱️</div>
-    <h3>Stopwatch</h3>
-    <p>Online stopwatch with lap times.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/time-zone-converter/' | relative_url }}">
-    <div class="tool-icon">🌍</div>
-    <h3>Time Zone Converter</h3>
-    <p>Convert times across world time zones.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-</div>
-</div>
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="section-title">Related Date and Time Tools</h2>
+    <div class="tools-grid">
+      <a class="tool-card" href="{{ '/birthday-countdown/' | relative_url }}">
+        <div class="tool-icon">🎉</div>
+        <h3>Birthday Countdown</h3>
+        <p>Find out how much time remains until your birthday.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
+        <div class="tool-icon">📅</div>
+        <h3>Date Difference Calculator</h3>
+        <p>Find the interval between any two dates in calendar units.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/leap-year-calculator/' | relative_url }}">
+        <div class="tool-icon">📆</div>
+        <h3>Leap Year Calculator</h3>
+        <p>Check whether a year has 365 or 366 days.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 
 <script>
 (function(){
@@ -355,38 +287,76 @@ Replace birth_date with the cell holding the date of birth. Microsoft warns agai
     var d = Math.round(utcDayNumber(to) - utcDayNumber(anchor));
     return { years: y, months: mo, days: d };
   }
+  function parseDateStrict(v){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || "");
+    if(!m){ return null; }
+    var d = makeDate(+m[1], +m[2] - 1, +m[3]);
+    if(d.getFullYear() !== +m[1] || d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3]){ return null; }
+    return d;
+  }
+  function localToday(){
+    var n = new Date();
+    return makeDate(n.getFullYear(), n.getMonth(), n.getDate());
+  }
+  function fmtLong(d){
+    return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  }
+  function fail(out, input, msg){
+    if(input){ input.setAttribute("aria-invalid", "true"); }
+    out.innerHTML = '<p class="result-note" role="alert">' + msg + '</p>';
+    if(input){ input.focus(); }
+  }
+  var lastResultText = "";
   function run(){
     var input = document.getElementById("tool-dob");
+    var refInput = document.getElementById("tool-ref");
     var out = document.getElementById("tool-age-result");
-    if(!input.value){ out.innerHTML = '<p class="result-note">Please pick your date of birth first.</p>'; return; }
-    var dob = new Date(input.value + "T00:00:00");
-    var now = new Date();
-    if(isNaN(dob.getTime()) || dob > now){ out.innerHTML = '<p class="result-note">Please enter a valid date of birth in the past.</p>'; return; }
+    input.removeAttribute("aria-invalid");
+    if(refInput){ refInput.removeAttribute("aria-invalid"); }
+    if(!input.value){ fail(out, input, "Please pick your date of birth first."); return; }
+    var dob = parseDateStrict(input.value);
+    var today = localToday();
+    if(!dob){ fail(out, input, "Please enter a valid date of birth."); return; }
+    if(dob > today){ fail(out, input, "Please enter a date of birth that is not in the future."); return; }
+    var ref = today;
+    if(refInput && refInput.value){
+      ref = parseDateStrict(refInput.value);
+      if(!ref){ fail(out, refInput, "Please enter a valid Age on this date, or clear it to use today."); return; }
+    }
+    if(ref < dob){ fail(out, refInput, "Age on this date cannot be before the date of birth. Pick a date on or after the birth date."); return; }
+    var isToday = (ref.getTime() === today.getTime());
 
-    var parts = decomposeDates(dob, now);
+    var parts = decomposeDates(dob, ref);
     var y = parts.years, mo = parts.months, d = parts.days;
-
-    var totalDays = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(dob.getFullYear(), dob.getMonth(), dob.getDate())) / 86400000);
+    var totalDays = Math.round(utcDayNumber(ref) - utcDayNumber(dob));
     var totalMonths = y * 12 + mo;
     var totalWeeks = Math.floor(totalDays / 7);
     var weekday = dob.toLocaleDateString("en-US", { weekday: "long" });
-    var todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-    var next = bday(dob, now.getFullYear());
-    if(next < todayStart){ next = bday(dob, now.getFullYear() + 1); }
-    var daysTo = Math.round((Date.UTC(next.getFullYear(), next.getMonth(), next.getDate()) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
-    var nextStr = next.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+    var next = bday(dob, ref.getFullYear());
+    if(next < ref){ next = bday(dob, ref.getFullYear() + 1); }
+    var daysTo = Math.round(utcDayNumber(next) - utcDayNumber(ref));
+    var nextStr = fmtLong(next);
+    var refStr = fmtLong(ref);
+    var ageStr = y + " years, " + mo + " months, " + d + " days";
+    lastResultText = (isToday ? "Exact age today (" + refStr + "): " : "Age on " + refStr + ": ") + ageStr +
+      ". Total: " + totalDays.toLocaleString() + " days, " + totalMonths.toLocaleString() + " months, " +
+      totalWeeks.toLocaleString() + " weeks. Next birthday from that date: " + nextStr +
+      " (" + daysTo + (daysTo === 1 ? " day" : " days") + " after the reference date).";
 
     out.innerHTML =
+      '<p class="result-note"><strong>' + (isToday ? "Your exact age today, " + refStr : "Age on " + refStr) + '</strong></p>' +
       '<div class="result-grid">' +
-      '<div class="result-box"><span class="num">' + y + 'y ' + mo + 'm ' + d + 'd</span><span class="lbl">Exact age</span></div>' +
-      '<div class="result-box"><span class="num">' + totalDays.toLocaleString() + '</span><span class="lbl">Total days lived</span></div>' +
+      '<div class="result-box"><span class="num">' + y + 'y ' + mo + 'm ' + d + 'd</span><span class="lbl">Years / Months / Days</span></div>' +
+      '<div class="result-box"><span class="num">' + totalDays.toLocaleString() + '</span><span class="lbl">' + (isToday ? "Total days lived" : "Total days to reference date") + '</span></div>' +
       '<div class="result-box"><span class="num">' + totalMonths.toLocaleString() + '</span><span class="lbl">Total months</span></div>' +
       '<div class="result-box"><span class="num">' + totalWeeks.toLocaleString() + '</span><span class="lbl">Total weeks</span></div>' +
       '<div class="result-box"><span class="num">' + weekday + '</span><span class="lbl">Day you were born</span></div>' +
       '<div class="result-box"><span class="num">' + daysTo + '</span><span class="lbl">Days to next birthday</span></div>' +
       '</div>' +
-      '<p class="result-note">Your next birthday is on <strong>' + nextStr + '</strong>.</p>' +
-      (daysTo === 0 ? '<p class="result-note"><strong>Happy birthday!</strong> Today is your birthday.</p>' : '') +
+      '<p class="result-note">' + (daysTo === 0
+        ? (isToday ? "<strong>Happy birthday!</strong> Today is your birthday." : "<strong>Birthday on the reference date.</strong> The birthday falls on " + refStr + ".")
+        : "The next birthday after " + refStr + " is on <strong>" + nextStr + "</strong>.") + '</p>' +
+      (isToday ?
       '<h3 style="margin:20px 0 4px;font-size:1.05rem">Your life in numbers</h3>' +
       '<div class="stat-grid">' +
       '<div class="stat-box"><span class="num" data-count="' + (totalDays * 24).toLocaleString() + '">0</span><span class="lbl">Hours lived</span></div>' +
@@ -394,54 +364,65 @@ Replace birth_date with the cell holding the date of birth. Microsoft warns agai
       '<div class="stat-box"><span class="num" data-count="' + Math.round(totalDays * 100800 / 1000000) + 'M">0</span><span class="lbl">Heartbeats, estimate (millions)</span></div>' +
       '<div class="stat-box"><span class="num" data-count="' + Math.round(totalDays * 23040 / 1000000) + 'M">0</span><span class="lbl">Breaths, estimate (millions)</span></div>' +
       '</div>' +
-      '<p class="result-note">Heartbeats and breaths are estimates based on 70 heartbeats per minute and 16 breaths per minute.</p>' +
-      '<p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="age-share-btn">Copy share link</button> <span id="age-share-msg" style="font-size:.85rem"></span></p>';
-    /* Animated count-up for life-in-numbers */
-    setTimeout(function(){
-      var nums = out.querySelectorAll('.stat-box .num');
-      nums.forEach(function(el){
-        var target = el.getAttribute('data-count');
-        var numEnd = parseFloat(target.replace(/[^0-9.]/g, ''));
-        var suffix = target.replace(/[0-9.,]/g, '');
-        var start = null, dur = 1200;
-        function step(ts){
-          if(!start) start = ts;
-          var p = Math.min((ts - start) / dur, 1);
-          var eased = 1 - Math.pow(1 - p, 3);
-          var val = Math.round(numEnd * eased);
-          el.textContent = val.toLocaleString() + suffix;
-          if(p < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      });
-    }, 50);
-    var shareBtn = document.getElementById("age-share-btn");
-    if(shareBtn){
-      shareBtn.addEventListener("click", function(){
-        var link;
-        try{
-          var u = new URL(window.location.href);
-          u.searchParams.set("dob", input.value);
-          window.history.replaceState(null, "", u.toString());
-          link = u.toString();
-        }catch(e){ link = window.location.href; }
-        var msg = document.getElementById("age-share-msg");
-        function done(t){ if(msg){ msg.textContent = t; } }
-        if(navigator.clipboard && navigator.clipboard.writeText){
-          navigator.clipboard.writeText(link).then(function(){ done("Link copied!"); }, function(){ done("Copy failed, copy the URL manually."); });
-        }else{ done("Copy this page URL to share."); }
-      });
+      '<p class="result-note">Heartbeats and breaths are estimates based on 70 heartbeats per minute and 16 breaths per minute.</p>' : '') +
+      '<p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="age-copy-result-btn">Copy result</button> ' +
+      '<button type="button" class="btn btn-outline btn-sm" id="age-copy-link-btn">Copy tool link</button> ' +
+      '<span id="age-share-msg" style="font-size:.85rem" aria-live="polite"></span></p>';
+    if(isToday){
+      setTimeout(function(){
+        var nums = out.querySelectorAll('.stat-box .num');
+        nums.forEach(function(el){
+          var target = el.getAttribute('data-count');
+          var numEnd = parseFloat(target.replace(/[^0-9.]/g, ''));
+          var suffix = target.replace(/[0-9.,]/g, '');
+          var start = null, dur = 1200;
+          function step(ts){
+            if(!start) start = ts;
+            var p = Math.min((ts - start) / dur, 1);
+            var eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.round(numEnd * eased).toLocaleString() + suffix;
+            if(p < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+      }, 50);
     }
+    function copyText(text, okMsg){
+      var msg = document.getElementById("age-share-msg");
+      function done(t){ if(msg){ msg.textContent = t; } }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done(okMsg); }, function(){ done("Copy failed. Select and copy the result text manually."); });
+      }else{ done("Copy is not available in this browser. Select and copy the result text manually."); }
+    }
+    document.getElementById("age-copy-result-btn").addEventListener("click", function(){
+      copyText(lastResultText, "Result copied. No date of birth is in the copied text.");
+    });
+    document.getElementById("age-copy-link-btn").addEventListener("click", function(){
+      copyText(window.location.origin + window.location.pathname, "Tool link copied. It contains no dates.");
+    });
   }
   document.getElementById("tool-calc-btn").addEventListener("click", function(){ run(); });
+  ["tool-dob", "tool-ref"].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el){ el.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); run(); } }); }
+  });
   try{
-    var qp = new URLSearchParams(window.location.search);
-    var qdob = qp.get("dob");
-    if(qdob && /^\d{4}-\d{2}-\d{2}$/.test(qdob)){
-      var di = document.getElementById("tool-dob");
-      di.value = qdob;
-      var test = new Date(qdob + "T00:00:00");
-      if(!isNaN(test.getTime()) && test <= new Date()){ run(); }
+    var refEl = document.getElementById("tool-ref");
+    var t = localToday();
+    if(refEl && !refEl.value){
+      refEl.value = t.getFullYear() + "-" + ("0" + (t.getMonth() + 1)).slice(-2) + "-" + ("0" + t.getDate()).slice(-2);
+    }
+    /* Legacy ?dob= links: head.html already removed the parameter from the
+       URL and history before analytics loaded. Use the in-memory value
+       once, then delete it. Nothing is persisted. */
+    var legacyDob = window.__agedatecalcLegacyDob;
+    if(legacyDob){
+      delete window.__agedatecalcLegacyDob;
+      var parsed = parseDateStrict(legacyDob);
+      if(parsed && parsed <= localToday()){
+        document.getElementById("tool-dob").value = legacyDob;
+        run();
+      }
     }
   }catch(e){}
 })();
