@@ -1,8 +1,8 @@
 ---
 layout: default
-last_modified_at: 2026-12-07
-meta_title: "Days From Today Calculator: Add or Subtract Days"
-description: Find the date 90, 60, 30 or any number of days from today, or count back. Add days, weeks, months or years. Free, no sign-up.
+last_modified_at: 2026-12-13
+meta_title: "Days From Today Calculator | Add or Subtract Days"
+description: Find what date it will be in 7, 30, 60 or 90 days. Add or subtract days, weeks, months or years from today or another date.
 permalink: /days-from-today-calculator/
 breadcrumb: Days From Today Calculator
 schema: |
@@ -31,106 +31,42 @@ schema: |
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How do I calculate 30 days from today?",
+            "name": "Can I calculate a date from a day other than today?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pick today as the start date, enter 30, choose days, and pick from now. For example, 30 days after Monday, January 5, 2026 is Wednesday, February 4, 2026. The same steps work for any number: change 30 to 7, 15, 60, or 90 and the result updates."
+              "text": "Yes. Select the date you want to use as your starting point. The calculation is based on that selected date, not necessarily the current date."
             }
           },
           {
             "@type": "Question",
-            "name": "What date is 2 weeks from today?",
+            "name": "Is 90 days the same as three months?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2 weeks from today is 14 days after today. For example, 2 weeks after Monday, January 5, 2026 is Monday, January 19, 2026. Use the 2 weeks from today quick pick above, or enter 14 days from now."
+              "text": "Not always. Ninety days is a fixed period, while three calendar months depend on the lengths of the months involved. Choose Days or Months according to the period you actually need to measure."
             }
           },
           {
             "@type": "Question",
-            "name": "How many days ago was 2020?",
+            "name": "Can I calculate days ago?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It depends on the date in 2020. January 1, 2020 was 2,517 days before November 22, 2026. To find the days since any date in 2020, enter that date and today in the Date Difference Calculator, or count back from today with ago mode here."
+              "text": "Yes. Enter a nonnegative whole number, select Days, and choose Ago. The result gives the date that number of days before your selected starting date."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I subtract days to find a past date?",
+            "name": "What if the result crosses into another year?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Choose ago as the direction and the calculator counts back. For example, 30 days before Monday, January 5, 2026 is Saturday, December 6, 2025, and 120 days before is Sunday, September 7, 2025. Weeks, months, and years work the same way in ago mode."
+              "text": "The calculation follows the calendar across year boundaries. For example, one day after December 31, 2026, is January 1, 2027."
             }
           },
           {
             "@type": "Question",
-            "name": "What is 100 days from today?",
+            "name": "How do I find how many days remain until a specific date?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Use the calculator above for the live answer from today. For example, 100 days after Monday, January 5, 2026 is Wednesday, April 15, 2026. That is 14 weeks and 2 days from the start date."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is 365 days from today?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use the calculator above for the live answer from today. For example, 365 days after Monday, January 5, 2026 is Tuesday, January 5, 2027. That is 52 weeks and 1 day, and the weekday moves forward by one because 2027 is not a leap year."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is 90 days from today?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use the calculator above for the live answer from today, or see the dedicated 90 days from today page for the full breakdown. For example, 90 days after Monday, January 5, 2026 is Sunday, April 5, 2026. That is 12 weeks and 6 days, about three months."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is 60 days from today?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use the calculator above for the live answer from today. For example, 60 days after Monday, January 5, 2026 is Friday, March 6, 2026. That is 8 weeks and 4 days, about two months."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is 180 days from today?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use the calculator above for the live answer from today, or see the dedicated 180 days from today page. For example, 180 days after Monday, January 5, 2026 is Saturday, July 4, 2026. That is 25 weeks and 5 days, about six months."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is 7 days from today?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use the calculator above for the live answer from today. For example, 7 days after Monday, January 5, 2026 is Monday, January 12, 2026. That is exactly 1 week."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is 10 business days from today?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "This calculator counts calendar days, not business days, so use the Business Days Calculator for workdays only. For example, counted from Sunday, November 22, 2026, 10 business days is Monday, December 7, 2026, because Thanksgiving, November 26, is a federal holiday and does not count."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I count 120 days from a date I pick?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Pick any start date in the calculator above and add 120 days. For example, 120 days from November 22, 2026 is Monday, March 22, 2027."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "If my 90-day probation starts on a Friday and the 90th day lands on a weekend, does the deadline move to Monday?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, not by itself. This calculator counts calendar days, so weekends count and the 90th day stays on the weekend date. If your contract or employer counts only workdays, or moves a weekend deadline to Monday, use the Business Days Calculator and check the contract wording first."
+              "text": "If you already know the future date and want to count the days until it, use the Date Difference Calculator with today as the start date. To watch the hours, minutes, and seconds remaining until an event, use the Countdown Timer."
             }
           }
         ]
@@ -151,16 +87,16 @@ related_posts:
       <span>{{ page.breadcrumb }}</span>
     </nav>
     <h1>Days From Today <span class="accent">Calculator</span></h1>
-    <p class="lead">Add or subtract days, weeks, months, or years from any date. Find what date is 90 days from today, 60 days from today, 30 days from today, or 2 weeks from today, in one click.</p>
+    <p class="lead">What date will it be in 30 days? What day was it 90 days ago? Enter the number of days you want to count forward or backward to find the exact calendar date and weekday. You can also add or subtract weeks, months, and years, using today or another date as your starting point.</p>
     <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
-        <label for="dft-start">Start date</label>
-        <input type="date" id="dft-start">
+        <label for="dft-start">Start Date</label>
+        <input type="date" id="dft-start" data-auto-today data-rerun-button="dft-btn" data-rerun-if="dft-num" data-rerun-result="dft-result">
       </div>
       <div class="field">
         <label for="dft-num">Number</label>
-        <input type="number" id="dft-num" placeholder="e.g. 7" min="0" max="10000">
+        <input type="number" id="dft-num" placeholder="e.g. 7" min="0" max="10000" step="1" inputmode="numeric" aria-describedby="dft-helper">
       </div>
       <div class="field">
         <label for="dft-unit">Unit</label>
@@ -174,16 +110,16 @@ related_posts:
       <div class="field">
         <label for="dft-dir">Direction</label>
         <select id="dft-dir">
-          <option value="from">From now (future)</option>
-          <option value="ago">Ago (past)</option>
+          <option value="from">From start date (forward)</option>
+          <option value="ago">Ago (back)</option>
         </select>
       </div>
       <button class="btn btn-primary btn-block" id="dft-btn" type="button">Calculate Date</button>
-      <div id="dft-result"></div>
-      <p class="result-note" style="font-size:.82rem;margin-top:12px">The start date defaults to today. Month ends clamp to the last day of the target month, and leap years are handled automatically.</p>
+      <div id="dft-result" aria-live="polite"></div>
+      <p class="result-note" id="dft-helper" style="font-size:.82rem;margin-top:12px">Enter a whole number from 0 to 10,000. Choose Ago to count backward instead of entering a negative number. The result must be within years 1 to 9999.</p>
       <p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="dft-share-btn">Copy share link</button> <span id="dft-share-msg" style="font-size:.85rem"></span></p>
       <hr style="border:0;border-top:1px solid var(--border);margin:24px 0">
-      <h2 style="font-size:1.15rem;margin-bottom:12px">Quick picks from today</h2>
+      <h2 style="font-size:1.15rem;margin-bottom:12px">Quick picks (start from today)</h2>
       <p class="result-note">Tap one to fill the calculator and get the answer instantly.</p>
       <div id="dft-picks" style="display:flex;flex-wrap:wrap;gap:8px">
         <button type="button" class="btn btn-outline btn-sm dft-pick" data-n="7" data-u="days" data-d="from">7 days from today</button>
@@ -221,225 +157,136 @@ related_posts:
 
 <div class="prose" markdown="1">
 
-<p class="result-note" style="font-size:.85rem">Guide updated November 2026.</p>
+<p class="result-note" style="font-size:.85rem">Guide updated December 2026.</p>
 
-## How this calculator works
+## How to Calculate a Date From Today
 
-Pick a start date, enter a number, choose a unit, and pick a direction. From now counts forward, ago counts back. The start date defaults to today, so the quick picks answer the exact question in one tap.
+1. Check that the starting date is today, or select a different date if you want to count from an earlier or later event.
+2. Enter the number of days, weeks, months, or years you want to add or subtract.
+3. Choose the unit and select From start date to move forward from that date, or Ago to move backward.
+4. Calculate the result and check its full date and weekday.
 
-- **Days:** plain calendar days added or subtracted, one at a time.
-- **Weeks:** 7 days per week, so 2 weeks is 14 days.
-- **Months:** calendar months, with the day clamped to the last day of the target month when the month is shorter. 4 months from October 31 is February 28, not March 3.
-- **Years:** 12 calendar months at a time. February 29, 2028 plus 1 year is February 28, 2029, because 2029 is not a leap year.
+Quick picks reset the start date to today. For a custom start date, enter the number, unit, and direction manually. Enter a whole number from 0 to 10,000. The result must fall within years 1 to 9999, so a very large month or year offset may be rejected. Enter a smaller number if the result falls outside the supported range.
 
-## Worked example: add days to a fixed date
+The start date defaults to today's local date and rolls over at midnight if you have not manually changed it. Check the selected start date before making a calculation.
 
-Start from Monday, January 5, 2026, and add 30 days, step by step:
+## Does Today Count as Day 1?
 
-1. January has 31 days, so 26 days after January 5 is January 31 (January 5 + 26 = January 31).
-2. 4 days are left (30 - 26 = 4), so count 4 days into February: February 4.
-3. The answer is Wednesday, February 4, 2026.
+No. When calculating days from today, treat today as day zero. One day from today is tomorrow, seven days from today is the same weekday next week, and zero days from today is today itself. When counting backward, one day ago is yesterday.
 
-The same steps work for any count from the same start date:
+For example, from Monday, January 5, 2026, three days later is Thursday, January 8. If a schedule instead counts January 5 as day one, its third day is Wednesday, January 7. Check which convention applies before calculating a deadline.
 
-| Question | Answer |
-|---|---|
-| 7 days after January 5, 2026 | Monday, January 12, 2026 |
-| 2 weeks after January 5, 2026 | Monday, January 19, 2026 |
-| 90 days after January 5, 2026 | Sunday, April 5, 2026 |
+## Common Dates From a Starting Date
 
-For the live answer from today, use the calculator above or tap a quick pick. The counts people search for most, 90, 120 and 180 days, each have a dedicated page: [90 days from today]({{ '/blog/90-days-from-today/' | relative_url }}), [120 days from today]({{ '/blog/120-days-from-today/' | relative_url }}) and [180 days from today]({{ '/blog/180-days-from-today/' | relative_url }}).
+The examples below all use Monday, January 5, 2026, as a fixed start date. Enter your own start date above for an up-to-date answer.
 
-## Month ends and leap years
+- 7 days later: Monday, January 12, 2026.
+- 14 days later: Monday, January 19, 2026.
+- 21 days later: Monday, January 26, 2026.
+- 30 days later: Wednesday, February 4, 2026.
+- 45 days later: Thursday, February 19, 2026.
+- 56 days later: Monday, March 2, 2026.
+- 60 days later: Friday, March 6, 2026.
+- 90 days later: Sunday, April 5, 2026.
 
-Adding months is the only case where the answer needs a rule. Months have different lengths, so adding months to the 31st can land on a date that does not exist. This calculator clamps to the last day of the target month: 4 months from October 31, 2026 is February 28, 2027, and January 31 plus 1 month is February 28 in a common year, or February 29 in a leap year.
+These results count every calendar day, including weekends and holidays. A period of 56 days is exactly eight weeks, so it ends on the same weekday on which it begins.
 
-Leap years work the same way. February 29, 2028 plus 1 year is February 28, 2029, because 2029 has no February 29. Adding 4 years from February 29, 2028 lands exactly on February 29, 2032. Not sure if a year is a leap year? Check it with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}). The next leap year is 2028; see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full list from 2024 to 2032.
+## Add or Subtract Days, Weeks, Months, and Years
 
-## Where "days from today" gets used
+### Days and Weeks
 
-- **Deadlines:** "in 7 days", "in 30 days", or "in 2 weeks" on a contract means a calendar date, and this tool gives it instantly.
-- **Travel:** a 14-day trip starting today ends 2 weeks from today. Count back from a return flight the same way.
-- **Trials and subscriptions:** a 30-day free trial started today ends 30 days from today. Set the reminder a few days earlier.
-- **Payroll and notice periods:** a 60-day notice or a 90-day probation period lands on a fixed date. Ago mode answers "what date was 60 days before today?" for backdated paperwork.
-- **Business days:** For example, counted from Sunday, November 22, 2026, 10 business days is Monday, December 7, 2026. Thanksgiving, November 26, is a federal holiday, so it does not count. Count workdays only with the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
-- **Anniversaries and milestones:** 100 days back from today or 33 months ago from today are the round numbers people search for when marking a start date.
+Adding days moves forward through the calendar one date at a time. Each week contains seven days, so adding two weeks has the same result as adding 14 calendar days. Whole weeks always land on the starting weekday.
 
-To measure the gap between two fixed dates instead of counting from today, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}). To count only workdays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}). Counting down to that date instead? Start a live countdown with the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}). If the two points include clock times and you need the span in hours and minutes, use the [Time Duration Calculator]({{ '/time-duration-calculator/' | relative_url }}).
+### Calendar Months
 
-## The counts people search for most
+Adding calendar months is different from adding a fixed number of days. Months have different lengths, and the target month might not contain the starting day of the month. In that case, this calculator uses the last valid date in the target month.
 
-The quick picks above answer any count from today in one tap, and the calculator above answers from any start date. The three counts people search for most each have a dedicated page with the exact date, the quarter breakdown and the business days:
+For example, January 31, 2026, plus one month is February 28, 2026. Adding 30 calendar days to January 31 instead gives March 2, 2026. Adding three months to June 1 gives September 1, but adding 90 days to June 1 gives August 30.
 
-- [90 days from today]({{ '/blog/90-days-from-today/' | relative_url }}): 12 weeks and 6 days, about three months.
-- [120 days from today]({{ '/blog/120-days-from-today/' | relative_url }}): 17 weeks and 1 day, about four months.
-- [180 days from today]({{ '/blog/180-days-from-today/' | relative_url }}): 25 weeks and 5 days, about six months.
+### Calendar Years and Leap Days
 
-## 90 days from today
+Adding a year normally keeps the same month and day in the target year. If that date does not exist, the calculator uses the last valid day of that month. February 29, 2028, plus one year is February 28, 2029, under this date-arithmetic convention. This is not the birthday convention used by the [Age Calculator]({{ '/age-calculator/' | relative_url }}) and [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}), which count February 29 birthdays on March 1 in non-leap years.
 
-90 days is 12 weeks and 6 days, about three months. A 90-day probation period, payment term, or trial is that long from any start date. Use the calculator above, or tap the 90 days quick pick, for the live answer from today. For the dedicated page on this count, with the exact date, the quarter breakdown and the business days, see the [90 days from today page]({{ '/blog/90-days-from-today/' | relative_url }}).
+The Gregorian calendar includes February 29 in leap years, as explained by the [US Naval Observatory](https://aa.usno.navy.mil/faq/leap_years). When adding days, February 28, 2024, plus one day gives February 29, but February 28, 2025, plus one day gives March 1. Use the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}) to check other years.
 
-## 120 days from today
+## Business Days From Today: What Changes?
 
-120 days is 17 weeks and 1 day, about four months. Use the calculator above, or tap the 120 days quick pick, for the live answer from any start date. For the dedicated page on this count, with the exact date and the full breakdown, see the [120 days from today page]({{ '/blog/120-days-from-today/' | relative_url }}).
+A calendar-day calculation includes Saturdays, Sundays, and public holidays. A business-day calculation normally counts only the days on which an organization operates. For a Monday-through-Friday schedule, three business days from a Friday would be the following Wednesday if there are no intervening holidays.
 
-## 120 days from a date
+For calculations that need to exclude weekends or holidays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}). It counts working days between a start and an end date, with options for US federal holidays and custom nonworking dates. Leave its option to count both dates off when counting business days after the starting date, then adjust the end date until the result matches your target. Make sure the ending date is an eligible working day.
 
-120 days is 17 weeks and 1 day, about four months. Pick any start date in the calculator above and add 120 days to get the answer. These worked examples show the result for the dates people search for most:
+### Example: 3, 5, 7, 10, or 15 Business Days From a Date
 
-| Start date | 120 days from that date | Weekday |
-|---|---|---|
-| October 14, 2026 (10/14/2026) | February 11, 2027 | Thursday |
-| July 16, 2026 (07/16/2026) | November 13, 2026 | Friday |
-| September 14, 2026 (09/14/2026) | January 12, 2027 | Tuesday |
-| August 5, 2026 (08/05/2026) | December 3, 2026 | Thursday |
+Suppose the starting date is Monday, December 21, 2026, and the workweek is Monday through Friday. Exclude the starting day, Christmas Day (December 25), New Year's Day (January 1), and weekends. Under that schedule, the results are:
 
-To find the number of days between any two fixed dates instead of counting forward, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+- 3 business days later: Thursday, December 24, 2026.
+- 5 business days later: Tuesday, December 29, 2026.
+- 7 business days later: Thursday, December 31, 2026.
+- 10 business days later: Wednesday, January 6, 2027.
+- 15 business days later: Wednesday, January 13, 2027.
 
-## 180 days from today
+These examples are based on the specified schedule, not the current date. For US federal observances, consult the [official federal holiday calendar from the Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/). Your employer, bank, or delivery company may use a different holiday schedule.
 
-180 days is 25 weeks and 5 days, about six months. A 180-day visa stay, semester or half-year plan is that long from any start date. Use the calculator above, or tap the 180 days quick pick, for the live answer from today. For the dedicated page on this count, with the exact date and the full breakdown, see the [180 days from today page]({{ '/blog/180-days-from-today/' | relative_url }}).
+## When to Use a Future or Past Date Calculation
 
-## Days from today in weeks and months
+Use a date calculation to plan a study schedule, set a personal target, work out a subscription renewal window, or estimate when a project will reach its next milestone. Counting backward can also help you find the date a particular period began.
 
-Days, weeks, and months do not convert evenly, so it helps to know the exact split:
+For instance, to find the date 30 days before January 5, 2026, select January 5, 2026 as the start date, enter 30, choose Days, and choose Ago. The result is Saturday, December 6, 2025.
 
-| Days | In weeks |
-|---|---|
-| 7 days | 1 week |
-| 10 days | 1 week and 3 days |
-| 14 days | 2 weeks |
-| 20 days | 2 weeks and 6 days |
-| 21 days | 3 weeks |
-| 28 days | 4 weeks |
-| 30 days | 4 weeks and 2 days |
-| 45 days | 6 weeks and 3 days |
-| 50 days | 7 weeks and 1 day |
-| 60 days | 8 weeks and 4 days |
-| 90 days | 12 weeks and 6 days |
-| 100 days | 14 weeks and 2 days |
-| 120 days | 17 weeks and 1 day |
-| 150 days | 21 weeks and 3 days |
-| 180 days | 25 weeks and 5 days |
-| 365 days | 52 weeks and 1 day |
+For formal deadlines, check the original policy or agreement for the applicable start date, counting method, holiday rules, and cutoff time. A general date calculation does not determine an official deadline by itself.
 
-Months are different, because months have 28 to 31 days. 30 days is about one month, 90 days is about three months, and 365 days is 12 months, but "about" is not exact. A year has 365 days, or 366 in a leap year; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}). If you need a calendar month, use the months unit above instead of guessing 30 days: January 31 plus 1 month is February 28, 2027, because February is shorter and the date clamps to the last day of the month, while January 31 plus 30 days is March 2, 2027. To measure the gap between two fixed dates, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
-
-## How to add days to a date in Excel
-
-Put the start date in cell A1 and add the number of days:
-
-`=A1+30`
-
-That gives the date 30 days after the date in A1. For the count from today, use TODAY() instead of a fixed date:
-
-`=TODAY()+30`
-
-The same formulas work in Google Sheets. Change 30 to any number: =TODAY()+7 gives 7 days from today, and =TODAY()-30 gives 30 days ago. Format the result cell as a date if it shows a number instead. To add calendar months rather than days, use =EDATE(A1,3), which adds 3 months to the date in A1 and clamps to the last day of the month when needed. For counting only workdays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}). For the full method of counting between two fixed dates, see [how to count days between two dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }}).
-
-## How the math works
-
-The formula is one addition: result date equals start date plus N days, counted on the Gregorian calendar. Weeks are 7 days each, years are 12 calendar months, and months follow the month-end clamp rule in the section above. The rules come from the Gregorian calendar as published by timeanddate.com, which the AgeDateCalc team uses to check every result on this page.
-
-## What each input does
-
-- **Start date:** the date counting starts from. It defaults to today, and you can pick any date instead.
-- **Number:** how many units to add or subtract, from 0 to 10000. Zero returns the start date itself.
-- **Unit:** days, weeks, months or years. Weeks are always 7 days; months and years are calendar months, not 30-day blocks.
-- **Direction:** from now counts forward, ago counts back.
-
-Edge inputs: a number above 10000 is rejected; a negative number cannot be entered; adding months to the 31st clamps to the last day of the target month; February 29 plus 1 year lands on February 28 in a common year.
-
-## What this calculator does not do
-
-- It does not count business days. Weekends and holidays count as days here, so use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) for workdays only.
-- It does not include clock times. For a span between two times, use the [Time Duration Calculator]({{ '/time-duration-calculator/' | relative_url }}).
-- It does not move a deadline that lands on a weekend. A 90th day that falls on a Saturday stays on Saturday unless your contract says otherwise.
-
-## Frequently asked questions
+## Frequently Asked Questions
 
 </div>
 
 <div class="faq">
 <details>
-<summary>How do I calculate 30 days from today?</summary>
-<p>Pick today as the start date, enter 30, choose days, and pick from now. For example, 30 days after Monday, January 5, 2026 is Wednesday, February 4, 2026. The same steps work for any number: change 30 to 7, 15, 60, or 90 and the result updates.</p>
+<summary>Can I calculate a date from a day other than today?</summary>
+<p>Yes. Select the date you want to use as your starting point. The calculation is based on that selected date, not necessarily the current date.</p>
 </details>
 <details>
-<summary>What date is 2 weeks from today?</summary>
-<p>2 weeks from today is 14 days after today. For example, 2 weeks after Monday, January 5, 2026 is Monday, January 19, 2026. Use the 2 weeks from today quick pick above, or enter 14 days from now.</p>
+<summary>Is 90 days the same as three months?</summary>
+<p>Not always. Ninety days is a fixed period, while three calendar months depend on the lengths of the months involved. Choose Days or Months according to the period you actually need to measure.</p>
 </details>
 <details>
-<summary>How many days ago was 2020?</summary>
-<p>It depends on the date in 2020. January 1, 2020 was 2,517 days before November 22, 2026. To find the days since any date in 2020, enter that date and today in the <a href="/date-difference-calculator/">Date Difference Calculator</a>, or count back from today with ago mode here.</p>
+<summary>Can I calculate days ago?</summary>
+<p>Yes. Enter a nonnegative whole number, select Days, and choose Ago. The result gives the date that number of days before your selected starting date.</p>
 </details>
 <details>
-<summary>Can I subtract days to find a past date?</summary>
-<p>Yes. Choose ago as the direction and the calculator counts back. For example, 30 days before Monday, January 5, 2026 is Saturday, December 6, 2025, and 120 days before is Sunday, September 7, 2025. Weeks, months, and years work the same way in ago mode.</p>
+<summary>What if the result crosses into another year?</summary>
+<p>The calculation follows the calendar across year boundaries. For example, one day after December 31, 2026, is January 1, 2027.</p>
 </details>
 <details>
-<summary>What is 100 days from today?</summary>
-<p>Use the calculator above for the live answer from today. For example, 100 days after Monday, January 5, 2026 is Wednesday, April 15, 2026. That is 14 weeks and 2 days from the start date.</p>
-</details>
-<details>
-<summary>What is 365 days from today?</summary>
-<p>Use the calculator above for the live answer from today. For example, 365 days after Monday, January 5, 2026 is Tuesday, January 5, 2027. That is 52 weeks and 1 day, and the weekday moves forward by one because 2027 is not a leap year.</p>
-</details>
-<details>
-<summary>What is 90 days from today?</summary>
-<p>Use the calculator above for the live answer from today, or see the dedicated <a href="/blog/90-days-from-today/">90 days from today</a> page for the full breakdown. For example, 90 days after Monday, January 5, 2026 is Sunday, April 5, 2026. That is 12 weeks and 6 days, about three months.</p>
-</details>
-<details>
-<summary>What is 60 days from today?</summary>
-<p>Use the calculator above for the live answer from today. For example, 60 days after Monday, January 5, 2026 is Friday, March 6, 2026. That is 8 weeks and 4 days, about two months.</p>
-</details>
-<details>
-<summary>What is 180 days from today?</summary>
-<p>Use the calculator above for the live answer from today, or see the dedicated <a href="/blog/180-days-from-today/">180 days from today</a> page. For example, 180 days after Monday, January 5, 2026 is Saturday, July 4, 2026. That is 25 weeks and 5 days, about six months.</p>
-</details>
-<details>
-<summary>What is 7 days from today?</summary>
-<p>Use the calculator above for the live answer from today. For example, 7 days after Monday, January 5, 2026 is Monday, January 12, 2026. That is exactly 1 week.</p>
-</details>
-<details>
-<summary>What is 10 business days from today?</summary>
-<p>This calculator counts calendar days, not business days, so use the <a href="/business-days-calculator/">Business Days Calculator</a> for workdays only. For example, counted from Sunday, November 22, 2026, 10 business days is Monday, December 7, 2026, because Thanksgiving, November 26, is a federal holiday and does not count.</p>
-</details>
-<details>
-<summary>Can I count 120 days from a date I pick?</summary>
-<p>Yes. Pick any start date in the calculator above and add 120 days. For example, 120 days from November 22, 2026 is Monday, March 22, 2027. The dedicated <a href="/blog/120-days-from-today/">120 days from today</a> page covers the full breakdown.</p>
-</details>
-<details>
-<summary>If my 90-day probation starts on a Friday and the 90th day lands on a weekend, does the deadline move to Monday?</summary>
-<p>No, not by itself. This calculator counts calendar days, so weekends count and the 90th day stays on the weekend date. If your contract or employer counts only workdays, or moves a weekend deadline to Monday, use the <a href="/business-days-calculator/">Business Days Calculator</a> and check the contract wording first.</p>
+<summary>How do I find how many days remain until a specific date?</summary>
+<p>If you already know the future date and want to count the days until it, use the <a href="{{ '/date-difference-calculator/' | relative_url }}">Date Difference Calculator</a> with today as the start date. To watch the hours, minutes, and seconds remaining until an event, use the <a href="{{ '/countdown-timer/' | relative_url }}">Countdown Timer</a>.</p>
 </details>
 </div>
 
 <div class="wrap">
-<h2>Related tools</h2>
+<h2>Related Date and Time Calculators</h2>
 <div class="tools-grid tools-grid-4">
   <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
     <div class="tool-icon">📅</div>
     <h3>Date Difference Calculator</h3>
-    <p>Days, weeks, months between any two dates.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/age-calculator/' | relative_url }}">
-    <div class="tool-icon">🎂</div>
-    <h3>Age Calculator</h3>
-    <p>Your exact age in years, months, and days.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
-    <div class="tool-icon">⏳</div>
-    <h3>Countdown Timer</h3>
-    <p>Live countdown to any future date and time.</p>
+    <p>Find the number of days between two known dates.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
   <a class="tool-card" href="{{ '/business-days-calculator/' | relative_url }}">
     <div class="tool-icon">💼</div>
     <h3>Business Days Calculator</h3>
-    <p>Count workdays between two dates.</p>
+    <p>Count workdays while excluding weekends and selected holidays.</p>
+    <span class="go">Use tool &rarr;</span>
+  </a>
+  <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
+    <div class="tool-icon">⏳</div>
+    <h3>Countdown Timer</h3>
+    <p>Count down to a particular future date and time.</p>
+    <span class="go">Use tool &rarr;</span>
+  </a>
+  <a class="tool-card" href="{{ '/leap-year-calculator/' | relative_url }}">
+    <div class="tool-icon">📆</div>
+    <h3>Leap Year Calculator</h3>
+    <p>Check whether a year has 365 or 366 days.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
 </div>
@@ -453,43 +300,94 @@ Edge inputs: a number above 10000 is rejected; a negative number cannot be enter
   function fmtDate(d){
     return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
   }
+  function makeDate(y, m, d){
+    var dt = new Date(0); dt.setFullYear(y, m, d); dt.setHours(0, 0, 0, 0); return dt;
+  }
   function addMonths(d, n){
     var y = d.getFullYear(), m = d.getMonth() + n;
     var ny = y + Math.floor(m / 12), nm = ((m % 12) + 12) % 12;
-    var last = new Date(ny, nm + 1, 0).getDate();
-    return new Date(ny, nm, Math.min(d.getDate(), last));
+    var last = makeDate(ny, nm + 1, 0).getDate();
+    return makeDate(ny, nm, Math.min(d.getDate(), last));
   }
   function addUnits(d, n, unit){
-    if(unit === "weeks"){ return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n * 7); }
+    if(unit === "weeks"){ return makeDate(d.getFullYear(), d.getMonth(), d.getDate() + n * 7); }
     if(unit === "months"){ return addMonths(d, n); }
     if(unit === "years"){ return addMonths(d, n * 12); }
-    return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+    return makeDate(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  }
+  function todayString(){
+    var now = new Date();
+    return now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+  }
+  function isToday(d){
+    var now = new Date();
+    return d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate();
   }
   function unitLabel(n, unit){
     if(n === 1){ return unit === "days" ? "day" : unit.slice(0, -1); }
     return unit;
   }
 
+  function parseDateStrict(v){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || "");
+    if(!m){ return null; }
+    var d = new Date(0); d.setFullYear(+m[1], +m[2] - 1, +m[3]); d.setHours(0, 0, 0, 0);
+    if(+m[1] < 1 || d.getFullYear() !== +m[1] || d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3]){ return null; }
+    return d;
+  }
+  function fail(out, input, msg){
+    if(input){ input.setAttribute("aria-invalid", "true"); }
+    out.innerHTML = '<p class="result-note" role="alert">' + msg + '</p>';
+    if(input){ input.focus(); }
+  }
+  function parseCount(raw){
+    if(!/^\d+$/.test((raw || "").trim())){ return null; }
+    var n = Number(raw.trim());
+    if(n < 0 || n > 10000){ return null; }
+    return n;
+  }
   function run(){
     var out = document.getElementById("dft-result");
-    var s = document.getElementById("dft-start").value;
-    var nRaw = document.getElementById("dft-num").value;
-    var n = parseInt(nRaw, 10);
+    var startEl = document.getElementById("dft-start");
+    var numEl = document.getElementById("dft-num");
+    var s = startEl.value;
+    var n = parseCount(numEl.value);
     var unit = document.getElementById("dft-unit").value;
     var dir = document.getElementById("dft-dir").value;
-    if(!s){ out.innerHTML = '<p class="result-note">Please pick a start date.</p>'; return; }
-    var start = new Date(s + "T00:00:00");
-    if(isNaN(start.getTime())){ out.innerHTML = '<p class="result-note">Please enter a valid start date.</p>'; return; }
-    if(isNaN(n) || n < 0 || n > 10000){ out.innerHTML = '<p class="result-note">Please enter a number from 0 to 10000.</p>'; return; }
+    startEl.removeAttribute("aria-invalid"); numEl.removeAttribute("aria-invalid");
+    if(!s){ fail(out, startEl, "Please pick a start date."); return; }
+    var start = parseDateStrict(s);
+    if(!start){ fail(out, startEl, "Please enter a valid start date."); return; }
+    if(n === null){ fail(out, numEl, "Please enter a whole number from 0 to 10000, with no decimal part. Use Direction for past dates."); return; }
     var signed = dir === "ago" ? -n : n;
     var result = addUnits(start, signed, unit);
+    if(isNaN(result.getTime()) || result.getFullYear() < 1 || result.getFullYear() > 9999){
+      fail(out, numEl, "That result falls outside the supported year range of 1 to 9999. Please use a smaller number.");
+      return;
+    }
     var daysAway = Math.round((result - start) / DAY);
     var away = Math.abs(daysAway);
-    var phrase = n + " " + unitLabel(n, unit) + (dir === "ago" ? " ago" : " from now");
+    var startIsToday = isToday(start);
+    var phrase;
+    if(n === 0){
+      phrase = startIsToday ? "Today" : "Start date";
+    }else if(startIsToday){
+      phrase = n + " " + unitLabel(n, unit) + (dir === "ago" ? " ago" : " from now");
+    }else{
+      phrase = n + " " + unitLabel(n, unit) + (dir === "ago" ? " before " : " after ") + fmtDate(start);
+    }
+    var awayLabel;
+    if(n === 0){
+      awayLabel = "Days from the start date";
+    }else if(startIsToday){
+      awayLabel = dir === "ago" ? "Days in the past" : "Days away";
+    }else{
+      awayLabel = dir === "ago" ? "Days before the start date" : "Days after the start date";
+    }
     out.innerHTML =
       '<div class="result-grid">' +
       '<div class="result-box"><span class="num">' + fmtDate(result) + '</span><span class="lbl">' + phrase + '</span></div>' +
-      '<div class="result-box"><span class="num">' + away.toLocaleString() + '</span><span class="lbl">' + (dir === "ago" ? "Days in the past" : "Days away") + '</span></div>' +
+      '<div class="result-box"><span class="num">' + away.toLocaleString() + '</span><span class="lbl">' + awayLabel + '</span></div>' +
       '</div>' +
       '<p class="result-note">' + n + " " + unitLabel(n, unit) + (dir === "ago" ? " before " : " after ") + "<strong>" + fmtDate(start) + "</strong> is <strong>" + fmtDate(result) + "</strong>.</p>";
   }
@@ -497,6 +395,7 @@ Edge inputs: a number above 10000 is rejected; a negative number cannot be enter
   document.getElementById("dft-btn").addEventListener("click", run);
   document.querySelectorAll(".dft-pick").forEach(function(btn){
     btn.addEventListener("click", function(){
+      document.getElementById("dft-start").value = todayString();
       document.getElementById("dft-num").value = btn.getAttribute("data-n");
       document.getElementById("dft-unit").value = btn.getAttribute("data-u");
       document.getElementById("dft-dir").value = btn.getAttribute("data-d");
@@ -509,11 +408,10 @@ Edge inputs: a number above 10000 is rejected; a negative number cannot be enter
     var link = window.location.href;
     try{
       var s = document.getElementById("dft-start").value;
-      var nRaw = document.getElementById("dft-num").value;
-      var n = parseInt(nRaw, 10);
+      var n = parseCount(document.getElementById("dft-num").value);
       var unit = document.getElementById("dft-unit").value;
       var dir = document.getElementById("dft-dir").value;
-      if(s && /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(n) && n >= 0 && n <= 10000 &&
+      if(s && parseDateStrict(s) && n !== null &&
          ["days", "weeks", "months", "years"].indexOf(unit) !== -1 && ["from", "ago"].indexOf(dir) !== -1){
         var u = new URL(window.location.href);
         u.searchParams.set("start", s);
@@ -531,9 +429,7 @@ Edge inputs: a number above 10000 is rejected; a negative number cannot be enter
 
   try{
     var startInput = document.getElementById("dft-start");
-    var now = new Date();
-    var todayStr = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
-    startInput.value = todayStr;
+    startInput.value = todayString();
     var qp = new URLSearchParams(window.location.search);
     var qs = qp.get("start"), qn = qp.get("n"), qu = qp.get("unit"), qd = qp.get("dir");
     var dateRe = /^\d{4}-\d{2}-\d{2}$/;
