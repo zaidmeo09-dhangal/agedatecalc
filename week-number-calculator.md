@@ -1,8 +1,8 @@
 ---
 layout: default
-last_modified_at: 2026-12-07
-meta_title: "Week Number Calculator: What Week Is It Now?"
-description: Find the ISO week number of any date, with the week Monday to Sunday range and the day of the year. See what week it is now, free, no sign-up.
+last_modified_at: 2026-12-13
+meta_title: "Week Number Calculator | What Week Is It Today?"
+description: Find today's ISO week number or check any date. See the week-year, Monday-to-Sunday date range, day of the year, and number of weeks remaining.
 permalink: /week-number-calculator/
 breadcrumb: Week Number Calculator
 schema: |
@@ -31,74 +31,42 @@ schema: |
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What week is it now?",
+            "name": "Does the week start on Monday or Sunday?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It depends on the date. Counted from Sunday, November 22, 2026, this is ISO week 47 of 2026, running Monday, November 16 to Sunday, November 22, 2026. Enter any date above to find its week number."
+              "text": "ISO weeks start on Monday. Some calendars use Sunday or another starting day, so their week numbers and date ranges may differ."
             }
           },
           {
             "@type": "Question",
-            "name": "How many weeks are in 2026?",
+            "name": "Can January 1 belong to the previous year's week?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2026 has 53 ISO weeks. A year has 53 ISO weeks when it starts on a Thursday, and January 1, 2026 is a Thursday. The last week of 2026, week 53, runs Monday, December 28, 2026 to Sunday, January 3, 2027."
+              "text": "Yes. If January 1 falls on a Friday, Saturday, or Sunday, it belongs to the last ISO week of the previous week-year. Similarly, December 29, 30, or 31 can fall in the next ISO week-year."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I find the week number of a date?",
+            "name": "How do I calculate the ISO week number in Excel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Pick the date above and the calculator finds the Thursday of that week, then counts Thursdays from the first Thursday of the year. Example: February 29, 2028 is a Tuesday in ISO week 9 of 2028, running Monday, February 28 to Sunday, March 5, 2028."
+              "text": "If cell A2 contains a valid date, use =ISOWEEKNUM(A2) or =WEEKNUM(A2,21) to find its ISO week number. To find its ISO week-year, use =YEAR(A2-WEEKDAY(A2,2)+4). Microsoft's ISOWEEKNUM and WEEKNUM documentation explains how the week-numbering systems differ."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the first week of the year?",
+            "name": "Is week 53 always available in a leap year?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ISO week 1 is the week with the first Thursday of the year, and January 4 always falls in week 1. That is why late December dates can belong to the next year: December 29, 2025 is a Monday in ISO week 1 of 2026."
+              "text": "No. Some common years have 53 ISO weeks, and many leap years have only 52. The weekday on which the year begins determines whether the ISO week-year has an extra week."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the difference between ISO week and US week numbers?",
+            "name": "Can I use a week number for a work schedule?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ISO weeks start on Monday, and week 1 is the week with the first Thursday of the year. US weeks start on Sunday, and week 1 is the week containing January 1. The same date can differ: December 29, 2025 is ISO week 1 of 2026 but US week 53 of 2025."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What week number is December 31, 2026?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "December 31, 2026 is a Thursday in ISO week 53 of 2026, running Monday, December 28, 2026 to Sunday, January 3, 2027. It is the last day of the year."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I get the ISO week number in Excel?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use =ISOWEEKNUM(A1) with the date in cell A1, or =WEEKNUM(A1,21). Both give the ISO week number, and both work in Excel 2013 and later and in Google Sheets. Use =WEEKNUM(A1,1) for the US Sunday-start count instead."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How many ISO weeks are in 2027?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "2027 has 52 ISO weeks. A year gets a 53rd ISO week when it starts on a Thursday, or is a leap year starting on a Wednesday, and January 1, 2027 is a Friday in a common year, so 2027 has 52."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I find the ISO week number for any date, including dates near New Year that belong to a different ISO year, and the Monday to Sunday range for that week?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Enter the date above. The calculator finds the Thursday of that week and counts Thursdays from the first Thursday of the year, which is the ISO 8601 method, then shows the week number, the ISO year, and the Monday to Sunday range. Near New Year the ISO year can differ from the calendar year: December 29, 2025 is a Monday in ISO week 1 of 2026, running Monday, December 29, 2025 to Sunday, January 4, 2026. December 31, 2026 is a Thursday in ISO week 53 of 2026, running Monday, December 28, 2026 to Sunday, January 3, 2027."
+              "text": "Yes, if your organization follows the ISO calendar. To count actual working days within that week, rather than its seven calendar days, use the Business Days Calculator and apply the holiday rules relevant to your workplace."
             }
           }
         ]
@@ -118,16 +86,16 @@ related_posts:
       <span>{{ page.breadcrumb }}</span>
     </nav>
     <h1>Week Number <span class="accent">Calculator</span></h1>
-    <p class="lead">Find the ISO week number of any date, with the week's Monday to Sunday range, the day of the year, and the weeks left in the year.</p>
+    <p class="lead">What week of the year is it? Use this free week number calculator to find the ISO week number for today or a date you choose. See which Monday and Sunday mark the start and end of that week, the day of the year, and how many numbered weeks remain in the ISO week-year.</p>
     <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="wn-date">Date</label>
-        <input type="date" id="wn-date">
+        <input type="date" id="wn-date" data-auto-today data-rerun-button="wn-btn" data-rerun-result="wn-result">
       </div>
       <button class="btn btn-primary btn-block" id="wn-btn" type="button">Find Week Number</button>
-      <div id="wn-result"></div>
-      <p class="result-note" style="font-size:.82rem;margin-top:12px">The date defaults to today, so the answer on load is the current week number. Weeks use the ISO 8601 system: weeks start on Monday, and week 1 is the week with the first Thursday of the year.</p>
+      <div id="wn-result" aria-live="polite"></div>
+      <p class="result-note" style="font-size:.82rem;margin-top:12px">Select a date to find its ISO calendar week. Weeks run from Monday to Sunday.</p>
       <p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="wn-share-btn">Copy share link</button> <span id="wn-share-msg" style="font-size:.85rem"></span></p>
     </div>
   </div>
@@ -135,200 +103,133 @@ related_posts:
 
 <div class="prose" markdown="1">
 
-<p class="result-note" style="font-size:.85rem">Guide updated November 2026.</p>
+<p class="result-note" style="font-size:.85rem">Guide updated December 2026.</p>
 
-## How ISO week numbers work
+## Find the Current Week Number
 
-The ISO week system counts weeks from Monday to Sunday, and week 1 is the week that contains the first Thursday of the year. The method is ISO 8601, the international standard for week numbering. January 4 always falls in week 1, because the first Thursday can be no later than January 7 and no earlier than January 1. The week number of a date is found by taking the Thursday of its week and counting Thursdays from the first Thursday of the year.
+The date defaults to today, so the answer on load is the current ISO week number. Choose another date to look up a past or future week for a project, appointment, or reporting period.
 
-That Thursday rule is why the year of a week can differ from the year of the date. December 29, 2025 is a Monday, but its Thursday is January 1, 2026, so it belongs to ISO week 1 of 2026, not to a week 53 of 2025. The same thing happens at the end of 2026: December 31, 2026 is a Thursday in week 53 of 2026, and the week runs to Sunday, January 3, 2027.
+1. Choose the full date, including the year.
+2. Select Find Week Number.
+3. Read the week number together with its week-year and date range.
 
-## What the date input means
+If you are planning a meeting with people in another time zone around midnight, first confirm which local calendar date you intend to use. The same instant can fall on different dates in different places.
 
-Enter any single calendar date. The field defaults to today, so the answer on load is the current week number. The result shows the ISO week number and the ISO year, the Monday to Sunday range of that week, the day of the year, and how many weeks are left in the ISO year including the current week. A blank or invalid date shows a prompt to pick a date first. Dates near New Year can belong to a different ISO year than their calendar year, as the examples below show.
+## What Is an ISO Week Number?
 
-## Worked examples
+An ISO week number identifies a seven-day period within a week-numbering year. The ISO 8601 system starts each week on Monday and ends it on Sunday. Week 1 contains January 4, which is also the week containing the year's first Thursday. See [Google's ISOWEEKNUM documentation](https://support.google.com/docs/answer/7368793?hl=en) for the week-numbering convention.
 
-| Date | Weekday | ISO week | Week runs | Day of year |
-|---|---|---|---|---|
-| November 22, 2026 | Sunday | Week 47 of 2026 | Monday, November 16 to Sunday, November 22, 2026 | Day 326 of 365 |
-| January 1, 2026 | Thursday | Week 1 of 2026 | Monday, December 29, 2025 to Sunday, January 4, 2026 | Day 1 of 365 |
-| December 31, 2026 | Thursday | Week 53 of 2026 | Monday, December 28, 2026 to Sunday, January 3, 2027 | Day 365 of 365 |
-| December 29, 2025 | Monday | Week 1 of 2026 | Monday, December 29, 2025 to Sunday, January 4, 2026 | Day 363 of 365 |
-| February 29, 2028 | Tuesday | Week 9 of 2028 | Monday, February 28 to Sunday, March 5, 2028 | Day 60 of 366 |
+For example, January 4, 2021, is the first Monday of ISO week 1 of 2021. The week ends on Sunday, January 10. December 31, 2020, and January 1, 2021, both belong to ISO week 53 of 2020.
 
-February 29, 2028 is the next Leap Day; see [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full 2028 list.
+The week-year can therefore be different from the ordinary calendar year. When recording a week number, include the week-year so the result identifies a particular week rather than just a number from 1 to 53.
 
-## How many weeks are in 2026?
+## Understand Your Week Number Results
 
-2026 has 53 ISO weeks. A year gets a 53rd week when it starts on a Thursday, and January 1, 2026 is a Thursday. The extra week sits at the end of the year: week 53 runs Monday, December 28, 2026 to Sunday, January 3, 2027. Most years have 52 ISO weeks. Counted from November 22, 2026, which is week 47, there are 7 weeks left in 2026 including the current week. A year with 53 weeks still has 365 days. See [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}) for the full count. For the day count to New Year, see [how many days until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }}).
+### Week-Year and Week Date Range
 
-## Where week numbers get used
+A label such as 2026-W12 identifies ISO week 12 of 2026. In that system, Tuesday, March 17, 2026, falls in week 12, which begins on Monday, March 16, and ends on Sunday, March 22. Both endpoints belong to the same numbered week.
 
-- **Work planning:** sprints, releases, and payroll periods are often named by week number, like "week 46", instead of by date.
-- **School terms:** term dates and exam weeks are published as week numbers in many US school and college calendars.
-- **Project deadlines:** "deliver in week 48" is unambiguous once everyone agrees weeks start on Monday.
-- **Payroll and timesheets:** weekly pay periods run Monday to Sunday in most US workplaces, and the week number labels the period.
-- **Travel and events:** conferences and tours are scheduled by week number months ahead, and the date range follows from it.
+### Day of the Year
 
-To count the days between two dates instead of finding a week number, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}). To find what date falls a number of days from today, use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}). A leap year shifts the week count. Check whether a year is a leap year with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}).
+This is a separate count of the date's position within its calendar year, beginning with January 1 as day 1. February 29 is day 60 in a leap year. March 1 is day 60 in a common year and day 61 in a leap year.
 
-## Week numbers in 2026
+The day-of-year result always refers to the selected date's calendar year, even if its ISO week belongs to the previous or next year. For instance, January 1, 2027, is day 1 of 2027 but belongs to ISO week 53 of 2026.
 
-2026 has 53 ISO weeks. The first week starts on Monday, December 29, 2025, and the last week ends on Sunday, January 3, 2027. As of November 22, 2026, we are in week 47.
+### Weeks Remaining in the ISO Week-Year
 
-| Week | Monday | Sunday |
-|---|---|---|
-| 1 | December 29, 2025 | January 4, 2026 |
-| 2 | January 5, 2026 | January 11, 2026 |
-| 3 | January 12, 2026 | January 18, 2026 |
-| 4 | January 19, 2026 | January 25, 2026 |
-| 5 | January 26, 2026 | February 1, 2026 |
-| 6 | February 2, 2026 | February 8, 2026 |
-| 7 | February 9, 2026 | February 15, 2026 |
-| 8 | February 16, 2026 | February 22, 2026 |
-| 9 | February 23, 2026 | March 1, 2026 |
-| 10 | March 2, 2026 | March 8, 2026 |
-| 11 | March 9, 2026 | March 15, 2026 |
-| 12 | March 16, 2026 | March 22, 2026 |
-| 13 | March 23, 2026 | March 29, 2026 |
-| 14 | March 30, 2026 | April 5, 2026 |
-| 15 | April 6, 2026 | April 12, 2026 |
-| 16 | April 13, 2026 | April 19, 2026 |
-| 17 | April 20, 2026 | April 26, 2026 |
-| 18 | April 27, 2026 | May 3, 2026 |
-| 19 | May 4, 2026 | May 10, 2026 |
-| 20 | May 11, 2026 | May 17, 2026 |
-| 21 | May 18, 2026 | May 24, 2026 |
-| 22 | May 25, 2026 | May 31, 2026 |
-| 23 | June 1, 2026 | June 7, 2026 |
-| 24 | June 8, 2026 | June 14, 2026 |
-| 25 | June 15, 2026 | June 21, 2026 |
-| 26 | June 22, 2026 | June 28, 2026 |
-| 27 | June 29, 2026 | July 5, 2026 |
-| 28 | July 6, 2026 | July 12, 2026 |
-| 29 | July 13, 2026 | July 19, 2026 |
-| 30 | July 20, 2026 | July 26, 2026 |
-| 31 | July 27, 2026 | August 2, 2026 |
-| 32 | August 3, 2026 | August 9, 2026 |
-| 33 | August 10, 2026 | August 16, 2026 |
-| 34 | August 17, 2026 | August 23, 2026 |
-| 35 | August 24, 2026 | August 30, 2026 |
-| 36 | August 31, 2026 | September 6, 2026 |
-| 37 | September 7, 2026 | September 13, 2026 |
-| 38 | September 14, 2026 | September 20, 2026 |
-| 39 | September 21, 2026 | September 27, 2026 |
-| 40 | September 28, 2026 | October 4, 2026 |
-| 41 | October 5, 2026 | October 11, 2026 |
-| 42 | October 12, 2026 | October 18, 2026 |
-| 43 | October 19, 2026 | October 25, 2026 |
-| 44 | October 26, 2026 | November 1, 2026 |
-| 45 | November 2, 2026 | November 8, 2026 |
-| 46 | November 9, 2026 | November 15, 2026 |
-| 47 | November 16, 2026 | November 22, 2026 |
-| 48 | November 23, 2026 | November 29, 2026 |
-| 49 | November 30, 2026 | December 6, 2026 |
-| 50 | December 7, 2026 | December 13, 2026 |
-| 51 | December 14, 2026 | December 20, 2026 |
-| 52 | December 21, 2026 | December 27, 2026 |
-| 53 | December 28, 2026 | January 3, 2027 |
+The remaining-weeks count includes the selected numbered week. To find only the complete numbered weeks that follow it, subtract one from that count.
 
-To find the week number of any date, including dates in other years, enter it in the calculator above. To find what date falls a number of days from today, use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}).
+For example, ISO week 50 of a 53-week year has four numbered weeks remaining when the selected week is included: weeks 50, 51, 52, and 53. There are three numbered weeks after week 50. This is not the same as the number of full seven-day periods until December 31.
 
-## ISO week numbers vs US week numbers
+## Why Week Numbers Can Change at New Year
 
-The ISO system and the US system count weeks differently, and the same date can get a different week number in each:
+ISO weeks stay together even when they cross a calendar-year boundary. The following fixed examples illustrate why December dates can belong to the next week-year and January dates can belong to the previous one.
 
-| | ISO week numbers | US week numbers |
-|---|---|---|
-| Week starts on | Monday | Sunday |
-| Week 1 is | The week with the first Thursday of the year | The week containing January 1 |
-| Weeks always have | 7 days, and belong to one year | Can be short at the start and end of the year |
+- December 29, 2025: ISO 2026-W01, December 29 to January 4.
+- December 31, 2026: ISO 2026-W53, December 28 to January 3.
+- January 1, 2027: ISO 2026-W53, December 28 to January 3.
+- January 4, 2027: ISO 2027-W01, January 4 to January 10.
 
-The two counts agree most of the year, but they split around New Year. December 29, 2025 is a Monday in ISO week 1 of 2026, because its Thursday falls on January 1, 2026. Under the US Sunday-start count, the same date is in week 53 of 2025. At the other end of 2026 the same thing happens in reverse: the first days of January 2027 belong to ISO week 53 of 2026, while the US count moves them into 2027.
+Always use the full ISO week-year when comparing weeks near New Year. Subtracting week numbers alone does not give a reliable duration across years.
 
-## How to get the week number in Excel and Google Sheets
+## ISO Weeks vs. US-Style Week Numbers
 
-With the date in cell A1:
+This calculator uses ISO 8601, not a Sunday-start or custom fiscal calendar. A common US-style convention starts the week on Sunday and labels the week containing January 1 as week 1. Some calendars use Monday as the first day but still number the week containing January 1 as week 1.
 
-`=ISOWEEKNUM(A1)`
+For example, January 1, 2021, is in ISO week 53 of 2020, while a Sunday-start system that treats the week containing January 1 as week 1 labels it week 1 of 2021. Neither result is inherently wrong; the calendars use different numbering rules. Confirm the convention used by your employer, school, or reporting system.
 
-That returns the ISO week number, and it works in Excel 2013 and later and in Google Sheets. The same result comes from `=WEEKNUM(A1,21)`, which uses the ISO system. For the US Sunday-start count, use `=WEEKNUM(A1)` or `=WEEKNUM(A1,1)`, which counts the week containing January 1 as week 1. `=WEEKNUM(A1,2)` starts weeks on Monday but still counts week 1 from January 1, so it is not the ISO week: for March 9, 2012 it gives week 11, while ISOWEEKNUM gives week 10. To get the current week automatically, use =ISOWEEKNUM(TODAY()) for ISO, or =WEEKNUM(TODAY(),1) for the US count. To count only workdays in a week, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
+## How to Convert a Week Number to a Date
 
-## What this tool does not do
+You can also work backward from an ISO week-year and week number. First find the Monday of the week containing January 4 of that week-year. Add seven days for each week after week 1. The resulting date is the Monday of your target week; add six more days to find its Sunday.
 
-- It gives the ISO 8601 week number only. The result does not include a US Sunday-start week number; the table above explains how the two counts differ around New Year.
-- It does not count business days or workdays in a week. To count only workdays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
-- It does not convert times or time zones, and it does not use the time of day. It works on calendar dates only.
+For example, ISO week 1 of 2026 starts December 29, 2025. To find week 12, add 77 days (11 × 7) to that Monday. The result is March 16, 2026, and the week ends March 22. You can use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) to add the days, then check the resulting date with this week number tool.
 
-## Frequently asked questions
+Before converting week 53, make sure it exists in the chosen week-year. Enter December 28 of that year above: it always belongs to the final ISO week.
+
+## How Many Weeks Are in a Year?
+
+An ISO week-year contains either 52 or 53 complete weeks. It has 53 if January 1 falls on a Thursday, or if it is a leap year beginning on a Wednesday. Otherwise it has 52. For example, 2026 has 53 ISO weeks, while 2027 has 52.
+
+A calendar year is slightly different. Its 365 days equal 52 weeks and one day; a leap year's 366 days equal 52 weeks and two days. The extra ISO week is determined by the placement of weekdays at the year boundary, not simply by whether a year is a leap year.
+
+## How Many Weeks Are Between Two Dates?
+
+A week number labels a calendar week; it does not measure elapsed duration. To calculate the number of weeks between two dates, find the elapsed calendar days and divide by seven. For complete weeks, keep the whole-number quotient and report the leftover days separately.
+
+For instance, April 1 to April 24 is 23 elapsed days, or 3 weeks and 2 days. If you need to count both dates, the interval covers 24 calendar dates, or 3 weeks and 3 days. Use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) to measure an interval instead of subtracting the two week numbers.
+
+## Frequently Asked Questions
 
 </div>
 
 <div class="faq">
 <details>
-<summary>What week is it now?</summary>
-<p>It depends on the date. Counted from Sunday, November 22, 2026, this is ISO week 47 of 2026, running Monday, November 16 to Sunday, November 22, 2026. Enter any date above to find its week number.</p>
+<summary>Does the week start on Monday or Sunday?</summary>
+<p>ISO weeks start on Monday. Some calendars use Sunday or another starting day, so their week numbers and date ranges may differ.</p>
 </details>
 <details>
-<summary>How many weeks are in 2026?</summary>
-<p>2026 has 53 ISO weeks. A year has 53 ISO weeks when it starts on a Thursday, and January 1, 2026 is a Thursday. The last week of 2026, week 53, runs Monday, December 28, 2026 to Sunday, January 3, 2027.</p>
+<summary>Can January 1 belong to the previous year&#x27;s week?</summary>
+<p>Yes. If January 1 falls on a Friday, Saturday, or Sunday, it belongs to the last ISO week of the previous week-year. Similarly, December 29, 30, or 31 can fall in the next ISO week-year.</p>
 </details>
 <details>
-<summary>How do I find the week number of a date?</summary>
-<p>Pick the date above and the calculator finds the Thursday of that week, then counts Thursdays from the first Thursday of the year. Example: February 29, 2028 is a Tuesday in ISO week 9 of 2028, running Monday, February 28 to Sunday, March 5, 2028.</p>
+<summary>How do I calculate the ISO week number in Excel?</summary>
+<p>If cell A2 contains a valid date, use =ISOWEEKNUM(A2) or =WEEKNUM(A2,21) to find its ISO week number. To find its ISO week-year, use =YEAR(A2-WEEKDAY(A2,2)+4). <a href="https://support.microsoft.com/en-us/excel/functions/isoweeknum-function">Microsoft&#x27;s ISOWEEKNUM</a> and <a href="https://support.microsoft.com/en-us/excel/functions/weeknum-function">WEEKNUM documentation</a> explains how the week-numbering systems differ.</p>
 </details>
 <details>
-<summary>What is the first week of the year?</summary>
-<p>ISO week 1 is the week with the first Thursday of the year, and January 4 always falls in week 1. That is why late December dates can belong to the next year: December 29, 2025 is a Monday in ISO week 1 of 2026.</p>
+<summary>Is week 53 always available in a leap year?</summary>
+<p>No. Some common years have 53 ISO weeks, and many leap years have only 52. The weekday on which the year begins determines whether the ISO week-year has an extra week.</p>
 </details>
 <details>
-<summary>What is the difference between ISO week and US week numbers?</summary>
-<p>ISO weeks start on Monday, and week 1 is the week with the first Thursday of the year. US weeks start on Sunday, and week 1 is the week containing January 1. The same date can differ: December 29, 2025 is ISO week 1 of 2026 but US week 53 of 2025.</p>
-</details>
-<details>
-<summary>What week number is December 31, 2026?</summary>
-<p>December 31, 2026 is a Thursday in ISO week 53 of 2026, running Monday, December 28, 2026 to Sunday, January 3, 2027. It is the last day of the year.</p>
-</details>
-<details>
-<summary>How do I get the ISO week number in Excel?</summary>
-<p>Use =ISOWEEKNUM(A1) with the date in cell A1, or =WEEKNUM(A1,21). Both give the ISO week number, and both work in Excel 2013 and later and in Google Sheets. Use =WEEKNUM(A1,1) for the US Sunday-start count instead.</p>
-</details>
-<details>
-<summary>How many ISO weeks are in 2027?</summary>
-<p>2027 has 52 ISO weeks. A year gets a 53rd ISO week when it starts on a Thursday, or is a leap year starting on a Wednesday, and January 1, 2027 is a Friday in a common year, so 2027 has 52.</p>
-</details>
-<details>
-<summary>How do I find the ISO week number for any date, including dates near New Year that belong to a different ISO year, and the Monday to Sunday range for that week?</summary>
-<p>Enter the date above. The calculator finds the Thursday of that week and counts Thursdays from the first Thursday of the year, which is the ISO 8601 method, then shows the week number, the ISO year, and the Monday to Sunday range. Near New Year the ISO year can differ from the calendar year: December 29, 2025 is a Monday in ISO week 1 of 2026, running Monday, December 29, 2025 to Sunday, January 4, 2026. December 31, 2026 is a Thursday in ISO week 53 of 2026, running Monday, December 28, 2026 to Sunday, January 3, 2027.</p>
+<summary>Can I use a week number for a work schedule?</summary>
+<p>Yes, if your organization follows the ISO calendar. To count actual working days within that week, rather than its seven calendar days, use the <a href="{{ '/business-days-calculator/' | relative_url }}">Business Days Calculator</a> and apply the holiday rules relevant to your workplace.</p>
 </details>
 </div>
 
 <div class="wrap">
-<h2>Related tools</h2>
+<h2>Related Date and Time Calculators</h2>
 <div class="tools-grid tools-grid-4">
   <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
     <div class="tool-icon">📅</div>
     <h3>Date Difference Calculator</h3>
-    <p>Days, weeks, months between any two dates.</p>
+    <p>Find the elapsed weeks and days between two dates.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
   <a class="tool-card" href="{{ '/days-from-today-calculator/' | relative_url }}">
     <div class="tool-icon">➕</div>
     <h3>Days From Today Calculator</h3>
-    <p>Add or subtract days, weeks, months, or years from any date.</p>
+    <p>Add or subtract calendar days and weeks.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
   <a class="tool-card" href="{{ '/business-days-calculator/' | relative_url }}">
     <div class="tool-icon">💼</div>
     <h3>Business Days Calculator</h3>
-    <p>Count workdays between two dates.</p>
+    <p>Count weekdays and exclude applicable holidays.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
-  <a class="tool-card" href="{{ '/age-calculator/' | relative_url }}">
-    <div class="tool-icon">🎂</div>
-    <h3>Age Calculator</h3>
-    <p>Your exact age in years, months, and days.</p>
+  <a class="tool-card" href="{{ '/leap-year-calculator/' | relative_url }}">
+    <div class="tool-icon">📆</div>
+    <h3>Leap Year Calculator</h3>
+    <p>Check if a calendar year contains February 29.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
 </div>
@@ -363,12 +264,21 @@ That returns the ISO week number, and it works in Excel 2013 and later and in Go
     return isoWeek(new Date(y, 11, 28)).week;
   }
 
+  function parseDateStrict(v){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || "");
+    if(!m){ return null; }
+    var d = new Date(0); d.setFullYear(+m[1], +m[2] - 1, +m[3]); d.setHours(0, 0, 0, 0);
+    if(d.getFullYear() !== +m[1] || d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3]){ return null; }
+    return d;
+  }
   function run(){
     var out = document.getElementById("wn-result");
     var v = document.getElementById("wn-date").value;
-    if(!v){ out.innerHTML = '<p class="result-note">Please pick a date.</p>'; return; }
-    var d = new Date(v + "T00:00:00");
-    if(isNaN(d.getTime())){ out.innerHTML = '<p class="result-note">Please enter a valid date.</p>'; return; }
+    var dateEl = document.getElementById("wn-date");
+    dateEl.removeAttribute("aria-invalid");
+    if(!v){ dateEl.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please pick a date.</p>'; dateEl.focus(); return; }
+    var d = parseDateStrict(v);
+    if(!d){ dateEl.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please enter a valid date.</p>'; dateEl.focus(); return; }
     var iso = isoWeek(d);
     var mon = mondayOf(d);
     var sun = new Date(mon); sun.setDate(sun.getDate() + 6);
@@ -380,9 +290,9 @@ That returns the ISO week number, and it works in Excel 2013 and later and in Go
       '<div class="result-grid">' +
       '<div class="result-box"><span class="num">Week ' + iso.week + '</span><span class="lbl">of ' + iso.year + '</span></div>' +
       '<div class="result-box"><span class="num">' + doy + '</span><span class="lbl">Day of ' + d.getFullYear() + ' (of ' + yearLen + ')</span></div>' +
-      '<div class="result-box"><span class="num">' + weeksLeft + '</span><span class="lbl">Weeks left in ' + iso.year + '</span></div>' +
+      '<div class="result-box"><span class="num">' + weeksLeft + '</span><span class="lbl">Weeks remaining in ' + iso.year + ', including week ' + iso.week + '</span></div>' +
       '</div>' +
-      '<p class="result-note"><strong>' + fmtDate(d) + '</strong> is in ISO week <strong>' + iso.week + ' of ' + iso.year + '</strong>, running <strong>' + fmtDate(mon) + '</strong> to <strong>' + fmtDate(sun) + '</strong>.</p>';
+      '<p class="result-note"><strong>' + fmtDate(d) + '</strong> is in ISO week <strong>' + iso.week + ' of ' + iso.year + '</strong>. Week date range: <strong>' + fmtDate(mon) + '</strong> through <strong>' + fmtDate(sun) + '</strong>. The date range includes both Monday and Sunday.</p>';
   }
 
   document.getElementById("wn-btn").addEventListener("click", run);
