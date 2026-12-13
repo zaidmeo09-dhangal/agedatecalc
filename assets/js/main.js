@@ -56,6 +56,15 @@
     return { years: y, months: mo, days: d };
   }
 
+  /* Strict YYYY-MM-DD parse: rejects rollover dates such as 2023-02-29. */
+  function parseDateStrict(v){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || "");
+    if(!m){ return null; }
+    var d = makeDate(+m[1], +m[2] - 1, +m[3]);
+    if(d.getFullYear() !== +m[1] || d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3]){ return null; }
+    return d;
+  }
+
   function calculateAge(dob){
     var now = new Date();
     var parts = decomposeDates(dob, now);
@@ -80,14 +89,18 @@
     if(!dobInput || !ageOut){ return; }
     var val = dobInput.value;
     if(!val){
-      ageOut.innerHTML = '<p class="result-note">Please pick your date of birth first.</p>';
+      dobInput.setAttribute("aria-invalid", "true"); ageOut.innerHTML = '<p class="result-note" role="alert">Please pick your date of birth first.</p>'; dobInput.focus();
       return;
     }
-    var dob = new Date(val + "T00:00:00");
-    if(isNaN(dob.getTime()) || dob > new Date()){
-      ageOut.innerHTML = '<p class="result-note">Please enter a valid date of birth in the past.</p>';
+    var dob = parseDateStrict(val);
+    var todayOnly = new Date(); todayOnly.setHours(0, 0, 0, 0);
+    if(!dob || dob > todayOnly){
+      dobInput.setAttribute("aria-invalid", "true");
+      ageOut.innerHTML = '<p class="result-note" role="alert">Please enter a valid date of birth that is not in the future.</p>';
+      dobInput.focus();
       return;
     }
+    dobInput.removeAttribute("aria-invalid");
     var a = calculateAge(dob);
     ageOut.innerHTML =
       '<div class="result-grid">' +
@@ -98,7 +111,8 @@
         '<div class="result-box"><span class="num">' + a.weekday + '</span><span class="lbl">Born on</span></div>' +
         '<div class="result-box"><span class="num">' + a.daysTo + '</span><span class="lbl">Days to birthday</span></div>' +
       '</div>' +
-      (a.daysTo === 0 ? '<p class="result-note"><strong>Happy birthday!</strong> Today is your birthday.</p>' : '');
+      (a.daysTo === 0 ? '<p class="result-note"><strong>Happy birthday!</strong> Today is your birthday.</p>' : '') +
+      '<p class="result-note">Need your age on a past or future date, or the full breakdown? Use <a href="/age-calculator/#age-on-date">Age on Date in the Age Calculator</a>.</p>';
   }
 
   if(calcBtn){ calcBtn.addEventListener("click", runAgeCalc); }
@@ -112,6 +126,27 @@
     });
   }
 
+  /* Enter key runs the matching calculator (F-007/QA-13). */
+  var enterMap = {
+    "dd-start": "dd-btn", "dd-end": "dd-btn", "dd-base": "dd-add-btn", "dd-days": "dd-add-btn",
+    "ly-year": "ly-check-btn", "ly-from": "ly-list-btn", "ly-to": "ly-list-btn",
+    "dft-start": "dft-btn", "dft-num": "dft-btn",
+    "bd-start": "bd-btn", "bd-end": "bd-btn",
+    "wn-date": "wn-btn", "tdc-start": "tdc-btn", "tdc-end": "tdc-btn",
+    "tz-datetime": "tz-btn", "cd-name": "cd-btn", "cd-target": "cd-btn"
+  };
+  Object.keys(enterMap).forEach(function(inputId){
+    var el = document.getElementById(inputId);
+    if(!el){ return; }
+    el.addEventListener("keydown", function(e){
+      if(e.key === "Enter"){
+        e.preventDefault();
+        var btn = document.getElementById(enterMap[inputId]);
+        if(btn){ btn.click(); }
+      }
+    });
+  });
+
   /* ---------- World clocks ---------- */
   var zones = [
     ["New York", "America/New_York"],
@@ -122,19 +157,90 @@
   ];
   var clocksWrap = document.getElementById("world-clocks");
 
+  /* Build the clock cards once and update only the time text each second.
+     Rebuilding innerHTML every second forced style and layout work and
+     hurt mobile Total Blocking Time. Formatters are cached for the same
+     reason: toLocaleTimeString builds a new formatter on every call. */
+  var clockTimeEls = [];
+  var clockFormatters = zones.map(function(z){
+    return new Intl.DateTimeFormat("en-US", { timeZone: z[1], hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true });
+  });
+  function buildClocks(){
+    if(!clocksWrap || clockTimeEls.length){ return; }
+    zones.forEach(function(z){
+      var card = document.createElement("div"); card.className = "clock";
+      var city = document.createElement("span"); city.className = "city"; city.textContent = z[0];
+      var time = document.createElement("span"); time.className = "time";
+      card.appendChild(city); card.appendChild(time);
+      clocksWrap.appendChild(card);
+      clockTimeEls.push(time);
+    });
+  }
   function tickClocks(){
     if(!clocksWrap){ return; }
+    buildClocks();
     var now = new Date();
-    var html = "";
-    zones.forEach(function(z){
-      var t = now.toLocaleTimeString("en-US", { timeZone: z[1], hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true });
-      html += '<div class="clock"><span class="city">' + z[0] + '</span><span class="time">' + t + '</span></div>';
+    clockTimeEls.forEach(function(el, i){
+      var t = clockFormatters[i].format(now);
+      if(el.textContent !== t){ el.textContent = t; }
     });
-    clocksWrap.innerHTML = html;
   }
 
   if(clocksWrap){
+    clocksWrap.setAttribute("aria-hidden", "true");
     tickClocks();
     setInterval(tickClocks, 1000);
   }
+  /* ---------- Midnight rollover for today defaults ----------
+     Fields marked data-auto-today were pre-filled with today by their page.
+     At local midnight they move to the new today, unless the user edited
+     them (manual value is never overwritten). A 30 second date check also
+     catches sleep or background throttling across midnight. */
+  function localDateStr(d){
+    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  }
+  var autoFields = [];
+  document.querySelectorAll("[data-auto-today]").forEach(function(el){
+    var rec = { el: el, autoValue: el.value, manual: false };
+    /* A value that is not today at load came from a share link or the user. */
+    if(el.value && el.value.slice(0, 10) !== localDateStr(new Date())){ rec.manual = true; }
+    el.addEventListener("input", function(){ rec.manual = (el.value !== rec.autoValue); });
+    autoFields.push(rec);
+  });
+  var lastLocalDate = localDateStr(new Date());
+  function midnightRollover(){
+    var now = new Date();
+    var today = localDateStr(now);
+    if(today === lastLocalDate){ return; }
+    lastLocalDate = today;
+    if(yearEl){ yearEl.textContent = now.getFullYear(); }
+    if(dobInput){ dobInput.max = today; }
+    autoFields.forEach(function(rec){
+      if(rec.manual){ return; }
+      var timePart = rec.el.getAttribute("data-auto-time");
+      rec.autoValue = timePart ? today + "T" + timePart : today;
+      rec.el.value = rec.autoValue;
+      rec.el.dispatchEvent(new Event("input", { bubbles: true }));
+      rec.manual = false;
+      var btnId = rec.el.getAttribute("data-rerun-button");
+      var onlyIf = rec.el.getAttribute("data-rerun-if");
+      if(btnId && (!onlyIf || (document.getElementById(onlyIf) && document.getElementById(onlyIf).value))){
+        var btn = document.getElementById(btnId);
+        var resultId = rec.el.getAttribute("data-rerun-result");
+        var resultEl = resultId ? document.getElementById(resultId) : null;
+        if(btn && (!resultEl || resultEl.innerHTML.trim() !== "")){ btn.click(); }
+      }
+    });
+    /* Birthday countdown: recompute target for the new day if it is running. */
+    var bcDob = document.getElementById("bc-dob");
+    var bcBtn = document.getElementById("bc-btn");
+    var bcResult = document.getElementById("bc-result");
+    if(bcDob && bcBtn && bcResult && bcDob.value && bcResult.innerHTML.trim() !== ""){ bcBtn.click(); }
+    /* Homepage age result: refresh for the new today if already shown. */
+    if(dobInput && ageOut && dobInput.value && ageOut.innerHTML.trim() !== ""){ runAgeCalc(); }
+    tickClocks();
+  }
+  setInterval(midnightRollover, 30000);
+  document.addEventListener("visibilitychange", function(){ if(!document.hidden){ midnightRollover(); } });
+
 })();
