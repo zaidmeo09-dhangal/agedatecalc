@@ -3,7 +3,7 @@ layout: post
 title: "180 Days From Today: What Date Is It and How to Plan"
 slug: 180-days-from-today
 date: '2026-11-27'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Date Arithmetic
@@ -22,13 +22,13 @@ secondary_keywords:
 - half year from today
 meta_title: "180 Days From Today: What Date Is It and How to Plan"
 meta_description: "Work out the date 180 days from today, the weeks, weekdays and US business days in the span, and a simple half-year plan for goals and deadlines."
-excerpt: "180 days from today is Wednesday, May 26, 2027. That is 25 weeks and 5 days, with 124 US business days in the span."
+excerpt: "Counted from November 27, 2026, 180 days lands on Wednesday, May 26, 2027. See the live answer, weeks and business days."
 featured_image: /assets/images/180-days-from-today.webp
 image_alt: Woman marking important dates on a large paper desk calendar with a blue pen
 read_time: 8 min read
 faqs_raw: 'What date is 180 days from today?
 
-  Wednesday, May 26, 2027. Counted from Friday, November 27, 2026, 180 days lands on a Wednesday in late May.
+  The live answer at the top of this page is counted from your today. As a dated example, counted from Friday, November 27, 2026, it was Wednesday, May 26, 2027, a Wednesday in late May.
 
   ---
 
@@ -60,11 +60,25 @@ tool_name: Days From Today Calculator
 
 <div class="prose" markdown="1">
 
-**180 days from today is Wednesday, May 26, 2027.** That is 25 weeks and 5 days from Friday, November 27, 2026, and the span holds 128 weekdays, 52 weekend days and 124 US business days. Half a year is long enough to finish a real goal and short enough to plan in detail, so this post gives the exact date, the month by month count, the business days, and a simple six-month planning method. For any other start date, run the same count on our [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) and enter 180.
+**As a dated example, 180 days counted from Friday, November 27, 2026 lands on Wednesday, May 26, 2027.** That span is 25 weeks and 5 days, and it holds 128 weekdays, 52 weekend days and 124 US business days. The live answer below is counted from your today. Half a year is long enough to finish a real goal and short enough to plan in detail, so this post gives the exact date, the month by month count, the business days, and a simple six-month planning method. For any other start date, run the same count on our [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) and enter 180.
+
+<p id="live-180-days" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live answer...</strong></p>
+
+<script>
+(function(){
+  "use strict";
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var result = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 180);
+  function fmt(d){ return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
+  document.getElementById("live-180-days").innerHTML =
+    "<strong>Live answer: 180 days from today, " + fmt(today) + ", is " + fmt(result) + ".</strong>";
+})();
+</script>
 
 ## What is 180 days from today?
 
-Counted from Friday, November 27, 2026, 180 days later is Wednesday, May 26, 2027. Today is not counted, so the count starts on November 28 and ends on May 26. The month by month split adds up to exactly 180:
+Counted from Friday, November 27, 2026, 180 days later is Wednesday, May 26, 2027. The start date is not counted, so that example count starts on November 28 and ends on May 26. The month by month split adds up to exactly 180:
 
 | Month | Days counted |
 |---|---|
@@ -147,7 +161,7 @@ For any other start date, the same method works, but watch out for February and 
 
 **What date is 180 days from today?**
 
-Wednesday, May 26, 2027. Counted from Friday, November 27, 2026, 180 days lands on a Wednesday in late May.
+The live answer at the top of this page is counted from your today. As a dated example, counted from Friday, November 27, 2026, it was Wednesday, May 26, 2027, a Wednesday in late May.
 
 **How many weeks is 180 days?**
 
