@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "120 Days From Today: Easter Sunday 2027 Date"
+title: "120 Days From Today: Date, Weeks and Plan"
 slug: 120-days-from-today
 date: '2026-11-28'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Date Arithmetic
@@ -19,15 +19,15 @@ secondary_keywords:
 - 120 days from now
 - easter sunday 2027 date
 - march 28 2027 day of the week
-meta_title: "120 Days From Today: Easter Sunday 2027 Date"
-meta_description: "March 28, 2027 falls on Easter Sunday. Month split, weekdays, business days and a four month planning guide for the date ahead."
-excerpt: "March 28, 2027 falls on Easter Sunday. Month split, weekdays, business days and a four month planning guide for the date ahead."
+meta_title: "120 Days From Today: Date, Weeks and Plan"
+meta_description: "Work out what date falls 120 days from today, with a live answer, month split, weekdays and business days, plus a dated example counted from November 28, 2026."
+excerpt: "Counted from November 28, 2026, 120 days lands on Sunday, March 28, 2027. See the live answer, month split, weekdays and business days."
 featured_image: /assets/images/120-days-from-today.webp
 image_alt: Flat lay of pastel Easter eggs in yellow, green, pink and blue with white tulips and eggshell halves on a white background
 read_time: 6 min read
 faqs_raw: 'What date is 120 days from today?
 
-  Sunday, March 28, 2027, which is Easter Sunday 2027. The count starts from Saturday, November 28, 2026 and does not count today.
+  The live answer at the top of this page is counted from your today. As a dated example, counted from Saturday, November 28, 2026, it was Sunday, March 28, 2027, which is Easter Sunday 2027, and the start date was not counted.
 
   ---
 
@@ -59,7 +59,21 @@ tool_name: Days From Today Calculator
 
 <div class="prose" markdown="1">
 
-**120 days from today is Sunday, March 28, 2027, which is Easter Sunday 2027.** That is 17 weeks and 1 day from Saturday, November 28, 2026, with 81 US business days in the span. The count excludes today, the same after-today method used across this site. Use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) for a live count from any other date, and read on for the month split, the milestones on the way, and a four month plan that ends on Easter weekend.
+**As a dated example, 120 days counted from Saturday, November 28, 2026 lands on Sunday, March 28, 2027, which is Easter Sunday 2027.** That span is 17 weeks and 1 day, with 81 US business days in it, and the start date is not counted. The live answer below is counted from your today. Use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) for a live count from any other date, and read on for the month split and milestones in that example, and its four month plan ending on Easter weekend.
+
+<p id="live-120-days" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live answer...</strong></p>
+
+<script>
+(function(){
+  "use strict";
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var result = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 120);
+  function fmt(d){ return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
+  document.getElementById("live-120-days").innerHTML =
+    "<strong>Live answer: 120 days from today, " + fmt(today) + ", is " + fmt(result) + ".</strong>";
+})();
+</script>
 
 ## How the 120 days split across five months
 
@@ -101,7 +115,7 @@ The span breaks down as 17 weeks and 1 day, 85 weekdays and 35 weekend days. For
 
 Christmas Day and New Year's Day both fall on Fridays, so each one makes a three day weekend. Presidents Day on Monday, February 15, 2027 is the last holiday before the target date, leaving about six working weeks between it and Easter Sunday. If you need an exact working day count between two dates of your own, the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) counts them with holidays removed.
 
-## Why the date is Easter Sunday 2027
+## Why the dated example lands on Easter Sunday 2027
 
 Easter moves every year. It falls on the first Sunday after the first full moon on or after March 21, so the date can land anywhere from March 22 to April 25. In 2027 the rule lands it on March 28, the earliest Easter since 2016, and 120 days after November 28, 2026 happens to be that exact Sunday.
 
@@ -134,7 +148,7 @@ The same trick works for any count: divide the days by 7, add the full weeks, th
 
 **What date is 120 days from today?**
 
-Sunday, March 28, 2027, which is Easter Sunday 2027. The count starts from Saturday, November 28, 2026 and does not count today.
+The live answer at the top of this page is counted from your today. As a dated example, counted from Saturday, November 28, 2026, it was Sunday, March 28, 2027, which is Easter Sunday 2027, and the start date was not counted.
 
 **How many weeks is 120 days?**
 
