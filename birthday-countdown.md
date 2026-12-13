@@ -1,8 +1,8 @@
 ---
 layout: default
-last_modified_at: 2026-12-07
-meta_title: "Birthday Countdown: Days Until Your Birthday"
-description: Count down to your next birthday in days, hours, minutes and seconds. See the weekday of your next birthday and the age you will turn. Free, no sign-up.
+last_modified_at: 2026-12-13
+meta_title: "Birthday Countdown | How Many Days Until My Birthday?"
+description: Find out how many days until your next birthday. See a live countdown, the weekday, the age you will turn, and the date of your golden birthday.
 permalink: /birthday-countdown/
 breadcrumb: Birthday Countdown
 schema: |
@@ -31,74 +31,42 @@ schema: |
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How many days are there until my next birthday?",
+            "name": "Does the birthday countdown work if my birthday has already passed this year?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Enter your date of birth above and the countdown shows the exact days, hours, minutes, and seconds until your next birthday. For example, someone born on June 15, 1990 has their next birthday on Tuesday, June 15, 2027, turning 37."
+              "text": "Yes. It finds your birthday in the following year and calculates the remaining time until that date."
             }
           },
           {
             "@type": "Question",
-            "name": "What weekday will my next birthday fall on?",
+            "name": "Why do I need to enter my birth year?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The result shows the weekday of your next birthday. Birthdays move forward one weekday each year, or two weekdays after a leap year, because 365 days is 52 weeks plus one day. That is why the same date is rarely on the same weekday two years in a row."
+              "text": "The month and day determine the usual birthday date, but the birth year is needed to calculate the age you will turn and the year of your golden birthday. This calculator uses your full birth date."
             }
           },
           {
             "@type": "Question",
-            "name": "What happens if I was born on February 29?",
+            "name": "Does the countdown include my birth time?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "In non-leap years your birthday is counted on March 1, the most common legal convention. In leap years it falls on February 29 itself. The next February 29 is in 2028, which falls on a Tuesday."
+              "text": "No. It counts down to the beginning of your birthday at local midnight, not the exact hour or minute you were born."
             }
           },
           {
             "@type": "Question",
-            "name": "Does the countdown use my time zone?",
+            "name": "Can I make a countdown for someone else's birthday?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The countdown runs on your own local time, so it flips to zero at midnight where you are. If you share the link with someone in another time zone, their countdown may differ by a few hours, because midnight arrives at a different moment for them."
+              "text": "Yes. Enter their birth date with their permission. The Copy result button copies the answer as text without the birth date year, and Copy tool link copies a plain calculator link with no dates. Neither puts the birth date in a link. Avoid sharing screenshots that contain personal information without consent."
             }
           },
           {
             "@type": "Question",
-            "name": "How is this different from the Age Calculator?",
+            "name": "Can I use this tool for my half birthday?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The Age Calculator tells you how old you are right now, in years, months, and days, plus total days lived. The Birthday Countdown tells you how long until your next birthday, ticking live in days, hours, minutes, and seconds, and the age you will turn. Use the Age Calculator for your current age and this page for the wait."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I calculate the days until my next birthday?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Find the next occurrence of your birth month and day. If this year's birthday has already passed, use next year's date, then subtract today. For example, counted from Friday, January 1, 2027, someone born on June 15 has their next birthday on Tuesday, June 15, 2027, which is 165 days away. Enter your date of birth on this page and the countdown does it live."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a golden birthday?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Your golden birthday is the birthday where you turn the age of your birth day number. Born on the 15th, your golden birthday is the day you turn 15. Born on the 31st, it is the day you turn 31. It happens once in a lifetime."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "When is my next milestone birthday?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Milestone birthdays in the US are 18, 21, 30, 40, 50, 65, and 100. At 18 you can vote, at 21 you can buy alcohol, at 30 you can serve in the US Senate, at 40 federal age discrimination protection begins, at 50 you can join AARP, and at 65 Medicare eligibility begins. Enter your date of birth above and the countdown shows the age you will turn, so you can see which milestone comes next."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "If my birthday is on December 31 and I check the countdown on January 1, will it show 364 days or 365 days?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "364 days. January 1, 2027 to December 31, 2027 is 364 days, because 2027 is not a leap year and the count runs from the start of January 1 to the start of December 31. Enter your date of birth above and the live countdown shows the exact figure for today."
+              "text": "This calculator finds your annual birthday, not your half birthday. If you want to celebrate on a date six months after your birthday, choose that date separately and enter it in the general Countdown Timer."
             }
           }
         ]
@@ -119,192 +87,131 @@ related_posts:
       <span>{{ page.breadcrumb }}</span>
     </nav>
     <h1>Birthday <span class="accent">Countdown</span></h1>
-    <p class="lead">How long until your next birthday? Enter your date of birth and watch the days, hours, minutes, and seconds tick down, live.</p>
+    <p class="lead">How many days until my birthday? Enter your date of birth to see a live countdown to your next birthday in days, hours, minutes, and seconds. Find out which day of the week it falls on, how old you will be, and when your golden birthday occurs.</p>
     <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
         <label for="bc-dob">Your date of birth</label>
-        <input type="date" id="bc-dob">
+        <input type="date" id="bc-dob" aria-describedby="bc-helper">
+        <p class="result-note" id="bc-helper" style="font-size:.82rem;margin-top:4px">Enter your full birth date to find your next birthday and the age you will turn.</p>
       </div>
       <button class="btn btn-primary btn-block" id="bc-btn" type="button">Start My Countdown</button>
       <div id="bc-result"></div>
-      <p class="result-note" style="font-size:.82rem;margin-top:12px">Your date of birth stays in your browser unless you click Copy share link, which puts it in the link URL. The countdown runs on your local time.</p>
-      <p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="bc-share-btn">Copy share link</button> <span id="bc-share-msg" style="font-size:.85rem"></span></p>
+      <p class="sr-only" id="bc-live" aria-live="polite"></p>
+      <p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="bc-copy-result-btn">Copy result</button> <button type="button" class="btn btn-outline btn-sm" id="bc-copy-link-btn">Copy tool link</button> <span id="bc-share-msg" style="font-size:.85rem" aria-live="polite"></span></p>
     </div>
   </div>
 </section>
 
 <div class="prose" markdown="1">
 
-<p class="result-note" style="font-size:.85rem">Guide updated November 2026.</p>
+<p class="result-note" style="font-size:.85rem">Guide updated December 2026.</p>
 
-## How the birthday countdown works
+## How to Start Your Birthday Countdown
 
-Your next birthday is the next occurrence of your birth month and day. The countdown measures the time from right now until midnight at the start of that day, in your local time, and updates every second.
+1. Enter your birth month, day, and year.
+2. Start the countdown to find your next birthday automatically.
+3. Check the remaining time, upcoming birthday date, weekday, and age you will turn.
 
-1. Enter your date of birth.
-2. The tool finds your next birthday: this year if it has not happened yet, next year if it has.
-3. The countdown ticks down in days, hours, minutes, and seconds until midnight on that day.
+You do not need to work out whether your birthday is in this year or next year. The calculator finds the appropriate upcoming date for you. If today is your birthday, it displays a birthday greeting instead of counting down to next year.
 
-## Worked example: born June 15, 1990
+## How Many Days Are Left Until Your Birthday?
 
-Take someone born on June 15, 1990. Their next birthday after January 1, 2027 is Tuesday, June 15, 2027, which is 165 days later, and they turn 37. The weekday moves because 365 days is 52 weeks plus one day, so a birthday lands one weekday later each year, or two weekdays later after a leap year.
+The number of calendar days until your birthday is the difference between today's date and the date of your next birthday. The calculation includes weekends and holidays. Your birthday is zero calendar days away when it is today.
 
-## What weekday will your birthday be?
+Suppose your birth date is June 15, 2008. On June 1, 2026, your next birthday is Monday, June 15, 2026. There are 14 calendar days left, and you will turn 18. On June 16, 2026, your next birthday moves to Tuesday, June 15, 2027, which is 364 calendar days away.
 
-Birthdays move forward one weekday each year, or two weekdays after a leap year. That is why the same date is rarely on the same weekday two years in a row, and why a birthday that falls on a weekend one year is usually on a weekday the next. A common year has 365 days and a leap year has 366; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}). If you want a birthday on a Saturday, this countdown tells you which year to watch for.
+### Why Does the Birthday Countdown Clock Show Fewer Days?
 
-## February 29 birthdays
+The calendar-day result counts the difference between dates. The live clock counts the time remaining until midnight at the beginning of your birthday, using your device's local time zone. Each full day on that clock represents 24 hours.
 
-If you were born on February 29, your birthday only exists in leap years. In non-leap years this countdown counts to March 1, the most common legal convention, and the same one our [Age Calculator]({{ '/age-calculator/' | relative_url }}) uses. The next February 29 is in 2028, which falls on a Tuesday. To check any year, use the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}), or see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full list of leap years from 2024 to 2032.
+For example, at noon on June 1, 2026, a June 15 birthday is 14 calendar days away. In a location with no time-zone offset change during that interval, the live countdown shows 13 days and 12 hours remaining. If your birthday is tomorrow, the clock can show zero full days even though it is one calendar day away.
 
-## What is a golden birthday?
+Daylight saving time can also affect the number of remaining hours. A local calendar day may last 23 or 25 hours when clocks change, as explained in [NIST's daylight saving time guidance](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst). The calendar-day count and the live countdown answer different questions.
 
-Your golden birthday is the birthday where you turn the age of your birth day number. Born on the 15th, your golden birthday is the day you turn 15. Born on the 7th, it is the day you turn 7. It happens once in a lifetime, and it is the one birthday people look up with a golden birthday calculator. For the full explanation, with the rule, the lucky-birthday idea and worked examples, see our [guide on what a golden birthday is]({{ '/blog/what-is-a-golden-birthday/' | relative_url }}).
+## Find the Date and Weekday of Your Next Birthday
 
-For example, someone born on June 15, 1990 had their golden birthday on Wednesday, June 15, 2005, the day they turned 15. To find yours, take your birth day number and add it to your birth year: born on the 25th of any month in 2001, your golden birthday falls in 2026. Enter your date of birth above and the result shows your golden birthday too.
+A birthday does not always fall on the same weekday. A common year has 365 days, which is 52 weeks and one day. When the interval between birthdays includes February 29, the weekday advances by two days instead of one. This is useful when deciding whether to celebrate on your actual birthday or on a nearby weekend.
 
-## Planning around your birthday
+For example, a birthday on June 15 falls on Monday in 2026, Tuesday in 2027, and Thursday in 2028. The calculator shows the weekday of your upcoming birthday so you do not need to look it up separately.
 
-- **Parties:** a birthday on a Friday or Saturday is the easiest to celebrate. Check the weekday first, then pick the nearest weekend if it lands midweek.
-- **Milestones:** 18, 21, 30, 40, 50, 65, and 100 are the birthdays people plan around. The countdown shows the age you will turn, so milestone years are obvious.
-- **Gifts and cards:** the countdown in days is the number to beat. Order in time, and remember shipping takes business days, not calendar days, so check the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) for delivery windows.
-- **Half birthdays:** six months after a birthday is the half birthday, a fun date for children. Add six months to your last birthday with the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+## What If Your Birthday Is February 29?
 
-## How to work out the days until your next birthday
+February 29 occurs only in leap years. Under the Gregorian calendar rules explained by the [US Naval Observatory](https://aa.usno.navy.mil/faq/leap_years), most years divisible by four are leap years, except century years that are not divisible by 400.
 
-Take your birth month and day, then find the next time that date comes around:
+In non-leap years, this calculator counts a February 29 birthday on March 1. The legal birthday date varies by jurisdiction, so check local rules for official documents. Total day counts use real calendar days and are unaffected.
 
-1. **Start from today.** Counted from Friday, January 1, 2027, the next birthday for someone born on June 15 is in 2027, because June 15, 2026 has already passed.
-2. **If this year's birthday has already passed, use next year's date.** If it has not happened yet, use this year's date.
-3. **Subtract today from that date.** The result is the number of days until your next birthday.
+- On February 28, 2027, a person born on February 29, 2012, has one calendar day until their 15th birthday under this convention.
+- On February 28, 2028, the same person has one calendar day until their 16th birthday on February 29.
 
-Worked example: someone born on June 15, 1990 has their next birthday on Tuesday, June 15, 2027, which is 165 days after January 1, 2027, and they turn 37. Enter your own date of birth in the countdown above and the tool does the same steps live, ticking down in days, hours, minutes, and seconds. The countdown ends at midnight, which is 12:00 AM; our [AM/PM vs 24-hour clock guide]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}) explains how midnight is written in both systems.
+You can celebrate on February 28 or another date if you prefer. The March 1 rule is a convention used by this calculator, not a universal legal rule. Use the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}) to check which years contain February 29.
 
-You can do the same count in a spreadsheet. Put your date of birth in cell A1 and use this formula, which works in both Excel and Google Sheets:
+## When Is My Golden Birthday?
 
-`=DATE(YEAR(TODAY())+(DATE(YEAR(TODAY()),MONTH(A1),DAY(A1))<TODAY()),MONTH(A1),DAY(A1))-TODAY()`
+Your golden birthday is the birthday on which your age matches the day of the month you were born. If you were born on the 25th, your golden birthday is when you turn 25.
 
-The formula builds this year's birthday, adds one year when that date has already passed, and subtracts today. For the exact age behind the countdown, use the [Age Calculator]({{ '/age-calculator/' | relative_url }}), and to measure the gap between any two dates, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+For example, someone born on December 25, 2001, has their golden birthday on Friday, December 25, 2026. The calculator identifies whether the golden birthday is upcoming or has passed. A person born on February 29 reaches age 29 in a common year, so their golden birthday falls on March 1 under this calculator's convention.
 
-## Birthday milestones
+## Count Down to a Milestone Birthday
 
-Some birthdays change what you can legally do in the US. These are the ones people plan around:
+Whether you are looking forward to your 16th, 18th, 21st, or another milestone birthday, enter your birth date to see whether your next birthday is the milestone you are waiting for.
 
-| Age | What changes in the US |
-|---|---|
-| 18 | The age of majority in most states, and the voting age nationwide. You can also enlist in the military. |
-| 21 | The legal drinking age in every state. |
-| 30 | The minimum age to serve in the US Senate. |
-| 40 | Federal protection against age discrimination at work begins under the Age Discrimination in Employment Act. |
-| 50 | You can join AARP. |
-| 65 | Medicare eligibility begins. |
+If the milestone is more than one birthday away, calculate its year by adding the desired age to your birth year. For example, a person born on June 15, 2008, turns 21 on June 15, 2029. To count down directly to that specific date, set it as the target in the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}).
 
-Laws vary by state for things like driving and marriage, so check your state for those. The countdown above shows the age you will turn, so a milestone year is easy to spot. For the full guide to working out an exact age, see [how to calculate age]({{ '/blog/how-to-calculate-age/' | relative_url }}). The milestone ages follow US federal law: voting at 18 under the 26th Amendment, drinking at 21 under the National Minimum Drinking Age Act, Senate service at 30 under the US Constitution, age discrimination protection at 40 under the Age Discrimination in Employment Act, and Medicare eligibility at 65 under the Social Security Administration.
+Use the birthday countdown to organize invitations, schedule a party, or help a child understand how long they have to wait. If you are planning a celebration on a different date from your birthday, the general [Countdown Timer]({{ '/countdown-timer/' | relative_url }}) is the better choice.
 
-## Golden birthdays for every birth day
-
-Your golden birthday is the birthday where you turn the age of your birth day number. The rule is one line: born on the 15th, your golden birthday is the day you turn 15. Born on the 7th, it is the day you turn 7.
-
-| Born on the | Golden birthday age |
-|---|---|
-| 1st to 9th | 1 to 9 |
-| 10th to 19th | 10 to 19 |
-| 20th to 29th | 20 to 29 |
-| 30th | 30 |
-| 31st | 31 |
-
-A few examples: born on the 5th of any month, your golden birthday is the day you turn 5. Born on the 25th in 2001, your golden birthday falls in 2026, the year you turn 25. Born on the 31st, your golden birthday is the day you turn 31, the latest golden birthday age possible. Born on February 29, your birth day number is 29, so your golden birthday is the day you turn 29. To check whether a golden birthday year is a leap year, use the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}).
-
-## Birthday countdown vs age calculator
-
-These two tools answer different questions. The birthday countdown answers "how long until my next birthday?" in days, hours, minutes, and seconds. The [Age Calculator]({{ '/age-calculator/' | relative_url }}) answers "how old am I right now?" in years, months, and days.
-
-Use the countdown when you are planning: a party, a gift, a trip, or a reminder. Use the age calculator when you need your exact age: a form, an application, a milestone, or a simple "how old am I?" check.
-
-Both tools use the same date math, so they never disagree. Your next birthday from the countdown and your age from the age calculator are two views of the same birth date. If you want the gap between any two dates instead, the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) covers that.
-
-## What the countdown needs from you
-
-The only input is your date of birth. The tool finds your next birthday, works out the age you will turn, and ticks down to midnight at the start of that day in your local time. The rule is: take the next occurrence of your birth month and day, use this year if it has not happened yet and next year if it has, then subtract today.
-
-Edge inputs: a date of birth in the future is rejected; a birthday that falls today shows a happy birthday message instead of a countdown; a February 29 birthday counts to March 1 in a common year and to February 29 itself in a leap year.
-
-## What this countdown does not do
-
-- It does not count down to a time of day. The countdown always ends at midnight at the start of your birthday.
-- It does not store your date of birth anywhere. It stays in your browser unless you click Copy share link, which puts it in the link URL.
-- It does not check state laws. The milestone ages in the table are US federal ages; driving, marriage and other ages vary by state.
-- It does not count business days. For delivery windows counted in workdays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
-
-## Frequently asked questions
+## Frequently Asked Questions
 
 </div>
 
 <div class="faq">
 <details>
-<summary>How many days are there until my next birthday?</summary>
-<p>Enter your date of birth above and the countdown shows the exact days, hours, minutes, and seconds until your next birthday. For example, someone born on June 15, 1990 has their next birthday on Tuesday, June 15, 2027, turning 37.</p>
+<summary>Does the birthday countdown work if my birthday has already passed this year?</summary>
+<p>Yes. It finds your birthday in the following year and calculates the remaining time until that date.</p>
 </details>
 <details>
-<summary>What weekday will my next birthday fall on?</summary>
-<p>The result shows the weekday of your next birthday. Birthdays move forward one weekday each year, or two weekdays after a leap year, because 365 days is 52 weeks plus one day. That is why the same date is rarely on the same weekday two years in a row.</p>
+<summary>Why do I need to enter my birth year?</summary>
+<p>The month and day determine the usual birthday date, but the birth year is needed to calculate the age you will turn and the year of your golden birthday. This calculator uses your full birth date.</p>
 </details>
 <details>
-<summary>What happens if I was born on February 29?</summary>
-<p>In non-leap years your birthday is counted on March 1, the most common legal convention. In leap years it falls on February 29 itself. The next February 29 is in 2028, which falls on a Tuesday.</p>
+<summary>Does the countdown include my birth time?</summary>
+<p>No. It counts down to the beginning of your birthday at local midnight, not the exact hour or minute you were born.</p>
 </details>
 <details>
-<summary>Does the countdown use my time zone?</summary>
-<p>Yes. The countdown runs on your own local time, so it flips to zero at midnight where you are. If you share the link with someone in another time zone, their countdown may differ by a few hours, because midnight arrives at a different moment for them.</p>
+<summary>Can I make a countdown for someone else&#x27;s birthday?</summary>
+<p>Yes. Enter their birth date with their permission. The Copy result button copies the answer as text without the birth date year, and Copy tool link copies a plain calculator link with no dates. Neither puts the birth date in a link. Avoid sharing screenshots that contain personal information without consent.</p>
 </details>
 <details>
-<summary>How is this different from the Age Calculator?</summary>
-<p>The Age Calculator tells you how old you are right now, in years, months, and days, plus total days lived. The Birthday Countdown tells you how long until your next birthday, ticking live in days, hours, minutes, and seconds, and the age you will turn. Use the Age Calculator for your current age and this page for the wait.</p>
-</details>
-<details>
-<summary>How do I calculate the days until my next birthday?</summary>
-<p>Find the next occurrence of your birth month and day. If this year's birthday has already passed, use next year's date, then subtract today. For example, counted from Friday, January 1, 2027, someone born on June 15 has their next birthday on Tuesday, June 15, 2027, which is 165 days away. Enter your date of birth above and the countdown does it live.</p>
-</details>
-<details>
-<summary>What is a golden birthday?</summary>
-<p>Your golden birthday is the birthday where you turn the age of your birth day number. Born on the 15th, your golden birthday is the day you turn 15. Born on the 31st, it is the day you turn 31. It happens once in a lifetime.</p>
-</details>
-<details>
-<summary>When is my next milestone birthday?</summary>
-<p>Milestone birthdays in the US are 18, 21, 30, 40, 50, 65, and 100. At 18 you can vote, at 21 you can buy alcohol, at 30 you can serve in the US Senate, at 40 federal age discrimination protection begins, at 50 you can join AARP, and at 65 Medicare eligibility begins. Enter your date of birth above and the countdown shows the age you will turn, so you can see which milestone comes next.</p>
-</details>
-<details>
-<summary>If my birthday is on December 31 and I check the countdown on January 1, will it show 364 days or 365 days?</summary>
-<p>364 days. January 1, 2027 to December 31, 2027 is 364 days, because 2027 is not a leap year and the count runs from the start of January 1 to the start of December 31. Enter your date of birth above and the live countdown shows the exact figure for today.</p>
+<summary>Can I use this tool for my half birthday?</summary>
+<p>This calculator finds your annual birthday, not your half birthday. If you want to celebrate on a date six months after your birthday, choose that date separately and enter it in the general <a href="{{ '/countdown-timer/' | relative_url }}">Countdown Timer</a>.</p>
 </details>
 </div>
 
 <div class="wrap">
-<h2>Related tools</h2>
+<h2>Related Date and Time Calculators</h2>
 <div class="tools-grid tools-grid-4">
-  <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
-    <div class="tool-icon">⏳</div>
-    <h3>Countdown Timer</h3>
-    <p>Live countdown to any future date and time.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
   <a class="tool-card" href="{{ '/age-calculator/' | relative_url }}">
     <div class="tool-icon">🎂</div>
     <h3>Age Calculator</h3>
-    <p>Your exact age in years, months, and days.</p>
+    <p>Find your current age in years, months, and days.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
-  <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
-    <div class="tool-icon">📅</div>
-    <h3>Date Difference Calculator</h3>
-    <p>Days, weeks, months between any two dates.</p>
+  <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
+    <div class="tool-icon">⏳</div>
+    <h3>Countdown Timer</h3>
+    <p>Count down to a party, milestone, or any other future date and time.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
   <a class="tool-card" href="{{ '/leap-year-calculator/' | relative_url }}">
     <div class="tool-icon">📆</div>
     <h3>Leap Year Calculator</h3>
-    <p>Check any year and list leap years in a range.</p>
+    <p>Check if a year has a February 29.</p>
+    <span class="go">Use tool &rarr;</span>
+  </a>
+  <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
+    <div class="tool-icon">📅</div>
+    <h3>Date Difference Calculator</h3>
+    <p>Find the number of calendar days between two dates.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
 </div>
@@ -314,12 +221,21 @@ Edge inputs: a date of birth in the future is rejected; a birthday that falls to
 (function(){
   "use strict";
   var timer = null;
+  var lastResultText = "";
+  var announcedFor = "";
   function isLeap(y){ return (y % 4 === 0 && y % 100 !== 0) || (y % 400 === 0); }
   function pad(n){ return (n < 10 ? "0" : "") + n; }
   function birthdayInYear(dob, year){
     var m = dob.getMonth(), d = dob.getDate();
     if(m === 1 && d === 29 && !isLeap(year)){ m = 2; d = 1; }
     return new Date(year, m, d, 0, 0, 0, 0);
+  }
+  function parseDateStrict(v){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || "");
+    if(!m){ return null; }
+    var d = new Date(0); d.setFullYear(+m[1], +m[2] - 1, +m[3]); d.setHours(0, 0, 0, 0);
+    if(d.getFullYear() !== +m[1] || d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3]){ return null; }
+    return d;
   }
   function fmtDate(d){
     return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
@@ -329,6 +245,9 @@ Edge inputs: a date of birth in the future is rejected; a birthday that falls to
     var diff = target - new Date();
     if(diff <= 0){
       out.innerHTML = '<p class="result-note"><strong>Happy birthday!</strong> Your birthday is today, and you turn <strong>' + ageTurns + '</strong>.</p>';
+      lastResultText = "Happy birthday! Your birthday is today, and you turn " + ageTurns + ".";
+      var live0 = document.getElementById("bc-live");
+      if(live0 && announcedFor !== "today-" + ageTurns){ announcedFor = "today-" + ageTurns; live0.textContent = lastResultText; }
       if(timer){ clearInterval(timer); timer = null; }
       return;
     }
@@ -341,28 +260,35 @@ Edge inputs: a date of birth in the future is rejected; a birthday that falls to
     var totalDays = Math.round((target - todayOnly) / 86400000);
     var golden = birthdayInYear(dob, dob.getFullYear() + dob.getDate());
     var goldenTxt = golden <= now2
-      ? "Your golden birthday was <strong>" + fmtDate(golden) + "</strong>."
-      : "Your golden birthday is <strong>" + fmtDate(golden) + "</strong>.";
+      ? "Your Golden Birthday was <strong>" + fmtDate(golden) + "</strong>."
+      : "Your Golden Birthday is <strong>" + fmtDate(golden) + "</strong>.";
+    lastResultText = "Your Next Birthday: " + fmtDate(target) + ". You Will Turn " + ageTurns + ". That is " + totalDays + (totalDays === 1 ? " calendar day" : " calendar days") + " away, counting from today to the birthday date.";
+    var live = document.getElementById("bc-live");
+    var announceKey = target.getTime() + "-" + totalDays;
+    if(live && announcedFor !== announceKey){ announcedFor = announceKey; live.textContent = lastResultText; }
     out.innerHTML =
-      '<p class="result-note" style="text-align:center">Your next birthday is <strong>' + fmtDate(target) + '</strong>. You will turn <strong>' + ageTurns + '</strong>.</p>' +
+      '<p class="result-note" style="text-align:center">Your Next Birthday: <strong>' + fmtDate(target) + '</strong>. You Will Turn <strong>' + ageTurns + '</strong>.</p>' +
       '<div class="countdown-grid">' +
-      '<div class="result-box"><span class="num">' + d + '</span><span class="lbl">Days</span></div>' +
+      '<div class="result-box"><span class="num">' + d + '</span><span class="lbl">Full days</span></div>' +
       '<div class="result-box"><span class="num">' + pad(h) + '</span><span class="lbl">Hours</span></div>' +
       '<div class="result-box"><span class="num">' + pad(m) + '</span><span class="lbl">Minutes</span></div>' +
       '<div class="result-box"><span class="num">' + pad(s) + '</span><span class="lbl">Seconds</span></div>' +
       '</div>' +
-      '<p class="result-note" style="text-align:center">That is <strong>' + totalDays + ' days</strong> away.</p>' +
+      '<p class="result-note" style="text-align:center">That is <strong>' + totalDays + (totalDays === 1 ? ' calendar day' : ' calendar days') + '</strong> away, counting from today to the birthday date.</p>' +
       '<p class="result-note" style="text-align:center">' + goldenTxt + '</p>';
   }
 
   document.getElementById("bc-btn").addEventListener("click", function(){
     var out = document.getElementById("bc-result");
-    var val = document.getElementById("bc-dob").value;
-    if(!val){ out.innerHTML = '<p class="result-note">Please pick your date of birth first.</p>'; return; }
-    var dob = new Date(val + "T00:00:00");
-    if(isNaN(dob.getTime())){ out.innerHTML = '<p class="result-note">Please enter a valid date of birth.</p>'; return; }
+    var dobInput = document.getElementById("bc-dob");
+    var val = dobInput.value;
+    dobInput.removeAttribute("aria-invalid");
+    if(!val){ dobInput.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please pick your date of birth first.</p>'; dobInput.focus(); return; }
+    var dob = parseDateStrict(val);
     var now = new Date();
-    if(dob > now){ out.innerHTML = '<p class="result-note">Please enter a date of birth in the past.</p>'; return; }
+    var todayOnly = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    if(!dob){ dobInput.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please enter a valid date of birth.</p>'; dobInput.focus(); return; }
+    if(dob > todayOnly){ dobInput.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please enter a date of birth that is not in the future.</p>'; dobInput.focus(); return; }
     var target = birthdayInYear(dob, now.getFullYear());
     if(target < new Date(now.getFullYear(), now.getMonth(), now.getDate(), 0, 0, 0, 0)){
       target = birthdayInYear(dob, now.getFullYear() + 1);
@@ -372,32 +298,41 @@ Edge inputs: a date of birth in the future is rejected; a birthday that falls to
     render(target, dob, ageTurns);
     timer = setInterval(function(){ render(target, dob, ageTurns); }, 1000);
   });
-  document.getElementById("bc-share-btn").addEventListener("click", function(){
+  function copyText(text, okMsg){
     var msg = document.getElementById("bc-share-msg");
     function done(t){ if(msg){ msg.textContent = t; } }
-    var link = window.location.href;
-    try{
-      var dobVal = document.getElementById("bc-dob").value;
-      if(dobVal && /^\d{4}-\d{2}-\d{2}$/.test(dobVal)){
-        var u = new URL(window.location.href);
-        u.searchParams.set("dob", dobVal);
-        window.history.replaceState(null, "", u.toString());
-        link = u.toString();
-      }
-    }catch(e){}
     if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(link).then(function(){ done("Link copied!"); }, function(){ done("Copy failed, copy the URL manually."); });
-    }else{ done("Copy this page URL to share."); }
+      navigator.clipboard.writeText(text).then(function(){ done(okMsg); }, function(){ done("Copy failed. Select and copy the result text manually."); });
+    }else{ done("Copy is not available in this browser. Select and copy the result text manually."); }
+  }
+  document.getElementById("bc-copy-result-btn").addEventListener("click", function(){
+    if(!lastResultText){
+      var msg = document.getElementById("bc-share-msg");
+      if(msg){ msg.textContent = "Start the countdown first, then copy the result."; }
+      return;
+    }
+    copyText(lastResultText, "Result copied. No date of birth is in the copied text.");
+  });
+  document.getElementById("bc-copy-link-btn").addEventListener("click", function(){
+    copyText(window.location.origin + window.location.pathname, "Tool link copied. It contains no dates.");
+  });
+  document.getElementById("bc-dob").addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); document.getElementById("bc-btn").click(); }
   });
 
   try{
-    var qp = new URLSearchParams(window.location.search);
-    var qdob = qp.get("dob");
-    if(qdob && /^\d{4}-\d{2}-\d{2}$/.test(qdob)){
-      var di = document.getElementById("bc-dob");
-      di.value = qdob;
-      var test = new Date(qdob + "T00:00:00");
-      if(!isNaN(test.getTime()) && test <= new Date()){ document.getElementById("bc-btn").click(); }
+    /* Legacy ?dob= links: head.html already removed the parameter from the
+       URL and history before analytics loaded. Use the in-memory value
+       once, then delete it. Nothing is persisted. */
+    var legacyDob = window.__agedatecalcLegacyDob;
+    if(legacyDob){
+      delete window.__agedatecalcLegacyDob;
+      var parsed = parseDateStrict(legacyDob);
+      var now2 = new Date();
+      if(parsed && parsed <= new Date(now2.getFullYear(), now2.getMonth(), now2.getDate())){
+        document.getElementById("bc-dob").value = legacyDob;
+        document.getElementById("bc-btn").click();
+      }
     }
   }catch(e2){}
 })();
