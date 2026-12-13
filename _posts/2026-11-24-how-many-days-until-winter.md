@@ -3,7 +3,7 @@ layout: post
 title: "How Many Days Until Winter? 2026 Solstice Date"
 slug: how-many-days-until-winter
 date: '2026-11-24'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -104,7 +104,7 @@ A solstice is not a whole day. It is one exact moment, the same instant everywhe
 
 The date is December 21 everywhere in the Americas, because the instant falls in the afternoon there. In Sydney it is already Tuesday, December 22, at 7:50 a.m., and there it is the summer solstice, because the seasons are reversed in the Southern Hemisphere.
 
-## Weeks, weekdays and business days left
+## Weeks, weekdays and business days in the dated example
 
 In that November 24, 2026 example, 27 days is 3 weeks and 6 days. Inside that span there are 19 weekdays, 8 weekend days and 18 US business days. The business day count removes one federal holiday, Thanksgiving on Thursday, November 26, 2026. Black Friday, Friday, November 27, 2026, is not a federal holiday, so it counts as a business day, and so does every other weekday in the span.
 
