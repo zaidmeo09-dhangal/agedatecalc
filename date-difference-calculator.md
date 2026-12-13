@@ -1,10 +1,10 @@
 ---
-layout: default
-last_modified_at: 2026-12-07
-meta_title: "Date Difference Calculator: Days Between Two Dates"
-description: Use this age calculator between two dates to find the age in years, months, and days, or count the exact days between them. Fast, free, no sign-up.
-permalink: /date-difference-calculator/
-breadcrumb: Date Difference Calculator
+layout: "default"
+last_modified_at: 2026-12-13
+meta_title: "Date Difference Calculator | Days Between Two Dates"
+description: "Calculate the days between two dates in years, months, weeks and days. Count weekdays, include both dates, or add and subtract calendar days."
+permalink: "/date-difference-calculator/"
+breadcrumb: "Date Difference Calculator"
 schema: |
   {
     "@context": "https://schema.org",
@@ -31,106 +31,50 @@ schema: |
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How do I calculate age between two dates in years, months, and days?",
+            "name": "How many days are between the same date?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Count full years from the earlier date first, then full months, then leftover days. Months land on calendar anchors, so a month from January 31 lands on the last day of February and the day count never goes negative. Example: August 22, 1985 to May 15, 1990 is 4 years, 8 months, 23 days."
+              "text": "Zero elapsed days. Select Count both start and end dates (inclusive) to count that single calendar date, which gives one inclusive day."
             }
           },
           {
             "@type": "Question",
-            "name": "Is the end date included in the count?",
+            "name": "Does the date difference calculator count weekends?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "By default, the end date is counted but the start date is not. This is the standard exclusive convention: March 1 to March 2 is 1 day. If you need both days counted, tick the 'Count both start and end dates (inclusive)' checkbox, or add 1 to the result. The two answers always differ by exactly one day."
+              "text": "Yes, the total calendar-day result includes weekends. The Business Days result counts Monday through Friday separately and does not deduct public holidays."
             }
           },
           {
             "@type": "Question",
-            "name": "Why do two date calculators give different answers?",
+            "name": "Can I use this as an age difference calculator?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Two causes explain nearly every disagreement. First, the counting basis: some tools count the start day and some do not, which shifts every answer by exactly one. Second, the time zone: a days-until count can differ by a full day depending on where the tool thinks today is."
+              "text": "You can enter two birth dates to measure the gap between them in years, months, and days. To calculate someone's age today or at a particular past or future date, use the Age Calculator. Avoid sharing links or screenshots that contain anyone's full birth date."
             }
           },
           {
             "@type": "Question",
-            "name": "How are February 29 birthdays handled?",
+            "name": "How do I calculate days between two dates in Excel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "In non-leap years this calculator counts a February 29 birthday on March 1. A leap year is any year divisible by 4, except century years, which must also be divisible by 400. So 2024 and 2000 were leap years, but 1900 was not and 2100 will not be."
+              "text": "Use =DAYS(B2,A2) when A2 contains the earlier date and B2 contains the later date. Add 1 to the result if you need to count both endpoints. See Microsoft's DAYS function documentation for the syntax."
             }
           },
           {
             "@type": "Question",
-            "name": "Is an age gap calculator the same as an age difference calculator?",
+            "name": "Can I calculate the difference between two dates with hours and minutes?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Age gap and age difference mean the same thing: the time between two people's birth dates. This calculator also works for any two calendar dates, so you can find someone's age on a specific day or measure the time between two events."
+              "text": "This calculator compares calendar dates without a time-of-day field. Use the Time Duration Calculator for the difference between clock times. For exact elapsed time across dates, you also need both times and their applicable time zones."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I find out who is older and by how much?",
+            "name": "Why do some date calculators give different results in months?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Enter both birth dates in any order. The person born on the earlier date is older, and the result shows exactly how much older in years, months, and days. For example, January 1, 1985 and June 15, 1990 give a gap of 5 years, 5 months, and 14 days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I add days to a date?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Switch to add/subtract mode, pick a start date, and enter the days to add or subtract. This tool adds calendar days only. Adding 30 days to January 31 lands on March 2 in a common year, because January has 31 days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does my time zone change the result?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. This calculator works on calendar days only, so the result is identical everywhere in the world. Time zones only matter when a specific time of day is involved. If another tool shows a different answer, its time zone or counting basis is the likely cause."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I calculate years between 2 dates?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Count full years first, then full months, then leftover days. Months land on calendar anchors, so the day count never goes negative. Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 1,991 days in total. Enter both dates above and the calculator does the counting for you."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How many days ago was 2020?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "January 1, 2020 was 2,517 days ago as of November 22, 2026, and December 31, 2020 was 2,152 days ago. Enter the past date as the start date and today as the end date above, and the calculator gives the exact count. 2020 was a leap year, so the count includes February 29, 2020."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is a dates calculator between two dates?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A dates calculator between two dates counts the exact days, months and years between any two dates you pick. Enter the start date and the end date in the calculator above and it gives the answer in years, months and days, plus the total day count."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long is 19,912 days?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "19,912 days is 54 years, 6 months, and 5 days. Counted back from November 22, 2026, 19,912 days ago was Wednesday, May 17, 1972. The span includes 13 leap days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I find the exact number of days, weeks and months between two dates, including leap years, month ends and the inclusive or exclusive count?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Enter both dates above in any order. The calculator counts full years first, then full months on calendar anchors, then leftover days, so month ends and leap years come out exact, and it shows the total days and weeks too. By default the end date is counted and the start date is not, so March 1 to March 2 is 1 day; tick the inclusive box to count both dates, which adds exactly one day. Example: August 22, 1985 to May 15, 1990 is 4 years, 8 months, 23 days, or 1,727 days."
+              "text": "Calendar months vary in length. Different tools may handle the last day of a short month differently, particularly when the starting date is the 29th, 30th, or 31st. The elapsed-day count is a useful way to compare results when the calendar-month breakdown differs."
             }
           }
         ]
@@ -152,264 +96,199 @@ related_posts:
       <span>{{ page.breadcrumb }}</span>
     </nav>
     <h1>Date Difference <span class="accent">Calculator</span></h1>
-    <p class="lead">An age calculator between two dates: find the exact years, months, and days between any two dates, or count total days, weeks, and months.</p>
+    <p class="lead">How many days are between two dates? Enter a start date and an end date to find the difference in calendar days, weeks, years, and months. Count weekdays separately or include both dates when you need to know the number of calendar dates in a period.</p>
     <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
-        <label for="dd-start">Start date</label>
+        <label for="dd-start">Start Date</label>
         <input type="date" id="dd-start">
       </div>
       <div class="field">
-        <label for="dd-end">End date</label>
+        <label for="dd-end">End Date</label>
         <input type="date" id="dd-end">
       </div>
       <div class="field">
         <label style="display:flex;align-items:center;gap:8px;font-weight:400"><input type="checkbox" id="dd-include-end" style="width:auto"> Count both start and end dates (inclusive)</label>
       </div>
       <button class="btn btn-primary btn-block" id="dd-btn" type="button">Calculate Difference</button>
-      <div id="dd-result"></div>
-      <p class="result-note" style="font-size:.82rem;margin-top:12px">By default, counts the end date, not the start date. Tick "Count both start and end dates (inclusive)" to count both days. Uses calendar days only, so time zones never affect the result.</p>
+      <div id="dd-result" aria-live="polite"></div>
+      <p class="result-note" style="font-size:.82rem;margin-top:12px">The default result measures elapsed calendar days. Tick Count both start and end dates (inclusive) to count both days.</p>
+      <p class="result-note" style="font-size:.82rem;margin-top:4px">Weekdays only, Monday through Friday. The default count excludes the earlier date and includes the later date. With Count both start and end dates (inclusive) selected, both dates are counted. Holidays are not deducted.</p>
       <hr style="border:0;border-top:1px solid var(--border);margin:24px 0">
-      <h2 style="font-size:1.15rem;margin-bottom:12px">Add or subtract days</h2>
+      <h2 style="font-size:1.15rem;margin-bottom:12px">Add or Subtract Days From a Date</h2>
+      <p class="result-note" style="margin-bottom:12px">Know the number of days instead of the end date? Choose a starting date and enter a whole number of days. Use a positive number to move forward or a negative number to move backward.</p>
       <div class="field">
         <label for="dd-base">Start from</label>
         <input type="date" id="dd-base">
       </div>
       <div class="field">
         <label for="dd-days">Days (use a negative number to subtract)</label>
-        <input type="number" id="dd-days" placeholder="e.g. 90 or -30">
+        <input type="number" id="dd-days" placeholder="e.g. 90 or -30" step="1" min="-100000" max="100000" inputmode="numeric" aria-describedby="dd-days-hint">
+        <p class="result-note" id="dd-days-hint" style="font-size:.82rem;margin-top:4px">Whole days only, from -100000 to 100000. Use a negative number to subtract.</p>
       </div>
       <button class="btn btn-outline btn-block" id="dd-add-btn" type="button">Calculate New Date</button>
-      <div id="dd-add-result"></div>
+      <div id="dd-add-result" aria-live="polite"></div>
     </div>
   </div>
 </section>
 
 <div class="prose" markdown="1">
 
-<p class="result-note" style="font-size:.85rem">Guide updated October 2026.</p>
+## How to Calculate the Difference Between Two Dates
+- Choose the date when your period begins.
+- Choose the date when your period ends.
+- Decide whether you need elapsed days or a count that includes both dates.
+- Calculate the difference and read the result in the unit that suits your purpose.
 
-## Age calculator between two dates: what does it mean?
+For example, June 10 to June 24 is 14 elapsed days, or exactly two weeks. If you need to count every calendar date from June 10 through June 24, the answer is 15 days. Neither result is wrong; they answer different questions.
 
-The age between two dates is the exact calendar time from the earlier date to the later one, in years, months, and days. The same gap can also be read as total days, weeks, or business days.
+If you enter the dates in reverse order, the calculator uses the earlier date first. The result is the length of the interval, not a negative number.
 
-Use it for age gaps between two people, someone's age on a specific day, tenure, or the time between any two events. It is also called a dates calculator between two dates, because it works for any pair of dates, not only birth dates.
+## What the Date Difference Results Mean
 
-## How to use this calculator
+### Total Calendar Days
 
-**Date difference mode:** pick a start date and an end date, then click Calculate Difference. It shows the gap in years, months, and days, plus total days and weeks.
+This is the number of days separating the two dates, including weekends and any holidays that fall within the interval. It is useful for measuring a trip, a project schedule, or the length of time since an event.
 
-**Add/subtract mode:** pick a starting date, enter how many days to add (or a negative number to subtract), and get the resulting date. Handy for a question like "what date is 90 days from today?"
+### Weeks and Remaining Days
 
-## What each input means
+Each complete week contains seven days. Divide the total number of days by seven to find the full weeks, then keep the remainder as days. A period of 45 days, for instance, is 6 weeks and 3 days.
 
-- **Start date and end date:** the two calendar dates to compare. Enter them in either order; if the later date is entered first, the tool still gives the correct gap. Entering the same date twice gives 0 days.
-- **Count both start and end dates (inclusive):** unticked by default, so the end date is counted and the start date is not. Tick it to count both dates, which adds exactly one day to the result.
-- **Add or subtract mode:** pick a starting date in "Start from" and enter the days in "Days". A positive number moves forward and a negative number moves back, so -30 means 30 days earlier. Leaving a date blank, or entering no number of days, shows a prompt instead of a result.
+### Years, Months, and Days
 
-## How the calculator counts years, months, and days
+This result describes the interval using calendar units rather than treating every month as 30 days or every year as 365 days. It is especially useful for longer periods, such as employment history or the time since an anniversary.
 
-The tool counts whole calendar years, then whole calendar months, then leftover days:
+January 31 to March 1, 2026, is 29 elapsed days. With this calculator's month-end convention, the same interval is 1 month and 1 day: January 31 to February 28 is one calendar month, followed by one more day.
 
-1. Count full years from the earlier date first.
-2. Then count full months from where the years stopped.
-3. Then count the leftover days.
-4. Months land on calendar anchors: a month from January 31 lands on the last day of February, so the leftover days never go negative.
+### Business Days
 
-It never uses approximations like 365.25 days per year, so month ends and leap years come out exact. For the full manual method, see our guide on [how to count days between two dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }}).
+The business days result counts Monday through Friday only. It does not remove public holidays, company holidays, or other nonworking days. If your schedule follows US federal holidays, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) to calculate a holiday-adjusted interval and consult the [official federal holiday schedule](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) when needed.
 
-## Worked example: August 22, 1985 to May 15, 1990
+## Should You Include the Start and End Dates?
 
-Four years from August 22, 1985 reach August 22, 1989. Eight more months reach April 22, 1990. Then 23 days reach May 15, 1990. The answer is **4 years, 8 months, 23 days**, or 1,727 days in total.
+The difference between two dates and the number of dates in a period are not always the same. Choose the counting method based on what you need to measure.
 
-More verified examples:
+### Elapsed Days (Default)
 
-- January 15, 1990 to October 19, 2026: 36 years, 9 months, 4 days, or 13,426 days.
-- February 29, 2000 to February 29, 2024: 24 years exactly, or 8,766 days.
-- December 25, 2019 to July 4, 2026: 6 years, 6 months, 9 days, or 2,383 days.
-- January 1, 2026 to December 31, 2026: 11 months, 30 days, or 364 days.
-- January 1, 1985 to June 15, 1990: 5 years, 5 months, 14 days, or 1,991 days.
+Subtract the earlier calendar date from the later one. If both dates are the same, the elapsed difference is zero. A hotel stay from July 10 to July 13 is three nights, even though the trip touches four calendar dates.
 
-## Inclusive vs exclusive: the one-day trap
+### Inclusive Days
 
-This calculator counts exclusive of the start date. January 1 to January 2 is 1 day, and the same date twice is 0 days.
+Add one to the elapsed calendar-day count to include both the first and last date. A conference running from July 10 through July 13 takes place on four calendar dates. This method is useful for attendance records, vacation dates, and event schedules.
 
-This is the standard convention in spreadsheets and most date tools, and it matches how US federal courts count time periods. Federal Rule of Civil Procedure 6(a)(1) directs courts to "exclude the day of the event that triggers the period" and "count every day, including intermediate Saturdays, Sundays, and legal holidays" ([Legal Information Institute](https://www.law.cornell.edu/rules/frcp/rule_6)).
+Quick comparison
 
-When does it bite? Whenever you count calendar days touched rather than gaps:
+July 10 to July 10: 0 elapsed days; 1 inclusive day.
 
-- A hotel stay from Friday to Sunday is 2 nights but touches 3 calendar days.
-- A "7-day challenge" starting Monday ends Sunday: the gap is 6 days, but the challenge covers 7.
-- A plan for "5 working days starting Monday" means Monday through Friday inclusive.
+July 10 to July 11: 1 elapsed day; 2 inclusive days.
 
-Rule of thumb: measuring a gap, use the result as is. Counting days you will be somewhere or doing something, add 1.
+July 10 to July 13: 3 elapsed days; 4 inclusive days.
 
-## Why two calculators can show different answers
+July 10 to July 24: 14 elapsed days; 15 inclusive days.
 
-Nearly every disagreement comes down to two causes:
+For weekdays, the calculator uses its own stated endpoint convention. With the option off, it counts weekdays after the earlier date through the later date. With the option on, it also counts the earlier date if that date is a weekday.
 
-1. **Counting basis.** Some tools count the start day, some do not. That shifts every answer by exactly one day, nothing more.
-2. **Time zone of "today."** If it is 9 PM Tuesday in New York, it is already Wednesday in London. A "days until" count can differ by a full day depending on where the tool thinks today is.
+## Worked Examples: Days Between Dates
 
-Before trusting any number, check both. This page states its basis directly under the tool.
+### Example 1: Count Weekdays in a Work Schedule
 
-Because it counts whole calendar days, time zones cannot move its answers.
+From Monday, December 7, 2026, to Friday, December 11, 2026, there are 4 elapsed days and 5 inclusive calendar days. With both dates included, there are also 5 weekdays. This is the correct counting option when someone works every weekday from Monday through Friday of that week.
 
-## Edge cases the calculator handles
+### Example 2: Measure a Period Across Several Years
 
-- **Leap years:** fully included in day counts. A leap year is any year divisible by 4, except century years, which must also be divisible by 400. So 2024 and 2000 were leap years, but 1900 was not and 2100 will not be. Learn more in [what is a leap year]({{ '/blog/what-is-a-leap-year/' | relative_url }}).
-- **February 29 birthdays:** counted on March 1 in non-leap years, the most common legal convention. The next leap year is 2028; see [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }}) for the full 2028 list.
-- **Month ends:** January 31 to March 1 resolves against the real calendar, not a fixed 30-day month.
-- **Same date twice:** returns 0 days, 0 weeks, 0 years.
-- **Reversed dates:** entering the later date first still gives the correct gap.
-- **Spreadsheet warning:** Microsoft Excel intentionally treats 1900 as a leap year (it was not) for compatibility with Lotus 1-2-3, so day counts from spreadsheets can be off by one for dates between January 1, 1900 and March 1, 1900. A dedicated calculator does not have this bug.
+From February 29, 2000, to February 29, 2024, the elapsed difference is 24 years, or 8,766 days. That is 1,252 complete weeks and 2 days. Counting only 365 days per year would miss the six leap days that occur after the starting date and on or before the ending date.
 
-## What this tool does not do
+### Example 3: Add Days to a Starting Date
 
-- It counts whole calendar days only. It does not count hours, minutes or seconds, and it does not use the time of day attached to a date.
-- Its business-day result excludes weekends only. It does not subtract US federal holidays; use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) when holidays must come out too.
-- It does not convert time zones. If your dates come with times written in the 12-hour clock, convert them first with our [AM/PM vs 24-hour clock guide]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}), then count the days.
+Adding 30 calendar days to January 31, 2026, gives March 2, 2026. February has only 28 days that year, so the result continues into March. Adding one calendar month to January 31 under a month-end adjustment convention would instead give February 28. Adding days and adding months are different operations.
 
-## Add and subtract mode, explained
+## Why Leap Years and Month Lengths Matter
 
-The second mode answers "what date is X days from here?" Enter a positive number to go forward, a negative number to go back.
+The Gregorian calendar has 365 days in an ordinary year and 366 in a leap year. Most years divisible by four are leap years, except century years that are not divisible by 400. The US Naval Observatory explains the [Gregorian leap-year rule](https://aa.usno.navy.mil/faq/leap_years) in more detail.
 
-- 90 days from October 18, 2026 is January 16, 2027 (a Saturday).
-- 30 days from October 18, 2026 is November 17, 2026.
-- 45 days before October 18, 2026 is September 3, 2026.
+February 28 to March 1 is two elapsed days in 2024 and one elapsed day in 2025. The extra day in 2024 is February 29. The calculator accounts for the actual calendar dates rather than using an average month or year length.
 
-This is the mode people reach for with searches like "90 days from today" or "30 days from today." Month and year boundaries, including leap years, are handled automatically. For quick picks like 7 days from today, 2 weeks from today, or 30 days ago, the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) is faster. To find which numbered week a date falls in, use the [Week Number Calculator]({{ '/week-number-calculator/' | relative_url }}).
+These are date-based calculations, not measurements of elapsed clock hours. In places that observe daylight saving time, the time between two local midnights can be 23 or 25 hours even when the calendar-date difference is one day.
 
-## Where day counts actually get used
+## When a Date Calculator Is Useful
 
-- **Age gaps:** the age difference between two people, or anyone's age on a specific date like a wedding or retirement day. For age from birth to today, the [Age Calculator]({{ '/age-calculator/' | relative_url }}) is faster.
-- **Project deadlines:** a contract signed October 18 with "delivery in 45 days" lands on December 2, 2026. Checking that in the calculator takes ten seconds and prevents an embarrassing miss.
-- **Anniversaries:** days since a wedding, a company founding, or any milestone. Round numbers like 100 days or 1,000 days make good excuses to celebrate.
-- **Pregnancy:** the standard estimate is 280 days (40 weeks) from the first day of the last period. Counted from January 1, 2026, that gives an estimated due date of October 8, 2026. Estimate only. Confirm with your doctor.
-- **Trials and subscriptions:** a 90-day free trial started October 18, 2026 runs out on January 16, 2027. Set a reminder a few days earlier, not on the day.
-- **Travel gaps:** days between an outbound and a return flight, or between connecting trips when planning visas.
+Use a date difference calculator when you already know both endpoints and want to measure the period between them. For example:
+- Travel: compare arrival and departure dates to work out the number of nights.
+- Project planning: measure the calendar duration between a kickoff and a delivery date.
+- Employment or personal records: express a long interval in years, months, and days.
+- Event attendance: count every date in a multi-day schedule using inclusive counting.
 
-Counting down to the holidays? See [how many days until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }}) for the full count.
+If you are calculating a legal, filing, payment, or application deadline, confirm the applicable counting rules first. Some deadlines exclude particular days or move when they fall on a weekend or holiday. A general calendar calculator cannot determine which rule applies.
 
-## How many days ago was 2020?
-
-January 1, 2020 was **2,517 days ago** as of November 22, 2026. December 31, 2020 was 2,152 days ago. To count it yourself, enter the past date as the start date and today as the end date above, and the calculator gives the exact day count.
-
-More "how many days ago" answers, all counted the same way from November 22, 2026:
-
-- January 1, 2019 was 2,882 days ago
-- March 11, 2020 was 2,447 days ago
-- January 1, 2025 was 690 days ago
-
-2020 was a leap year, so every count that crosses it includes February 29, 2020. Two leap days fall inside the span from January 1, 2020 to today, February 29, 2020 and February 29, 2024, and both are in the count. For a recent date, like 30 days ago, the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) is faster.
-
-## Off-by-one traps to avoid
-
-- **Counting the start day twice** when chaining two periods back to back.
-- **Forgetting month lengths:** "one month from January 31" is not a fixed number of days. The calculator resolves it against the real calendar.
-- **Leap years:** any period crossing February 2024 includes a 29th that 2025 and 2026 do not have.
-- **Times in different zones:** this tool counts whole calendar days. If your dates come with times in different time zones, convert them first with the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}), then count the days.
-
-## US federal holidays and business days
-
-Business-day counts exclude the 11 US federal holidays under 5 U.S.C. 6103: New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving, and Christmas Day. This calculator counts the weekdays in your range but does not subtract holidays, so subtract any observed holidays that fall inside the range yourself. The full holiday table for 2026 and 2027, with observed dates, lives on the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}), which subtracts them automatically.
-
-Example: a project running Monday, November 23 to Friday, December 4, 2026 has 9 weekdays after the start date (November 24 to December 4). Subtract Thanksgiving (Nov 26) to get 8 business days.
-
-## How to calculate years between 2 dates
-
-To calculate years between 2 dates, count full years first, then full months, then leftover days. Months land on calendar anchors, so the day count never goes negative. That is the same counting method this calculator uses, and it is why month ends and leap years come out exact.
-
-Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 1,991 days in total. Five full years reach January 1, 1990, five more months reach June 1, 1990, and 14 days reach June 15. The same method works for any pair. Enter both dates above and the calculator does the borrowing for you. Wondering how many days a year holds? See [how many days in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}).
-
-## Frequently asked questions
+## Frequently Asked Questions
 
 </div>
 
 <div class="faq">
 <details>
-<summary>How do I calculate age between two dates in years, months, and days?</summary>
-<p>Count full years from the earlier date first, then full months, then leftover days. Months land on calendar anchors, so a month from January 31 lands on the last day of February and the day count never goes negative. Example: August 22, 1985 to May 15, 1990. Four years reach August 22, 1989, eight more months reach April 22, 1990, and 23 days reach May 15, 1990. The answer is 4 years, 8 months, 23 days.</p>
+<summary>How many days are between the same date?</summary>
+<p>Zero elapsed days. Select Count both start and end dates (inclusive) to count that single calendar date, which gives one inclusive day.</p>
 </details>
 <details>
-<summary>Is the end date included in the count?</summary>
-<p>Yes, by default the end date is counted but the start date is not. This is the standard exclusive convention used by spreadsheets and most date tools: March 1 to March 2 is 1 day. If your situation needs both days counted, for example a hotel stay priced per day or a period described as "from the 11th to the 25th inclusive," tick the "Count both start and end dates (inclusive)" checkbox above the result, or add 1 to the result. The two answers always differ by exactly one day.</p>
+<summary>Does the date difference calculator count weekends?</summary>
+<p>Yes, the total calendar-day result includes weekends. The Business Days result counts Monday through Friday separately and does not deduct public holidays.</p>
 </details>
 <details>
-<summary>Why do two date calculators give different answers?</summary>
-<p>Two causes explain nearly every disagreement. First, the counting basis: some tools count the start day and some do not, which shifts every answer by exactly one. Second, the time zone: if it is 9 PM Tuesday in New York it is already Wednesday in London, so a "days until" count can differ by a full day depending on where the tool thinks "today" is. Check both before trusting a number.</p>
+<summary>Can I use this as an age difference calculator?</summary>
+<p>You can enter two birth dates to measure the gap between them in years, months, and days. To calculate someone's age today or at a particular past or future date, use the <a href="/age-calculator/">Age Calculator</a>. Avoid sharing links or screenshots that contain anyone's full birth date.</p>
 </details>
 <details>
-<summary>How are February 29 birthdays handled?</summary>
-<p>In non-leap years this calculator counts a February 29 birthday on March 1, which is the most common legal convention. Leap years are fully included in day counts: a leap year is any year divisible by 4, except century years, which must also be divisible by 400. So 2024 and 2000 were leap years, but 1900 was not and 2100 will not be.</p>
+<summary>How do I calculate days between two dates in Excel?</summary>
+<p>Use =DAYS(B2,A2) when A2 contains the earlier date and B2 contains the later date. Add 1 to the result if you need to count both endpoints. See <a href="https://support.microsoft.com/en-us/excel/functions/days-function">Microsoft&#x27;s DAYS function documentation</a> for the syntax.</p>
 </details>
 <details>
-<summary>Is an age gap calculator the same as an age difference calculator?</summary>
-<p>Yes. Age gap and age difference mean the same thing: the time between two people's birth dates. This calculator also works for any two calendar dates, so you can use it to find someone's age on a specific day or to measure the time between two events.</p>
+<summary>Can I calculate the difference between two dates with hours and minutes?</summary>
+<p>This calculator compares calendar dates without a time-of-day field. Use the <a href="/time-duration-calculator/">Time Duration Calculator</a> for the difference between clock times. For exact elapsed time across dates, you also need both times and their applicable time zones.</p>
 </details>
 <details>
-<summary>How do I find out who is older and by how much?</summary>
-<p>Enter both birth dates in any order. The person born on the earlier date is older, and the result shows exactly how much older in years, months, and days. For example, birth dates of January 1, 1985 and June 15, 1990 give a gap of 5 years, 5 months, and 14 days.</p>
-</details>
-<details>
-<summary>How do I add days to a date?</summary>
-<p>Switch to add/subtract mode, pick a start date, and enter the days to add or subtract. This tool adds calendar days only. Adding 30 days to January 31 lands on March 2 in a common year, because January has 31 days.</p>
-</details>
-<details>
-<summary>Does my time zone change the result?</summary>
-<p>No. This calculator works on calendar days only, so the result is identical everywhere in the world. Time zones only matter when a specific time of day is involved, such as a countdown that flips to the next day at midnight. If another tool shows a different answer for the same dates, its time zone or its counting basis is the likely cause.</p>
-</details>
-<details>
-<summary>How do I calculate years between 2 dates?</summary>
-<p>Count full years first, then full months, then leftover days. Months land on calendar anchors, so the day count never goes negative. Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 1,991 days in total. Enter both dates above and the calculator does the counting for you.</p>
-</details>
-<details>
-<summary>How many days ago was 2020?</summary>
-<p>January 1, 2020 was 2,517 days ago as of November 22, 2026, and December 31, 2020 was 2,152 days ago. Enter the past date as the start date and today as the end date above, and the calculator gives the exact count. 2020 was a leap year, so the count includes February 29, 2020.</p>
-</details>
-<details>
-<summary>What is a dates calculator between two dates?</summary>
-<p>A dates calculator between two dates counts the exact days, months and years between any two dates you pick. Enter the start date and the end date in the calculator above and it gives the answer in years, months and days, plus the total day count.</p>
-</details>
-<details>
-<summary>How long is 19,912 days?</summary>
-<p>19,912 days is 54 years, 6 months, and 5 days. Counted back from November 22, 2026, 19,912 days ago was Wednesday, May 17, 1972. The span includes 13 leap days.</p>
-</details>
-<details>
-<summary>How do I find the exact number of days, weeks and months between two dates, including leap years, month ends and the inclusive or exclusive count?</summary>
-<p>Enter both dates above in any order. The calculator counts full years first, then full months on calendar anchors, then leftover days, so month ends and leap years come out exact, and it shows the total days and weeks too. By default the end date is counted and the start date is not, so March 1 to March 2 is 1 day; tick the inclusive box to count both dates, which adds exactly one day. Example: August 22, 1985 to May 15, 1990 is 4 years, 8 months, 23 days, or 1,727 days.</p>
+<summary>Why do some date calculators give different results in months?</summary>
+<p>Calendar months vary in length. Different tools may handle the last day of a short month differently, particularly when the starting date is the 29th, 30th, or 31st. The elapsed-day count is a useful way to compare results when the calendar-month breakdown differs.</p>
 </details>
 </div>
 
-<div class="wrap">
-<h2>Related tools</h2>
-<div class="tools-grid tools-grid-4">
-  <a class="tool-card" href="{{ '/age-calculator/' | relative_url }}">
-    <div class="tool-icon">🎂</div>
-    <h3>Age Calculator</h3>
-    <p>Your exact age in years, months, and days.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
-    <div class="tool-icon">⏳</div>
-    <h3>Countdown Timer</h3>
-    <p>Live countdown to any future date and time.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/stopwatch/' | relative_url }}">
-    <div class="tool-icon">⏱️</div>
-    <h3>Stopwatch</h3>
-    <p>Online stopwatch with lap times.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/time-zone-converter/' | relative_url }}">
-    <div class="tool-icon">🌍</div>
-    <h3>Time Zone Converter</h3>
-    <p>Convert times across world time zones.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-</div>
-</div>
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="section-title">Related Date and Time Calculators</h2>
+    <div class="tools-grid">
+      <a class="tool-card" href="{{ '/days-from-today-calculator/' | relative_url }}">
+        <div class="tool-icon">➕</div>
+        <h3>Days From Today Calculator</h3>
+        <p>Find the date a certain number of days before or after today.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/business-days-calculator/' | relative_url }}">
+        <div class="tool-icon">💼</div>
+        <h3>Business Days Calculator</h3>
+        <p>Count working days with holiday options.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/age-calculator/' | relative_url }}">
+        <div class="tool-icon">🎂</div>
+        <h3>Age Calculator</h3>
+        <p>Calculate age from your birth date and a selected reference date.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/time-duration-calculator/' | relative_url }}">
+        <div class="tool-icon">⏲️</div>
+        <h3>Time Duration Calculator</h3>
+        <p>Measure the difference between two clock times.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/leap-year-calculator/' | relative_url }}">
+        <div class="tool-icon">📆</div>
+        <h3>Leap Year Calculator</h3>
+        <p>Check whether a year contains 365 or 366 days.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 
 <script>
 (function(){
@@ -418,6 +297,19 @@ Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 
 
   function fmtDate(d){
     return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+  }
+
+  function parseDateStrict(v){
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || "");
+    if(!m){ return null; }
+    var d = new Date(0); d.setFullYear(+m[1], +m[2] - 1, +m[3]); d.setHours(0, 0, 0, 0);
+    if(+m[1] < 1 || d.getFullYear() !== +m[1] || d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3]){ return null; }
+    return d;
+  }
+  function fail(out, input, msg){
+    if(input){ input.setAttribute("aria-invalid", "true"); }
+    out.innerHTML = '<p class="result-note" role="alert">' + msg + '</p>';
+    if(input){ input.focus(); }
   }
 
   /* Shared date decomposition (same code in age-calculator.md, date-difference-calculator.md, assets/js/main.js).
@@ -454,9 +346,13 @@ Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 
     var out = document.getElementById("dd-result");
     var s = document.getElementById("dd-start").value;
     var e = document.getElementById("dd-end").value;
-    if(!s || !e){ out.innerHTML = '<p class="result-note">Please pick both dates.</p>'; return; }
-    var d1 = new Date(s + "T00:00:00"), d2 = new Date(e + "T00:00:00");
-    if(isNaN(d1) || isNaN(d2)){ out.innerHTML = '<p class="result-note">Please enter valid dates.</p>'; return; }
+    var startEl = document.getElementById("dd-start"), endEl = document.getElementById("dd-end");
+    startEl.removeAttribute("aria-invalid"); endEl.removeAttribute("aria-invalid");
+    if(!s){ fail(out, startEl, "Please pick a start date."); return; }
+    if(!e){ fail(out, endEl, "Please pick an end date."); return; }
+    var d1 = parseDateStrict(s), d2 = parseDateStrict(e);
+    if(!d1){ fail(out, startEl, "Please enter a valid start date."); return; }
+    if(!d2){ fail(out, endEl, "Please enter a valid end date."); return; }
     if(d2 < d1){ var t = d1; d1 = d2; d2 = t; }
 
     var inc = document.getElementById("dd-include-end").checked;
@@ -486,12 +382,12 @@ Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 
       '<div class="result-grid">' +
       '<div class="result-box"><span class="num">' + days.toLocaleString() + '</span><span class="lbl">Days</span></div>' +
       '<div class="result-box"><span class="num">' + weeks + 'w ' + remDays + 'd</span><span class="lbl">Weeks</span></div>' +
-      '<div class="result-box"><span class="num">' + y + 'y ' + mo + 'm ' + dd + 'd</span><span class="lbl">Years / months / days</span></div>' +
+      '<div class="result-box"><span class="num">' + y + 'y ' + mo + 'm ' + dd + 'd</span><span class="lbl">Years / Months / Days</span></div>' +
       '<div class="result-box"><span class="num">' + biz.toLocaleString() + '</span><span class="lbl">Business days</span></div>' +
       '</div>' +
-      '<p class="result-note">From <strong>' + fmtDate(d1) + '</strong> to <strong>' + fmtDate(d2) + '</strong>' + (inc ? ' (end date included)' : '') + '.</p>' +
-      '<p class="result-note">Business days are weekdays (Monday to Friday)' + (inc ? ' including both dates' : ', excluding the start date and including the end date') + '. US federal holidays are not subtracted, see the Business Days Calculator for the full holiday list.</p>' +
-      '<p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="dd-share-btn">Copy share link</button> <span id="dd-share-msg" style="font-size:.85rem"></span></p>';
+      '<p class="result-note">From <strong>' + fmtDate(d1) + '</strong> to <strong>' + fmtDate(d2) + '</strong>' + (inc ? ' (both dates included)' : '') + '.</p>' +
+      '<p class="result-note">Weekdays only, Monday through Friday. The default count excludes the earlier date and includes the later date. With Count both start and end dates (inclusive) selected, both dates are counted. Holidays are not deducted.</p>' +
+      '<p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="dd-share-btn">Copy Share Link</button> <span id="dd-share-msg" style="font-size:.85rem"></span></p>';
     var dshare = document.getElementById("dd-share-btn");
     if(dshare){
       dshare.addEventListener("click", function(){
@@ -515,14 +411,30 @@ Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 
 
   document.getElementById("dd-add-btn").addEventListener("click", function(){
     var out = document.getElementById("dd-add-result");
-    var b = document.getElementById("dd-base").value;
-    var n = parseInt(document.getElementById("dd-days").value, 10);
-    if(!b || isNaN(n)){ out.innerHTML = '<p class="result-note">Please pick a date and enter a number of days.</p>'; return; }
-    var d = new Date(b + "T00:00:00");
-    if(isNaN(d)){ out.innerHTML = '<p class="result-note">Please enter a valid date.</p>'; return; }
+    var baseEl = document.getElementById("dd-base");
+    var daysEl = document.getElementById("dd-days");
+    var b = baseEl.value;
+    var nRaw = daysEl.value.trim();
+    baseEl.removeAttribute("aria-invalid"); daysEl.removeAttribute("aria-invalid");
+    if(!b){ fail(out, baseEl, "Please pick a start date."); return; }
+    var d = parseDateStrict(b);
+    if(!d){ fail(out, baseEl, "Please enter a valid start date."); return; }
+    if(!/^-?\d+$/.test(nRaw)){
+      fail(out, daysEl, "Please enter a whole number of days, with no decimal part. Use a negative number to subtract, for example -30.");
+      return;
+    }
+    var n = Number(nRaw);
+    if(!isFinite(n) || n < -100000 || n > 100000){
+      fail(out, daysEl, "Please enter a whole number of days from -100000 to 100000.");
+      return;
+    }
     d.setDate(d.getDate() + n);
+    if(isNaN(d.getTime()) || d.getFullYear() < 1 || d.getFullYear() > 9999){
+      fail(out, daysEl, "That result falls outside the supported year range of 1 to 9999. Please use a smaller number of days.");
+      return;
+    }
     out.innerHTML = '<p class="result-note">Result: <strong>' + fmtDate(d) + '</strong></p>' +
-      '<p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="dd-add-share-btn">Copy share link</button> <span id="dd-add-share-msg" style="font-size:.85rem"></span></p>';
+      '<p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="dd-add-share-btn">Copy Share Link</button> <span id="dd-add-share-msg" style="font-size:.85rem"></span></p>';
     var daddShare = document.getElementById("dd-add-share-btn");
     if(daddShare){
       daddShare.addEventListener("click", function(){
@@ -553,7 +465,7 @@ Example: January 1, 1985 to June 15, 1990 is 5 years, 5 months, and 14 days, or 
       document.getElementById("dd-end").value = qto;
       if(qp.get("inc") === "1"){ document.getElementById("dd-include-end").checked = true; }
       document.getElementById("dd-btn").click();
-    }else if(qbase && qdays && dateRe.test(qbase) && /^-?\d+$/.test(qdays)){
+    }else if(qbase && qdays && dateRe.test(qbase) && /^-?\d+$/.test(qdays) && Math.abs(Number(qdays)) <= 100000){
       document.getElementById("dd-base").value = qbase;
       document.getElementById("dd-days").value = qdays;
       document.getElementById("dd-add-btn").click();
