@@ -3,7 +3,7 @@ layout: post
 title: "How Many Shopping Days Until Christmas 2026?"
 slug: how-many-shopping-days-until-christmas-2026
 date: '2026-12-04'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -21,14 +21,14 @@ secondary_keywords:
 - christmas shopping days 2026
 - how many days until christmas 2026
 meta_title: "How Many Shopping Days Until Christmas 2026?"
-meta_description: "How many shopping days until Christmas 2026? 18 left as of December 4, counting Monday to Saturday through Christmas Eve, plus the USPS mail-by dates."
-excerpt: "There are 18 shopping days left until Christmas 2026 as of December 4, counting Monday to Saturday through Christmas Eve. See the week-by-week count and the USPS mail-by dates."
+meta_description: "How many shopping days until Christmas 2026? See the live count, Monday to Saturday through Christmas Eve, a dated December 4 example, and the USPS mail-by dates."
+excerpt: "See the live count of shopping days until Christmas 2026, Monday to Saturday through Christmas Eve, with a dated December 4 example and USPS mail-by dates."
 featured_image: /assets/images/how-many-shopping-days-until-christmas-2026.webp
 image_alt: Wrapped Christmas gifts and shopping bags beside a December calendar with fairy lights
 read_time: 8 min read
 faqs_raw: 'How many shopping days are left until Christmas 2026?
 
-  18 as of Friday, December 4, 2026, counting Monday to Saturday through Christmas Eve, and 17 after today. The last shopping day is Thursday, December 24, 2026.
+  The live count at the top of this page gives the current number. As a dated example, it was 18 on Friday, December 4, 2026, counting Monday to Saturday through Christmas Eve, and 17 after that day. The last shopping day is Thursday, December 24, 2026.
 
   ---
 
@@ -40,7 +40,7 @@ faqs_raw: 'How many shopping days are left until Christmas 2026?
 
   How many days are there until Christmas 2026?
 
-  21 days from December 4 to Christmas Day, Friday, December 25, 2026. That is 3 weeks exactly.
+  As a dated example, 21 days from December 4, 2026 to Christmas Day, Friday, December 25, 2026, which is 3 weeks exactly.
 
   ---
 
@@ -60,11 +60,40 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-**There are 18 shopping days left until Christmas 2026 as of Friday, December 4.** That counts Monday to Saturday through Christmas Eve, Thursday, December 24, and it leaves Sundays out. Christmas Day itself, Friday, December 25, is not a shopping day. To watch the time run down to the day itself, use our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}), which counts down to Christmas Day live.
+**As a dated example, on Friday, December 4, 2026 there were 18 shopping days left until Christmas 2026.** That count ran Monday to Saturday through Christmas Eve, Thursday, December 24, and it left Sundays out. The live count below is counted from your today. Christmas Day itself, Friday, December 25, is not a shopping day. To watch the time run down to the day itself, use our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}), which counts down to Christmas Day live.
+
+<p id="shopping-live-count" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live count...</strong></p>
+
+<script>
+(function(){
+  "use strict";
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var end = new Date(2026, 11, 24);
+  function isShoppingDay(d){ return d.getDay() !== 0; }
+  function count(from, to){
+    var n = 0;
+    var cur = new Date(from.getFullYear(), from.getMonth(), from.getDate());
+    while(cur <= to){
+      if(isShoppingDay(cur)){ n += 1; }
+      cur.setDate(cur.getDate() + 1);
+    }
+    return n;
+  }
+  var el = document.getElementById("shopping-live-count");
+  if(today > end){
+    el.innerHTML = "<strong>Live count: no shopping days are left until Christmas 2026.</strong>";
+  }else{
+    var including = count(today, end);
+    var after = including - (isShoppingDay(today) ? 1 : 0);
+    el.innerHTML = "<strong>Live count: " + including + " shopping days left until Christmas 2026 including today, and " + after + " after today, counting Monday to Saturday through Christmas Eve.</strong>";
+  }
+})();
+</script>
 
 ## The count at a glance
 
-December 4 is a Friday, and Christmas Day is 21 days away. Every number below was counted from the calendar, not copied from another site.
+In that example, December 4 was a Friday, and Christmas Day was 21 days away. Every number below was counted from the calendar, not copied from another site.
 
 | Count | Days |
 |---|---|
@@ -79,7 +108,7 @@ Two numbers in the table are both 21 by coincidence, and they mean different thi
 
 ## Shopping days week by week
 
-The 18 shopping days are not spread evenly, because the count starts on a Friday and Christmas Eve falls on a Thursday.
+In that example, the 18 shopping days were not spread evenly, because the count started on a Friday and Christmas Eve falls on a Thursday.
 
 | Week | Dates | Shopping days |
 |---|---|---|
@@ -99,9 +128,9 @@ The rule checks out against two independent counts. A countdown site showed 46 s
 
 Some headlines say 24 shopping days, which counts every day from December 1 through December 24. That is a different convention, not a different fact. If you shop on Sundays, use 21 calendar days through Christmas Eve. If you shop Monday to Saturday, use 18. Either way, the last day is Thursday, December 24, and Christmas Day is not a shopping day under either count.
 
-## How many shopping days are left
+## How many shopping days were left on December 4, 2026
 
-As of Friday, December 4, 2026, there are 18 shopping days left including today, and 17 after today. The last shopping day is Thursday, December 24, which is also Christmas Eve.
+As a dated example, on Friday, December 4, 2026 there were 18 shopping days left including that day, and 17 after it. The live count at the top of this page gives the current number. The last shopping day is Thursday, December 24, which is also Christmas Eve.
 
 | Date | Day | Days from December 4 |
 |---|---|---|
@@ -127,18 +156,18 @@ The US Postal Service published its recommended mailing dates for the 2026 holid
 | Priority Mail | Friday, December 18, 2026 |
 | Priority Mail Express | Saturday, December 19, 2026 |
 
-For Alaska, Hawaii, Puerto Rico and the US territories, Ground Advantage is December 16, and the other services keep the same dates. For international gifts, First-Class Package International and Priority Mail International should go by December 9, and Priority Mail Express International by December 16. These are recommended dates from the [US Postal Service](https://about.usps.com/newsroom/national-releases/2026/0922-usps-recommends-2026-holiday-mailing-shipping-dates.htm), not guaranteed delivery dates, so mailing early is the only safe plan. The Ground Advantage deadline is 13 days away from December 4, and it falls on the 12th shopping day, December 17.
+For Alaska, Hawaii, Puerto Rico and the US territories, Ground Advantage is December 16, and the other services keep the same dates. For international gifts, First-Class Package International and Priority Mail International should go by December 9, and Priority Mail Express International by December 16. These are recommended dates from the [US Postal Service](https://about.usps.com/newsroom/national-releases/2026/0922-usps-recommends-2026-holiday-mailing-shipping-dates.htm), not guaranteed delivery dates, so mailing early is the only safe plan. The Ground Advantage deadline was 13 days away from December 4, and it fell on the 12th shopping day in that example, December 17.
 
 ## The big shopping dates still ahead
 
 Two named shopping days are still ahead, and the two biggest are already behind.
 
-- Monday, December 14, 2026: Green Monday, the second Monday of December, when online stores run their last big pre-Christmas sales. It is 10 days away.
-- Saturday, December 19, 2026: [Super Saturday](https://www.thescottishsun.co.uk/money/17113175/ultimate-christmas-december-calendar-exact-dates/), the last Saturday before Christmas and the busiest in-store shopping day of the year. It is 15 days away, and it is also the last day for Priority Mail Express.
+- Monday, December 14, 2026: Green Monday, the second Monday of December, when online stores run their last big pre-Christmas sales. That was 10 days away from December 4.
+- Saturday, December 19, 2026: [Super Saturday](https://www.thescottishsun.co.uk/money/17113175/ultimate-christmas-december-calendar-exact-dates/), the last Saturday before Christmas and the busiest in-store shopping day of the year. That was 15 days away from December 4, and it is also the last day for Priority Mail Express.
 - Friday, November 27, 2026: Black Friday, 7 days ago.
 - Monday, November 30, 2026: Cyber Monday, 4 days ago.
 
-If you missed Black Friday and Cyber Monday, Green Monday is the next online sale day of the same kind, and Super Saturday is the last day the stores are full before Christmas Eve. After Super Saturday there are 4 shopping days left: Monday through Thursday, December 21 to 24.
+If you missed Black Friday and Cyber Monday, Green Monday is the next online sale day of the same kind, and Super Saturday is the last day the stores are full before Christmas Eve. After Super Saturday there are 4 shopping days in that span: Monday through Thursday, December 21 to 24.
 
 ## Planning with the 18 days
 
@@ -160,7 +189,7 @@ Christmas 2027 falls on Saturday, December 25, so the shape is different. The la
 
 **How many shopping days are left until Christmas 2026?**
 
-18 as of Friday, December 4, 2026, counting Monday to Saturday through Christmas Eve, and 17 after today. The last shopping day is Thursday, December 24, 2026.
+The live count at the top of this page gives the current number. As a dated example, it was 18 on Friday, December 4, 2026, counting Monday to Saturday through Christmas Eve, and 17 after that day. The last shopping day is Thursday, December 24, 2026.
 
 **What counts as a shopping day?**
 
@@ -168,7 +197,7 @@ A Monday to Saturday before Christmas, through Christmas Eve on Thursday, Decemb
 
 **How many days are there until Christmas 2026?**
 
-21 days from December 4 to Christmas Day, Friday, December 25, 2026. That is 3 weeks exactly.
+As a dated example, 21 days from December 4, 2026 to Christmas Day, Friday, December 25, 2026, which is 3 weeks exactly.
 
 **What is the last day to mail gifts for Christmas 2026?**
 
