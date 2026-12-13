@@ -3,7 +3,7 @@ layout: post
 title: "What Is a Golden Birthday? Meaning and Dates"
 slug: what-is-a-golden-birthday
 date: '2026-11-21'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Age & Birthday
@@ -52,7 +52,7 @@ tool_name: Birthday Countdown
 
 <div class="prose" markdown="1">
 
-A golden birthday is the one birthday when your age matches the day of the month you were born. Turn 25 on the 25th, and that is your golden birthday. Today, Sunday, November 22, 2026, is a golden birthday for anyone born on November 22, 2004, who turns 22 today. Find your date in the chart below, or check our [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}).
+A golden birthday is the one birthday when your age matches the day of the month you were born. Turn 25 on the 25th, and that is your golden birthday. As a dated example, Sunday, November 22, 2026 was a golden birthday for anyone born on November 22, 2004, who turned 22 that day. Find your date in the chart below, or check our [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}).
 
 ## How to work out yours
 
@@ -102,11 +102,11 @@ Look up the day you were born for your golden age. The example year is for someo
 
 Not every golden birthday feels the same. Days 1 to 12 all pass in childhood, so they are sweet for parents and easy to miss for the child. The ones people remember land on an age that already matters: the golden 18th is legal adulthood and a golden birthday in the same year, the golden 21st is the biggest of all in the United States, because 21 is the drinking age, and the golden 25th and 30th land in adult life.
 
-## Golden birthdays still to come in 2026
+## Golden birthdays in late 2026: the November 22 example
 
-From today, November 22, 2026, five golden birthdays are still to come this year, and one is today.
+From November 22, 2026, five golden birthdays were still to come that year, and one fell on that day itself.
 
-- Today, November 22: born November 22, 2004, turns 22.
+- November 22: born November 22, 2004, turned 22.
 - November 25: born November 25, 2001, turns 25.
 - November 29: born November 29, 1997, turns 29.
 - December 10: born December 10, 2016, turns 10.
