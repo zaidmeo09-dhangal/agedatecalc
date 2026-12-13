@@ -4,8 +4,8 @@ description: Free date and time tools. Calculate your exact age, count days betw
 # Live on the custom domain agedatecalc.com
 url: "https://agedatecalc.com"
 baseurl: ""
-# Publish posts dated in the future immediately (all 7 articles go live now)
-future: true
+# Hold future-dated posts until their date (Phase 2, F-008). All current posts are dated on or before 2026-12-11, so none is held by this change.
+future: false
 
 # Defaults for blog posts created in PagesCMS: layout and /blog/slug/ URL
 # are automatic, so new posts only need the fields in .pages.yml
