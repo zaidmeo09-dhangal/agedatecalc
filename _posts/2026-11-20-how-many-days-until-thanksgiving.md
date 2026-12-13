@@ -3,7 +3,7 @@ layout: post
 title: "How Many Days Until Thanksgiving? 2026 Dates"
 slug: how-many-days-until-thanksgiving
 date: '2026-11-20'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -19,14 +19,14 @@ secondary_keywords:
 - thanksgiving 2026 date
 - what day is thanksgiving
 meta_title: "How Many Days Until Thanksgiving? 2026 Dates"
-meta_description: "Thanksgiving is Thursday, November 26, 2026. Dates to 2030, the date rule, business days left, turkey thaw times and what is open."
-excerpt: "Thanksgiving is Thursday, November 26, 2026. Dates to 2030, the date rule, business days left, turkey thaw times and what is open."
+meta_description: "Thanksgiving 2026 was Thursday, November 26. See the live count to the next Thanksgiving, dates to 2030, the date rule, turkey thaw times and what is open."
+excerpt: "Thanksgiving 2026 was Thursday, November 26. See the live count to the next Thanksgiving, dates to 2030, the date rule and turkey thaw times."
 featured_image: /assets/images/how-many-days-until-thanksgiving.webp
 image_alt: Overhead view of a Thanksgiving dinner table with carved turkey, cranberry sauce, mashed potatoes and autumn leaves on a wooden table
 read_time: 6 min read
 faqs_raw: 'When is Thanksgiving 2026?
 
-  Thursday, November 26, 2026. There are 4 days until Thanksgiving from Sunday, November 22, 2026.
+  Thursday, November 26, 2026. The live count at the top of this page gives the days to the next Thanksgiving. As a dated example, there were 4 days until Thanksgiving from Sunday, November 22, 2026.
 
   ---
 
@@ -38,13 +38,13 @@ faqs_raw: 'When is Thanksgiving 2026?
 
   How do I start a thanksgiving countdown?
 
-  Open the Countdown Timer, pick the Thanksgiving 2026 preset for November 26, and the live count ticks down in days, hours, minutes and seconds.
+  Open the Countdown Timer and pick the Thanksgiving preset, which always points to the next occurrence, and the live count ticks down in days, hours, minutes and seconds.
 
   ---
 
   How many business days are left before Thanksgiving?
 
-  3 business days from November 22, 2026: Monday, November 23, Tuesday, November 24, and Wednesday, November 25. Thanksgiving Day itself is a federal holiday.
+  As a dated example, 3 business days from November 22, 2026: Monday, November 23, Tuesday, November 24, and Wednesday, November 25. Thanksgiving Day itself is a federal holiday. For the current count, use the live count at the top of this page and the Business Days Calculator.
 
   ---
 
@@ -64,11 +64,33 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-There are **4 days until Thanksgiving, Thursday, November 26, 2026**. That count is dated Sunday, November 22, 2026, and it excludes today, the same after-today method used across this site. The rest of this post gives the dates to 2030, the rule that fixes the date, the business days left, a four-day planning timeline, turkey thaw times, and what is open and closed on the day. Watch the live ticking count on our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}?to=2026-11-26T00:00&label=Thanksgiving%202026), which has a ready-made Thanksgiving 2026 preset for November 26.
+As a dated example, on Sunday, November 22, 2026 there were **4 days until Thanksgiving, Thursday, November 26, 2026**, not counting that start date. The live count to the next Thanksgiving is below. The rest of this post gives the dates to 2030, the rule that fixes the date, the business days in that example, a four-day planning timeline, turkey thaw times, and what is open and closed on the day. Watch the live ticking count on our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}?preset=thanksgiving), whose Thanksgiving preset always points to the next occurrence.
+
+<p id="thanksgiving-live-count" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live count...</strong></p>
+
+<script>
+(function(){
+  "use strict";
+  function thanksgiving(year){
+    var first = new Date(year, 10, 1);
+    var offset = (4 - first.getDay() + 7) % 7;
+    return new Date(year, 10, 1 + offset + 21);
+  }
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var target = thanksgiving(today.getFullYear());
+  if(target < today){ target = thanksgiving(today.getFullYear() + 1); }
+  var diff = Math.round((target - today) / 86400000);
+  var label = target.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+  document.getElementById("thanksgiving-live-count").innerHTML = diff === 0
+    ? "<strong>Live count: Thanksgiving is today, " + label + ".</strong>"
+    : "<strong>Live count: " + diff + (diff === 1 ? " day" : " days") + " until Thanksgiving, " + label + ".</strong>";
+})();
+</script>
 
 ## How many days until Thanksgiving?
 
-Thanksgiving 2026 is 4 days away from November 22. The count is simple: November 23, 24, 25 and 26 are four days, and today is not counted. If you are reading this on another date, the live count on the Countdown Timer is the number to trust, because this post freezes its count at its publish date.
+In that dated example, Thanksgiving 2026 was 4 days away from November 22. The count is simple: November 23, 24, 25 and 26 are four days, and the start date is not counted. If you are reading this on another date, the live count above and on the Countdown Timer is the number to trust.
 
 ## Thanksgiving dates 2026 to 2030
 
@@ -94,13 +116,13 @@ Thanksgiving is the fourth Thursday, and in years with five Thursdays it is not 
 
 The fourth-Thursday rule is law, not custom. President Lincoln proclaimed a national Thanksgiving in 1863, and Congress [fixed it as the fourth Thursday in November in 1941](https://www.govinfo.gov/content/pkg/STATUTE-55/pdf/STATUTE-55-Pg862.pdf). The 1621 harvest feast in Plymouth is the origin story most people know, but the date itself comes from the 1941 law.
 
-## Days, weeks and business days left
+## Days, weeks and business days in the dated example
 
-From Sunday, November 22, 2026, the countdown reads 4 days, 0 full weeks, and 3 [business days]({{ '/business-days-calculator/' | relative_url }}). The three business days are Monday, November 23, Tuesday, November 24, and Wednesday, November 25. Today, Sunday, November 22, is not counted, and Thanksgiving Day itself is a federal holiday, so it is not a business day either.
+From Sunday, November 22, 2026, that example countdown read 4 days, 0 full weeks, and 3 [business days]({{ '/business-days-calculator/' | relative_url }}). The three business days are Monday, November 23, Tuesday, November 24, and Wednesday, November 25. The start date, Sunday, November 22, was not counted, and Thanksgiving Day itself is a federal holiday, so it is not a business day either.
 
-That is the number that matters for errands and deliveries. Four calendar days sounds comfortable, but only three of them are working days, so anything that needs a weekday, a delivery slot, or an open office has to happen by Wednesday, November 25.
+In that example, that was the number that mattered for errands and deliveries. Four calendar days sounds comfortable, but only three of them were working days, so anything that needed a weekday, a delivery slot, or an open office had to happen by Wednesday, November 25.
 
-## Thanksgiving planning timeline: 4 days out
+## Thanksgiving planning timeline: the 4 day example
 
 Four days is enough time to shop, thaw and prep without rushing, as long as the turkey moves first.
 
@@ -142,7 +164,7 @@ For planning, the point is the weekend shape. Thanksgiving Thursday, Black Frida
 
 **When is Thanksgiving 2026?**
 
-Thursday, November 26, 2026. There are 4 days until Thanksgiving from Sunday, November 22, 2026.
+Thursday, November 26, 2026. The live count at the top of this page gives the days to the next Thanksgiving. As a dated example, there were 4 days until Thanksgiving from Sunday, November 22, 2026.
 
 **Is Thanksgiving always on a Thursday?**
 
@@ -150,11 +172,11 @@ Yes. Thanksgiving is always the fourth Thursday in November in the United States
 
 **How do I start a thanksgiving countdown?**
 
-Open the Countdown Timer, pick the Thanksgiving 2026 preset for November 26, and the live count ticks down in days, hours, minutes and seconds.
+Open the Countdown Timer and pick the Thanksgiving preset, which always points to the next occurrence, and the live count ticks down in days, hours, minutes and seconds.
 
 **How many business days are left before Thanksgiving?**
 
-3 business days from November 22, 2026: Monday, November 23, Tuesday, November 24, and Wednesday, November 25. Thanksgiving Day itself is a federal holiday.
+As a dated example, 3 business days from November 22, 2026: Monday, November 23, Tuesday, November 24, and Wednesday, November 25. Thanksgiving Day itself is a federal holiday. For the current count, use the live count at the top of this page and the Business Days Calculator.
 
 **When is Thanksgiving 2027?**
 
