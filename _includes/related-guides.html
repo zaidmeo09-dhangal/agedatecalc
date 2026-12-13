@@ -13,7 +13,7 @@
         {% for url in page.related_posts %}
           {% assign post = site.posts | where: "url", url | first %}
           {% if post %}
-          <a class="guide-card strip-card" href="{{ post.url | relative_url }}">
+          <a class="guide-card strip-card" href="{{ post.url | relative_url }}"{% if set == 2 %} tabindex="-1"{% endif %}>
             {% assign thumb = post.featured_image | default: post.image %}{% if thumb %}<img class="guide-thumb" src="{{ thumb | relative_url }}" alt="{{ post.image_alt | default: post.title }}" width="1200" height="630" loading="lazy">{% endif %}
             <div class="guide-body">
               <span class="guide-tag">{{ post.category | default: "Guide" }}</span>
