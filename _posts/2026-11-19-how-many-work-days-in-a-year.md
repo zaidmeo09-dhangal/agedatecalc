@@ -3,7 +3,7 @@ layout: post
 title: "How Many Work Days in a Year? 2026 US Count"
 slug: how-many-work-days-in-a-year
 date: '2026-11-19'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Business Days
@@ -44,7 +44,7 @@ faqs_raw: 'How many work days are in a year?
 
   How many work days have I worked so far this year?
 
-  223 business days from January 1 to November 22, 2026: 231 weekdays minus 8 federal holidays. There are 27 work days left in the year after November 22.
+  As a dated example, 223 business days from January 1 to November 22, 2026: 231 weekdays minus 8 federal holidays, with 27 work days left in that year after November 22. For the current count, enter January 1 and today in the Business Days Calculator.
 
   ---
 
@@ -56,7 +56,7 @@ faqs_raw: 'How many work days are in a year?
 
   Does every company observe all 11 federal holidays?
 
-  No. Federal holidays are days off for federal offices. Private employers choose their own holiday list, so your own count can be higher or lower. Use the 250 figure as the standard US baseline, then adjust for your employer.'
+  No. Federal holidays are days off for federal offices. Private employers choose their own holiday list, so your own count can differ. Use 250 as the standard US baseline, then adjust for your employer. The UK figure is different, about 253 days.'
 permalink: /blog/how-many-work-days-in-a-year/
 tool_url: /business-days-calculator/
 tool_name: Business Days Calculator
@@ -137,13 +137,13 @@ November ties February as the shortest working month of 2026, with 19 work days 
 
 December 2027 shows the 2027 quirk: 23 weekdays, but two days lost to Christmas observed on Friday, December 24, and New Year observed on Friday, December 31, leaving 21 work days. March 2027 is the longest working month of the year at 23, with 23 weekdays and no federal holiday at all.
 
-## How many work days have I worked so far this year?
+## Work days so far in 2026: the November 22 example
 
-From January 1 to November 22, 2026, there are 223 business days: 231 weekdays minus 8 federal holidays (Martin Luther King Jr. Day, Presidents Day, Memorial Day, Juneteenth, Independence Day observed on July 3, Labor Day, Columbus Day and Veterans Day).
+From January 1 to November 22, 2026, there were 223 business days: 231 weekdays minus 8 federal holidays (Martin Luther King Jr. Day, Presidents Day, Memorial Day, Juneteenth, Independence Day observed on July 3, Labor Day, Columbus Day and Veterans Day).
 
 That count is dated November 22, 2026, and it grows by one on every weekday. Check the live count on our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) if you are reading this later. The same tool works as a days worked calculator: enter January 1 and any date, and it gives the business days between them. You can also check any two dates with our [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
 
-There are 27 work days left in the year after November 22: 5 in the rest of November and 22 in December. Thanksgiving on November 26 and Christmas Day on December 25 are the only holidays still to come.
+There were 27 work days left in that year after November 22: 5 in the rest of November and 22 in December. Thanksgiving on November 26 and Christmas Day on December 25 were the only holidays still to come at that date.
 
 ## PTO math
 
@@ -183,7 +183,7 @@ A 4-day week in 2026 gives about 200 work days, but the exact figure depends on 
 
 **How many work days have I worked so far this year?**
 
-223 business days from January 1 to November 22, 2026: 231 weekdays minus 8 federal holidays. There are 27 work days left in the year after November 22.
+As a dated example, 223 business days from January 1 to November 22, 2026: 231 weekdays minus 8 federal holidays, with 27 work days left in that year after November 22. For the current count, enter January 1 and today in the Business Days Calculator.
 
 **How many work days are there in 2027?**
 
