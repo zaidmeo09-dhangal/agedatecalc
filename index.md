@@ -1,9 +1,9 @@
 ---
-layout: default
-last_modified_at: 2026-12-07
-title: Age Date Calculator - Free Date and Time Tools
-meta_title: "Age Date Calculator - Free Date and Time Tools"
-description: "Age Date Calculator: find your exact age, count days between dates, run countdowns, use a stopwatch, and convert time zones. Free, no sign-up."
+layout: "default"
+last_modified_at: 2026-12-13
+title: "Age Date Calculator | Free Date & Time Tools"
+meta_title: "Age Date Calculator | Free Date & Time Tools"
+description: "Calculate your age today and explore free date and time tools. Count days, find business days, check leap years, convert time zones, and set countdowns."
 schema: |
   {
     "@context": "https://schema.org",
@@ -19,34 +19,42 @@ schema: |
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Are these tools really free?",
+            "name": "Are these date and time calculators free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Every calculator and timer on AgeDateCalc is completely free, with no account, no trial period, and no usage limits."
+              "text": "Yes. Choose a calculator and enter the information needed for your calculation."
             }
           },
           {
             "@type": "Question",
-            "name": "Do you store my dates or personal data?",
+            "name": "Can I calculate my age on a past or future date?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. All calculations happen in your browser. Your dates of birth and other inputs stay in your browser unless you click Copy share link, which puts them in the link URL. They are never sent to our servers or stored anywhere else."
+              "text": "Yes. Use the Age Calculator and choose the date on which you want to know your age. The Date Difference Calculator is for measuring intervals between two arbitrary dates."
             }
           },
           {
             "@type": "Question",
-            "name": "How accurate is the Age Calculator?",
+            "name": "Which calculator counts weekdays without holidays?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It accounts for leap years and varying month lengths, and correctly handles February 29 birthdays by celebrating them on March 1 in non-leap years."
+              "text": "The Business Days Calculator counts Monday through Friday and lets you exclude standard US federal holidays and custom closure dates."
             }
           },
           {
             "@type": "Question",
-            "name": "Do the tools work on mobile phones?",
+            "name": "Why can two date calculators give different results?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The entire site is designed mobile-first, so every tool works smoothly on phones, tablets, and desktop computers."
+              "text": "They may include different endpoints, handle month-end dates differently, or use different time-zone rules. Check the inputs and the stated calculation method before comparing results."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use these tools for official deadlines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use them as planning aids. Confirm the applicable rules, holiday schedule, cutoff time, and age requirements with the organization responsible for the deadline."
             }
           }
         ]
@@ -58,10 +66,10 @@ schema: |
 <section class="hero">
   <div class="wrap hero-inner">
     <span class="badge">100% Free, No Sign-Up</span>
-    <h1>Age Date Calculator: every date and time <span class="accent">in seconds.</span></h1>
-    <p class="lead">Find your exact age, count the days between any two dates, run a countdown, or convert time zones. Fast, accurate, and free forever.</p>
+    <h1>Age Date <span class="accent">Calculator</span></h1>
+    <p class="lead">Find your age today or get answers to everyday date and time questions. AgeDateCalc brings age, calendar, and time calculations together in one place, from counting the days between two dates to planning a deadline or finding the time in another city.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="{{ '/age-calculator/' | relative_url }}">Calculate Your Age</a>
+      <a class="btn btn-primary" href="#calculate-your-age-today">Calculate Your Age</a>
       <a class="btn btn-outline" href="#tools">Browse All Tools</a>
     </div>
 
@@ -98,7 +106,9 @@ schema: |
       var minHand = document.getElementById('hand-minute');
       var secHand = document.getElementById('hand-second');
       var digital = document.getElementById('hero-clock-digital');
+      var lastSecond = -1;
       function update(){
+        if(document.hidden){ return; }
         var now = new Date();
         var s = now.getSeconds() + now.getMilliseconds() / 1000;
         var m = now.getMinutes() + s / 60;
@@ -106,22 +116,29 @@ schema: |
         if(secHand) secHand.setAttribute('transform', 'rotate(' + (s * 6) + ' 60 60)');
         if(minHand) minHand.setAttribute('transform', 'rotate(' + (m * 6) + ' 60 60)');
         if(hourHand) hourHand.setAttribute('transform', 'rotate(' + (h * 30) + ' 60 60)');
-        if(digital) digital.textContent = now.toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
-        requestAnimationFrame(update);
+        if(digital && now.getSeconds() !== lastSecond){
+          lastSecond = now.getSeconds();
+          digital.textContent = now.toLocaleTimeString('en-US',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+        }
       }
-      requestAnimationFrame(update);
+      /* 10 updates per second keeps the second hand smooth while cutting
+         main-thread style and layout work versus every animation frame. */
+      update();
+      setInterval(update, 100);
     })();
     </script>
 
-    <div class="calc-card">
-      <h2>Try it now: Age Calculator</h2>
-      <p class="sub">Enter your date of birth to see your exact age instantly.</p>
+    <div class="calc-card" id="calculate-your-age-today">
+      <h2>Calculate Your Age Today</h2>
+      <p class="sub">Enter your date of birth to see your current age in years, months, and days, your total days lived, the weekday you were born, and the number of days until your birthday.</p>
       <div class="field">
-        <label for="dob">Date of birth</label>
-        <input type="date" id="dob">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" aria-describedby="dob-hint">
+        <p class="result-note" id="dob-hint" style="font-size:.82rem;margin-top:4px">Enter your full date of birth, including the year.</p>
       </div>
       <button class="btn btn-primary btn-block" id="calc-age-btn" type="button">Calculate My Age</button>
-      <div id="age-result"></div>
+      <div id="age-result" aria-live="polite"></div>
+      <p class="result-note" style="margin-top:12px">The quick calculator uses today's date. For a full age breakdown, or to calculate your age on a past or future date, use the <a href="{{ '/age-calculator/' | relative_url }}">Age Calculator</a>. This calculator does not generate a link containing your birth date.</p>
     </div>
   </div>
 </section>
@@ -130,204 +147,137 @@ schema: |
   <div class="wrap">
     <h2>What time is it around the world?</h2>
     <p>Live clocks, updating every second.</p>
-    <div class="clocks" id="world-clocks"></div>
+    <div class="clocks" id="world-clocks" aria-hidden="true"></div>
   </div>
 </section>
 
-<section class="section" id="tools">
+<div class="prose" markdown="1">
+
+## Choose the Right Date and Time Tool
+
+Start with the question you need to answer. Knowing the two dates is different from knowing the number of days and wanting a new date; similarly, a countdown and a stopwatch measure time in opposite directions.
+
+### Age and Birthdays
+
+Use the [Age Calculator]({{ '/age-calculator/' | relative_url }}) for a detailed calendar age calculation. [Birthday Countdown]({{ '/birthday-countdown/' | relative_url }}) finds your next birthday, the day of the week it falls on, and your golden birthday. The [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}) helps you check whether a particular year contains February 29.
+
+### Dates and Working Days
+
+Use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) when you know both dates. [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) finds a past or future date after adding or subtracting days, weeks, months, or years. [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) is useful when weekends and selected holidays should be excluded. [Week Number Calculator]({{ '/week-number-calculator/' | relative_url }}) identifies a date's ISO calendar week.
+
+### Time and Events
+
+Use the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) to compare local times in supported cities. The [Time Duration Calculator]({{ '/time-duration-calculator/' | relative_url }}) measures the interval between two dates and times. The [Countdown Timer]({{ '/countdown-timer/' | relative_url }}) counts down to a future event, while the [Stopwatch]({{ '/stopwatch/' | relative_url }}) measures elapsed time as an activity happens.
+
+## How the Calendar Calculations Work
+
+AgeDateCalc uses Gregorian calendar rules. Calendar age counts completed birthdays, then completed months and remaining days. A calendar-day interval counts the actual dates rather than assuming that every month has 30 days.
+
+For example, the interval from February 28 to March 1 is two days in 2024 and one day in 2025. This difference comes from February 29 in a leap year.
+
+In non-leap years, this calculator counts a February 29 birthday on March 1. The legal birthday date varies by jurisdiction, so check local rules for official documents. Total day counts use real calendar days and are unaffected.
+
+For clocks and timers, time zones can matter. The interval between local midnights may differ from 24 hours when daylight saving time changes. Check the date, time zone, and counting method required by your task.
+
+## Frequently Asked Questions
+
+</div>
+
+<div class="faq">
+<details>
+<summary>Are these date and time calculators free?</summary>
+<p>Yes. Choose a calculator and enter the information needed for your calculation.</p>
+</details>
+<details>
+<summary>Can I calculate my age on a past or future date?</summary>
+<p>Yes. Use the <a href="/age-calculator/">Age Calculator</a> and choose the date on which you want to know your age. The <a href="/date-difference-calculator/">Date Difference Calculator</a> is for measuring intervals between two arbitrary dates.</p>
+</details>
+<details>
+<summary>Which calculator counts weekdays without holidays?</summary>
+<p>The <a href="/business-days-calculator/">Business Days Calculator</a> counts Monday through Friday and lets you exclude standard US federal holidays and custom closure dates.</p>
+</details>
+<details>
+<summary>Why can two date calculators give different results?</summary>
+<p>They may include different endpoints, handle month-end dates differently, or use different time-zone rules. Check the inputs and the stated calculation method before comparing results.</p>
+</details>
+<details>
+<summary>Can I use these tools for official deadlines?</summary>
+<p>Use them as planning aids. Confirm the applicable rules, holiday schedule, cutoff time, and age requirements with the organization responsible for the deadline.</p>
+</details>
+</div>
+
+<section class="section" id="tools" style="padding-top:0">
   <div class="wrap">
-    <h2 class="section-title">Our Tools</h2>
-    <p class="section-sub">Eleven focused tools that do one job well. Pick one and get your answer.</p>
+    <h2 class="section-title">Explore More Date and Time Calculators</h2>
+    <p class="section-sub">Looking for a different kind of calculation? Choose the tool that answers your question.</p>
     <div class="tools-grid">
       <a class="tool-card" href="{{ '/age-calculator/' | relative_url }}">
         <div class="tool-icon">🎂</div>
         <h3>Age Calculator</h3>
-        <p>Your exact age in years, months, and days, plus total days lived and birthday countdown.</p>
+        <p>Calculate your age today or on a selected date.</p>
         <span class="go">Use tool &rarr;</span>
       </a>
       <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
         <div class="tool-icon">📅</div>
         <h3>Date Difference Calculator</h3>
-        <p>Count the days, weeks, or months between any two dates, or add days to a date.</p>
-        <span class="go">Use tool &rarr;</span>
-      </a>
-      <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
-        <div class="tool-icon">⏳</div>
-        <h3>Countdown Timer</h3>
-        <p>Set any future date and watch the live countdown in days, hours, minutes, and seconds.</p>
-        <span class="go">Use tool &rarr;</span>
-      </a>
-      <a class="tool-card" href="{{ '/stopwatch/' | relative_url }}">
-        <div class="tool-icon">⏱️</div>
-        <h3>Stopwatch</h3>
-        <p>A clean online stopwatch with lap times. Great for workouts, study sessions, and races.</p>
-        <span class="go">Use tool &rarr;</span>
-      </a>
-      <a class="tool-card" href="{{ '/time-zone-converter/' | relative_url }}">
-        <div class="tool-icon">🌍</div>
-        <h3>Time Zone Converter</h3>
-        <p>Convert any time between world time zones instantly. Never miss a meeting again.</p>
-        <span class="go">Use tool &rarr;</span>
-      </a>
-      <a class="tool-card" href="{{ '/business-days-calculator/' | relative_url }}">
-        <div class="tool-icon">💼</div>
-        <h3>Business Days Calculator</h3>
-        <p>Count workdays between two dates, with weekends and US federal holidays removed.</p>
-        <span class="go">Use tool &rarr;</span>
-      </a>
-      <a class="tool-card" href="{{ '/leap-year-calculator/' | relative_url }}">
-        <div class="tool-icon">📆</div>
-        <h3>Leap Year Calculator</h3>
-        <p>Check any year and list leap years in a range, with the three rules explained.</p>
-        <span class="go">Use tool &rarr;</span>
-      </a>
-      <a class="tool-card" href="{{ '/birthday-countdown/' | relative_url }}">
-        <div class="tool-icon">🎉</div>
-        <h3>Birthday Countdown</h3>
-        <p>Days, hours, minutes, and seconds until your next birthday, with the age you turn.</p>
+        <p>Measure the interval between two dates.</p>
         <span class="go">Use tool &rarr;</span>
       </a>
       <a class="tool-card" href="{{ '/days-from-today-calculator/' | relative_url }}">
         <div class="tool-icon">➕</div>
         <h3>Days From Today Calculator</h3>
-        <p>Add or subtract days, weeks, months, or years from any date, with month-end clamping.</p>
+        <p>Find a date before or after today.</p>
         <span class="go">Use tool &rarr;</span>
       </a>
-      <a class="tool-card" href="{{ '/week-number-calculator/' | relative_url }}">
-        <div class="tool-icon">🗓️</div>
-        <h3>Week Number Calculator</h3>
-        <p>Find the ISO week number of any date, with the week's Monday to Sunday range.</p>
+      <a class="tool-card" href="{{ '/business-days-calculator/' | relative_url }}">
+        <div class="tool-icon">💼</div>
+        <h3>Business Days Calculator</h3>
+        <p>Count working days between dates.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/birthday-countdown/' | relative_url }}">
+        <div class="tool-icon">🎉</div>
+        <h3>Birthday Countdown</h3>
+        <p>See how long until your next birthday.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
+        <div class="tool-icon">⏳</div>
+        <h3>Countdown Timer</h3>
+        <p>Count down to a future event.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/stopwatch/' | relative_url }}">
+        <div class="tool-icon">⏱️</div>
+        <h3>Stopwatch</h3>
+        <p>Measure elapsed time during an activity.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/time-zone-converter/' | relative_url }}">
+        <div class="tool-icon">🌍</div>
+        <h3>Time Zone Converter</h3>
+        <p>Compare local times in different places.</p>
         <span class="go">Use tool &rarr;</span>
       </a>
       <a class="tool-card" href="{{ '/time-duration-calculator/' | relative_url }}">
         <div class="tool-icon">⏲️</div>
         <h3>Time Duration Calculator</h3>
-        <p>Find the time between two times in hours, minutes and seconds, including overnight spans.</p>
+        <p>Find the time between two clock readings.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/week-number-calculator/' | relative_url }}">
+        <div class="tool-icon">🗓️</div>
+        <h3>Week Number Calculator</h3>
+        <p>Find the week number for a date.</p>
+        <span class="go">Use tool &rarr;</span>
+      </a>
+      <a class="tool-card" href="{{ '/leap-year-calculator/' | relative_url }}">
+        <div class="tool-icon">📆</div>
+        <h3>Leap Year Calculator</h3>
+        <p>Check whether a year is a leap year.</p>
         <span class="go">Use tool &rarr;</span>
       </a>
     </div>
   </div>
 </section>
 
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="features">
-      <div class="feature">
-        <div class="tool-icon" style="margin:0 auto">💰</div>
-        <h3>Free Forever</h3>
-        <p>Every tool is free with no limits, no trials, and no hidden paywalls.</p>
-      </div>
-      <div class="feature">
-        <div class="tool-icon" style="margin:0 auto">🔒</div>
-        <h3>No Sign-Up</h3>
-        <p>Nothing to install and no account needed. Your dates never leave your browser.</p>
-      </div>
-      <div class="feature">
-        <div class="tool-icon" style="margin:0 auto">📱</div>
-        <h3>Works Everywhere</h3>
-        <p>Designed mobile-first. Every tool works perfectly on phones, tablets, and desktops.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="guides" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="section-title">Learn How It Works</h2>
-    <p class="section-sub">Short guides that explain the math behind the tools.</p>
-    <div class="guides-grid">
-      <a class="guide-card" href="{{ '/blog/how-to-calculate-age/' | relative_url }}">
-        <div class="guide-body">
-          <span class="guide-tag">Guide</span>
-          <h3>How to Calculate Your Exact Age</h3>
-          <p>The manual method, step by step, with a worked example.</p>
-        </div>
-      </a>
-      <a class="guide-card" href="{{ '/blog/what-is-a-leap-year/' | relative_url }}">
-        <div class="guide-body">
-          <span class="guide-tag">Guide</span>
-          <h3>What Is a Leap Year?</h3>
-          <p>Why February sometimes has 29 days, and the simple divisibility rules.</p>
-        </div>
-      </a>
-      <a class="guide-card" href="{{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}">
-        <div class="guide-body">
-          <span class="guide-tag">Guide</span>
-          <h3>AM/PM vs 24-Hour Clock</h3>
-          <p>Convert between 12-hour and 24-hour time without confusion.</p>
-        </div>
-      </a>
-      <a class="guide-card" href="{{ '/blog/how-to-count-days-between-dates/' | relative_url }}">
-        <div class="guide-body">
-          <span class="guide-tag">Guide</span>
-          <h3>How to Count Days Between Two Dates</h3>
-          <p>The manual counting method, plus common mistakes to avoid.</p>
-        </div>
-      </a>
-      <a class="guide-card" href="{{ '/blog/how-many-days-in-a-year/' | relative_url }}">
-        <div class="guide-body">
-          <span class="guide-tag">Guide</span>
-          <h3>How Many Days Are in a Year?</h3>
-          <p>365 or 366? When each applies, and why it matters.</p>
-        </div>
-      </a>
-      <a class="guide-card" href="{{ '/blog/time-zones-explained/' | relative_url }}">
-        <div class="guide-body">
-          <span class="guide-tag">Guide</span>
-          <h3>Time Zones Explained</h3>
-          <p>UTC, GMT, and daylight saving, in plain language.</p>
-        </div>
-      </a>
-      <a class="guide-card" href="{{ '/blog/when-does-daylight-saving-time-end/' | relative_url }}">
-        <div class="guide-body">
-          <span class="guide-tag">Guide</span>
-          <h3>When Does Daylight Saving Time End in 2027?</h3>
-          <p>Daylight saving ends November 7, 2027. The full 2027 schedule and what changes.</p>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="section-title">Most-Used Answers</h2>
-    <p>Most visitors come here with one date question in mind, and the answer is usually a calculation, not a long read. The <a href="{{ '/age-calculator/' | relative_url }}">Age Calculator</a> gives your exact age in years, months, and days from a date of birth, with total days lived and the countdown to your next birthday alongside it.</p>
-    <p>If the question is about the year itself, our guide on <a href="{{ '/blog/how-many-days-in-a-year/' | relative_url }}">how many days are in a year</a> explains when a year has 365 days and when it has 366, and why the leap year rules make the difference. For time, the <a href="{{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}">AM/PM vs 24-hour clock guide</a> shows how to convert between 12-hour and 24-hour time without mixing up midnight and noon.</p>
-    <p>Leap years cause their own confusion, so the guide on <a href="{{ '/blog/is-2028-a-leap-year/' | relative_url }}">whether 2028 is a leap year</a> lists the leap years from 2024 to 2032, gives the 2028 dates, and explains what a leap year means for February 29 birthdays. Each guide links to the tool that does the same math for any date you enter.</p>
-    <p>December brings its own counting questions. Our guide on <a href="{{ '/blog/how-many-business-days-in-december-2026/' | relative_url }}">how many business days are in December 2026</a> gives the 22 work days with the week-by-week count, and our guide on <a href="{{ '/blog/how-many-shopping-days-until-christmas-2026/' | relative_url }}">how many shopping days until Christmas 2026</a> counts the Monday to Saturday shopping days through Christmas Eve, with the USPS mail-by dates alongside the count.</p>
-  </div>
-</section>
-
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="section-title">Common Questions</h2>
-    <p class="section-sub">Quick answers about our tools.</p>
-    <div class="faq">
-      <details>
-        <summary>Are these tools really free?</summary>
-        <p>Yes. Every calculator and timer on AgeDateCalc is completely free, with no account, no trial period, and no usage limits.</p>
-      </details>
-      <details>
-        <summary>Do you store my dates or personal data?</summary>
-        <p>No. All calculations happen in your browser. Your dates of birth and other inputs stay in your browser unless you click Copy share link, which puts them in the link URL. They are never sent to our servers or stored anywhere else.</p>
-      </details>
-      <details>
-        <summary>How accurate is the Age Calculator?</summary>
-        <p>It accounts for leap years and varying month lengths, and correctly handles February 29 birthdays by celebrating them on March 1 in non-leap years.</p>
-      </details>
-      <details>
-        <summary>Do the tools work on mobile phones?</summary>
-        <p>Yes. The entire site is designed mobile-first, so every tool works smoothly on phones, tablets, and desktop computers.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<div class="wrap">
-  <div class="cta-banner">
-    <h2>Need a date answer right now?</h2>
-    <p>Pick a tool and get your result in seconds. Free, no sign-up.</p>
-    <a class="btn btn-amber" href="#tools">Explore the Tools</a>
-  </div>
-</div>
