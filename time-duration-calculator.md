@@ -1,8 +1,8 @@
 ---
 layout: default
-last_modified_at: 2026-12-07
-meta_title: "Time Duration Calculator: Hours Between Two Times"
-description: Find the time duration between two times in hours, minutes and seconds. Add or subtract time, handle overnight spans. Free, no sign-up.
+last_modified_at: 2026-12-13
+meta_title: "Time Duration Calculator | Hours Between Two Times"
+description: Calculate the time between two dates and times in days, hours, minutes, and seconds. Find total hours and minutes for same-day or overnight periods.
 permalink: /time-duration-calculator/
 breadcrumb: Time Duration Calculator
 schema: |
@@ -31,26 +31,10 @@ schema: |
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How do I calculate the time duration between two times?",
+            "name": "How do I convert AM and PM to 24-hour time?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Enter the start time and the end time. 9:00 AM to 5:00 PM is 8 hours. If the end time falls on the next day, tick the overnight box and the calculator counts it as the next day."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the time duration from 10 PM to 6 AM?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "8 hours. 10:00 PM to 6:00 AM the next day is 8 hours, counted overnight with the overnight box ticked."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How do I add time durations?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Add the hours and the minutes separately, then carry every 60 minutes into an hour. 4 hours 15 minutes plus 3 hours 45 minutes is 8 hours, because 15 plus 45 is 60 minutes."
+              "text": "Midnight (12:00 AM) is 00:00, and noon (12:00 PM) is 12:00. Morning hours from 1 through 11 keep the same hour number; for afternoon and evening hours from 1 through 11 PM, add 12. For example, 2:30 PM is 14:30 and 11:45 PM is 23:45. The calculator's date and time input format depends on your browser and device settings."
             }
           },
           {
@@ -58,39 +42,31 @@ schema: |
             "name": "How do I calculate time duration in Excel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Put the start time in A1 and the end time in B1, then use =(B1-A1)*24 for the total in decimal hours. For an h:mm display use =TEXT(B1-A1,\"[h]:mm\"), which keeps hours past 24."
+              "text": "If A2 contains a full start date and time and B2 contains the later end date and time, use =B2-A2 and format the result as [h]:mm:ss. The brackets allow displayed hours to exceed 24. Use =(B2-A2)*24 for decimal hours and =(B2-A2)*1440 for total minutes. Spreadsheet date and time values do not automatically account for daylight saving changes; convert both endpoints to UTC first if their offsets differ. See Microsoft's guide to elapsed time between dates and times."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the duration between 8:30 AM and 12:45 PM?",
+            "name": "How many hours are there from 9 AM to 5 PM?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "4 hours 15 minutes, or 255 minutes, or 4.25 hours."
+              "text": "There are 8 hours, or 480 minutes, before subtracting any breaks. A 30-minute unpaid break reduces that to 7 hours and 30 minutes."
             }
           },
           {
             "@type": "Question",
-            "name": "Does the calculator handle overnight spans?",
+            "name": "Can I use the calculator to add hours to a start time?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Tick the overnight box when the end time falls on the next day, and the calculator counts it as the next day and says so in the result. 11:45 PM to 12:15 AM is 30 minutes."
+              "text": "This page is designed to find the difference between a known start and end. To find an end time from a starting time and a duration, add the duration to the start and advance the date if it crosses midnight. For example, 10:45 PM plus 2 hours is 12:45 AM the next day on an ordinary night."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I calculate a datetime difference?",
+            "name": "What is the difference between a time duration calculator and a stopwatch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Enter the date and time for both points. November 19, 2026 9:00 AM to November 21, 2026 5:30 PM is 2 days 8 hours 30 minutes, which is 56.5 hours or 3,390 minutes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "If my shift starts at 10 PM, ends at 6 AM, and crosses a daylight saving change, does the calculator give 8 hours or 7 hours?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It gives 8 hours. The calculator subtracts the two clock times exactly as entered and does not adjust for daylight saving, so on a spring-forward night the real elapsed time is 7 hours while the clock-time span reads 8 hours. Tick the overnight box, and check the DST date before you use the figure for pay."
+              "text": "Use this calculator when you know both endpoints of an interval. Use the Stopwatch to measure elapsed time as an activity happens. To see how much time remains until a future event, use the Countdown Timer."
             }
           }
         ]
@@ -111,23 +87,24 @@ related_posts:
       <span>{{ page.breadcrumb }}</span>
     </nav>
     <h1>Time Duration <span class="accent">Calculator</span></h1>
-    <p class="lead">Find the time between two times in hours, minutes and seconds. Measure a shift, a flight, or a meeting, including overnight spans.</p>
+    <p class="lead">How many hours and minutes are between two times? Enter a start date and time and an end date and time to find the elapsed duration. This free online time duration calculator works for appointments, work shifts, overnight periods, and events spanning several days. See the result as a duration, total hours, and total minutes.</p>
     <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card">
       <div class="field">
-        <label for="tdc-start">Start date and time</label>
-        <input type="datetime-local" id="tdc-start">
+        <label for="tdc-start">Start Date and Time</label>
+        <input type="datetime-local" id="tdc-start" data-auto-today data-auto-time="09:00" data-rerun-button="tdc-btn" data-rerun-result="tdc-result">
       </div>
       <div class="field">
-        <label for="tdc-end">End date and time</label>
-        <input type="datetime-local" id="tdc-end">
+        <label for="tdc-end">End Date and Time</label>
+        <input type="datetime-local" id="tdc-end" data-auto-today data-auto-time="17:00">
       </div>
       <div class="field">
-        <label style="display:flex;align-items:center;gap:8px;font-weight:400"><input type="checkbox" id="tdc-overnight" style="width:auto"> End time is on the next day (overnight)</label>
+        <label style="display:flex;align-items:center;gap:8px;font-weight:400"><input type="checkbox" id="tdc-overnight" style="width:auto"> End Time Is on the Next Day (Overnight)</label>
       </div>
       <button class="btn btn-primary btn-block" id="tdc-btn" type="button">Calculate Duration</button>
-      <div id="tdc-result"></div>
-      <p class="result-note" style="font-size:.82rem;margin-top:12px">If the end time falls on the next day, tick "End time is on the next day (overnight)". The same start and end means 0. Seconds are included when the times have them.</p>
+      <div id="tdc-result" aria-live="polite"></div>
+      <p class="result-note" style="font-size:.82rem;margin-top:12px">Enter both dates and times in your device's local time zone. For multi-day intervals, select the actual ending date.</p>
+      <p class="result-note" style="font-size:.82rem;margin-top:4px">If both dates are the same and the end time is earlier, tick End time is on the next day (overnight). The calculation moves the end to the next calendar day at the same clock time, accounting for daylight saving changes.</p>
       <p class="result-note"><button type="button" class="btn btn-outline btn-sm" id="tdc-share-btn">Copy share link</button> <span id="tdc-share-msg" style="font-size:.85rem"></span></p>
       <hr style="border:0;border-top:1px solid var(--border);margin:24px 0">
       <h2 style="font-size:1.15rem;margin-bottom:12px">Quick picks</h2>
@@ -144,152 +121,132 @@ related_posts:
 
 <div class="prose" markdown="1">
 
-<p class="result-note" style="font-size:.85rem">Guide updated November 2026.</p>
+<p class="result-note" style="font-size:.85rem">Guide updated December 2026.</p>
 
-## How this calculator works
+## How to Calculate the Duration Between Two Times
 
-Enter a start date and time and an end date and time. The formula is one subtraction: duration equals end time minus start time. The result is then split into days, hours, minutes and seconds, and shown as totals in hours, minutes and seconds.
+1. Select the date and time at which the interval begins.
+2. Select the date and time at which it ends. For a same-day calculation, use the same date in both fields.
+3. For an interval that crosses midnight, select the actual next day's date, or use the overnight option with an earlier end time on the same date. Both methods account for daylight saving time.
+4. Calculate the duration and read the result in the format you need.
 
-- **Same day:** 9:00 AM to 5:00 PM is 8 hours.
-- **Same start and end:** the duration is 0.
-- **Overnight:** tick "End time is on the next day (overnight)" when the end time falls on the next day. 10:00 PM to 6:00 AM is 8 hours, not a negative number.
-- **Across days:** pick different dates and the result includes full days. November 19, 2026 9:00 AM to November 21, 2026 5:30 PM is 2 days 8 hours 30 minutes.
-- **Totals:** the same duration is also shown as total hours with decimals, total minutes and total seconds, for payroll and billing.
+For example, a meeting starting at 9:15 AM and ending at 11:45 AM on the same day lasts 2 hours and 30 minutes, or 2.5 hours. Identical start and end dates and times give zero. To measure a complete calendar day, use the same clock time on the following date; on a clock-change day, the actual duration can be 23 or 25 hours.
 
-## Worked examples
+## How the Time Difference Is Calculated
 
-| Start to end | Duration |
-|---|---|
-| 9:00 AM to 5:00 PM | 8 hours |
-| 10:00 PM to 6:00 AM next day | 8 hours |
-| 8:30 AM to 12:45 PM | 4 hours 15 minutes |
-| 7:00 AM to 3:30 PM | 8 hours 30 minutes |
-| 11:45 PM to 12:15 AM next day | 30 minutes |
-| Nov 19, 2026 9:00 AM to Nov 21, 2026 5:30 PM | 2 days 8 hours 30 minutes |
+For two clock times on the same date with no change in the UTC offset, convert each time to the number of minutes since midnight. Subtract the starting value from the ending value, then divide the difference by 60 to obtain the hours and remaining minutes.
 
-The long example is 56.5 hours in total, or 3,390 minutes, or 203,400 seconds. The 8:30 AM to 12:45 PM example is 4.25 hours, or 255 minutes, or 15,300 seconds.
+### Worked Example: 8:45 AM to 5:20 PM
 
-Worked through, the 8:30 AM to 12:45 PM example runs: 8:30 AM to 12:30 PM is 4 hours, plus 15 minutes to 12:45 PM, giving 4 hours 15 minutes. In minutes that is 4 times 60 plus 15, which is 255 minutes, and in decimal hours it is 255 divided by 60, which is 4.25 hours.
+- Start time: 8 × 60 + 45 = 525 minutes.
+- End time: 17 × 60 + 20 = 1,040 minutes.
+- Time difference: 1,040 − 525 = 515 minutes.
 
-## Overnight spans
+The duration is 8 hours and 35 minutes, or approximately 8.58 decimal hours. Converting both times to a common unit avoids mistakes when the ending minute is smaller than the starting minute.
 
-A duration that crosses midnight is the case most calculators get wrong. Tick the overnight box and this one counts the end as the next day, and says so in the result. Without the box ticked, an end earlier than the start is rejected with a message instead of silently flipping to the next day.
+## Convert Hours and Minutes to Decimal Hours
 
-- **Night shift:** 10:00 PM to 6:00 AM is 8 hours.
-- **Short hop past midnight:** 11:45 PM to 12:15 AM is 30 minutes.
-- **Two nights:** pick the end date two days after the start date and the full days are included in the result.
-- **Time zones:** this calculator measures clock time, not time zones. To move a time from one zone to another, use the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}).
+A duration expressed in decimal hours is useful when recording time in a spreadsheet. Divide the minute portion by 60 and add it to the number of whole hours. For durations that include seconds, divide the total number of seconds by 3,600 instead.
 
-## Calculate a datetime difference
+Quick conversion reference
 
-This tool takes a date and a time for both points, so it also answers datetime differences. Enter the start datetime and the end datetime and the result covers the full span: November 19, 2026 9:00 AM to November 21, 2026 5:30 PM is 2 days 8 hours 30 minutes, which is 56.5 hours or 3,390 minutes. For a gap between two dates with no times, the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) gives the answer in years, months and days. The manual method, including the inclusive versus exclusive trap, is in our [guide to counting days between dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }}).
+- 15 minutes = 0.25 hours.
+- 30 minutes = 0.50 hours.
+- 45 minutes = 0.75 hours.
+- 1 hour 20 minutes ≈ 1.33 hours.
+- 7 hours 30 minutes = 7.50 hours.
 
-## Adding time durations
+Remember that 7 hours and 30 minutes is not 7.30 decimal hours. The digits after the decimal point represent a fraction of an hour, not a count of minutes.
 
-To add two durations, add the hours and the minutes separately, then carry every 60 minutes into an hour.
+The calculator rounds its total-hours and total-minutes figures for display. A duration of 1 minute and 15 seconds, for example, is exactly 75 seconds, or 1.25 minutes. The rounded display shows 1 total minute and 0.02 total hours. Use the detailed duration or total seconds when precision matters, especially before adding several intervals together.
 
-- 4 hours 15 minutes plus 3 hours 45 minutes is 8 hours, because 15 plus 45 is 60 minutes.
-- 8 hours 30 minutes a day for 5 days is 42 hours 30 minutes, because 8.5 times 5 is 42.5 hours.
-- 45 minutes plus 30 minutes is 1 hour 15 minutes.
+## Calculate Time Across Midnight or Between Dates
 
-To time a task live instead of adding up fixed times, use the [Stopwatch]({{ '/stopwatch/' | relative_url }}). To count only workdays between two dates, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
+### Overnight Time Duration
 
-## Time duration in Excel
+A shift that starts at 11:30 PM and ends at 1:15 AM the following day lasts 1 hour and 45 minutes on a night without a clock change. There are 30 minutes before midnight and 75 minutes after it, for a total of 105 minutes.
 
-Put the start time in cell A1 and the end time in cell B1.
+Select the actual ending date to avoid ambiguity. If you leave both dates the same and enter an earlier end time, the calculator requires the overnight option or a corrected end date. It does not automatically assume every earlier time belongs to tomorrow.
 
-`=B1-A1`
+### Time Duration Between Two Dates
 
-Format the result as time to see h:mm. For the total in decimal hours, use:
+For a period longer than one day, enter the full start and end dates. For example, from January 5, 2026, at 9:00 AM to January 7, 2026, at 10:30 AM in a location with no offset change, the duration is 2 days, 1 hour, and 30 minutes. That equals 49.5 hours or 2,970 minutes.
 
-`=(B1-A1)*24`
+If you only need the number of calendar days, without the time of day, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) instead.
 
-For a display that keeps hours past 24, use:
+## Does Daylight Saving Time Affect the Duration?
 
-`=TEXT(B1-A1,"[h]:mm")`
+Yes. The difference between two clock readings is not always the actual time that has elapsed. In locations observing daylight saving time, the spring clock change removes an hour and the fall clock change repeats an hour. [NIST's daylight saving time guidance](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst) explains the US transition rules.
 
-The square brackets around h stop Excel from resetting the hour count after 24 hours. The same formulas work in Google Sheets. If the end time is on the next day, put the full date and time in both cells, not just the time, or the result goes negative.
+For the following examples, both dates and times are local to New York:
 
-## What each input does
+- March 7, 2026, 10:00 PM to March 8, 2026, 6:00 AM: 7 elapsed hours.
+- October 31, 2026, 10:00 PM to November 1, 2026, 6:00 AM: 9 elapsed hours.
 
-- **Start date and time:** the moment the span begins.
-- **End date and time:** the moment the span ends.
-- **End time is on the next day (overnight):** tick this when the end time falls on the next day, so 10:00 PM to 6:00 AM reads as 8 hours instead of a negative number.
+Although both shifts appear to cover eight hours on a clock, their actual durations differ. In the correct device time zone, either enter explicit start and end dates or use the overnight option. The calculation measures actual elapsed time, including any daylight saving transition within the interval.
 
-Edge inputs: the same start and end gives 0 seconds; an end before the start without the overnight box is rejected with a message instead of silently flipping to the next day; an end more than a day before the start stays rejected even with the box ticked; seconds are included when the times have them.
+If either time falls in a repeated or skipped hour during a clock change, confirm the actual instant before calculating. For events in different time zones, use the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) to convert each endpoint to UTC. Subtract the complete UTC dates and times using a spreadsheet or another UTC-aware calculation. This calculator interprets its inputs in your device's local time zone, so do not enter UTC clock readings as local times unless the device time zone is UTC.
 
-## What this calculator does not do
+## Calculate Work Hours With Breaks
 
-- It does not convert between time zones. It measures clock time as entered, so to move a time from one zone to another use the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}).
-- It does not adjust for daylight saving. A span that crosses a spring-forward night reads one hour longer in clock time than the real elapsed time, so check the DST date before you use the figure for pay.
-- It does not count business hours only. For workdays between two dates, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
-- It does not round for payroll. The totals are exact, so apply your own rounding rule, for example to the nearest 15 minutes, after the calculation.
-- For spans over a year, remember a year is 365 days, or 366 in a leap year; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}). 2028 is the next leap year, see [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}).
+The duration result represents the full interval, including time spent on breaks. To find net working time, subtract the total length of unpaid breaks separately.
 
-## Frequently asked questions
+For example, an employee starts work at 8:30 AM and finishes at 5:15 PM on the same day. The full duration is 8 hours and 45 minutes. Subtracting a 30-minute unpaid lunch leaves 8 hours and 15 minutes, or 8.25 decimal hours. If there is also a 15-minute unpaid break, the net total becomes 8 hours.
+
+To add the durations of several work sessions, convert each one to minutes or seconds, add the values, and convert the total back to hours and minutes. Use your organization's actual break and rounding policies for official timesheets.
+
+## Frequently Asked Questions
 
 </div>
 
 <div class="faq">
 <details>
-<summary>How do I calculate the time duration between two times?</summary>
-<p>Enter the start time and the end time. 9:00 AM to 5:00 PM is 8 hours. If the end time falls on the next day, tick the overnight box and the calculator counts it as the next day.</p>
-</details>
-<details>
-<summary>What is the time duration from 10 PM to 6 AM?</summary>
-<p>8 hours. 10:00 PM to 6:00 AM the next day is 8 hours, counted overnight with the overnight box ticked.</p>
-</details>
-<details>
-<summary>How do I add time durations?</summary>
-<p>Add the hours and the minutes separately, then carry every 60 minutes into an hour. 4 hours 15 minutes plus 3 hours 45 minutes is 8 hours, because 15 plus 45 is 60 minutes.</p>
+<summary>How do I convert AM and PM to 24-hour time?</summary>
+<p>Midnight (12:00 AM) is 00:00, and noon (12:00 PM) is 12:00. Morning hours from 1 through 11 keep the same hour number; for afternoon and evening hours from 1 through 11 PM, add 12. For example, 2:30 PM is 14:30 and 11:45 PM is 23:45. The calculator's date and time input format depends on your browser and device settings.</p>
 </details>
 <details>
 <summary>How do I calculate time duration in Excel?</summary>
-<p>Put the start time in A1 and the end time in B1, then use =(B1-A1)*24 for the total in decimal hours. For an h:mm display use =TEXT(B1-A1,"[h]:mm"), which keeps hours past 24.</p>
+<p>If A2 contains a full start date and time and B2 contains the later end date and time, use =B2-A2 and format the result as [h]:mm:ss. The brackets allow displayed hours to exceed 24. Use =(B2-A2)*24 for decimal hours and =(B2-A2)*1440 for total minutes. Spreadsheet date and time values do not automatically account for daylight saving changes; convert both endpoints to UTC first if their offsets differ. See <a href="https://support.microsoft.com/en-us/excel/get-started/calculate-the-difference-between-two-dates">Microsoft&#x27;s guide to elapsed time between dates and times</a>.</p>
 </details>
 <details>
-<summary>What is the duration between 8:30 AM and 12:45 PM?</summary>
-<p>4 hours 15 minutes, or 255 minutes, or 4.25 hours.</p>
+<summary>How many hours are there from 9 AM to 5 PM?</summary>
+<p>There are 8 hours, or 480 minutes, before subtracting any breaks. A 30-minute unpaid break reduces that to 7 hours and 30 minutes.</p>
 </details>
 <details>
-<summary>Does the calculator handle overnight spans?</summary>
-<p>Yes. Tick the overnight box when the end time falls on the next day, and the calculator counts it as the next day and says so in the result. 11:45 PM to 12:15 AM is 30 minutes.</p>
+<summary>Can I use the calculator to add hours to a start time?</summary>
+<p>This page is designed to find the difference between a known start and end. To find an end time from a starting time and a duration, add the duration to the start and advance the date if it crosses midnight. For example, 10:45 PM plus 2 hours is 12:45 AM the next day on an ordinary night.</p>
 </details>
 <details>
-<summary>How do I calculate a datetime difference?</summary>
-<p>Enter the date and time for both points. November 19, 2026 9:00 AM to November 21, 2026 5:30 PM is 2 days 8 hours 30 minutes, which is 56.5 hours or 3,390 minutes.</p>
-</details>
-<details>
-<summary>If my shift starts at 10 PM, ends at 6 AM, and crosses a daylight saving change, does the calculator give 8 hours or 7 hours?</summary>
-<p>It gives 8 hours. The calculator subtracts the two clock times exactly as entered and does not adjust for daylight saving, so on a spring-forward night the real elapsed time is 7 hours while the clock-time span reads 8 hours. Tick the overnight box, and check the DST date before you use the figure for pay.</p>
+<summary>What is the difference between a time duration calculator and a stopwatch?</summary>
+<p>Use this calculator when you know both endpoints of an interval. Use the <a href="{{ '/stopwatch/' | relative_url }}">Stopwatch</a> to measure elapsed time as an activity happens. To see how much time remains until a future event, use the <a href="{{ '/countdown-timer/' | relative_url }}">Countdown Timer</a>.</p>
 </details>
 </div>
 
 <div class="wrap">
-<h2>Related tools</h2>
+<h2>Related Date and Time Calculators</h2>
 <div class="tools-grid tools-grid-4">
   <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
     <div class="tool-icon">📅</div>
     <h3>Date Difference Calculator</h3>
-    <p>Days, weeks, months between any two dates.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/stopwatch/' | relative_url }}">
-    <div class="tool-icon">⏱️</div>
-    <h3>Stopwatch</h3>
-    <p>Time anything live, with laps.</p>
+    <p>Calculate calendar days between two dates.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
   <a class="tool-card" href="{{ '/time-zone-converter/' | relative_url }}">
     <div class="tool-icon">🌍</div>
     <h3>Time Zone Converter</h3>
-    <p>Convert any time to another time zone.</p>
+    <p>Convert a date and time between supported time zones.</p>
+    <span class="go">Use tool &rarr;</span>
+  </a>
+  <a class="tool-card" href="{{ '/stopwatch/' | relative_url }}">
+    <div class="tool-icon">⏱️</div>
+    <h3>Stopwatch</h3>
+    <p>Measure elapsed time and record laps.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
   <a class="tool-card" href="{{ '/business-days-calculator/' | relative_url }}">
     <div class="tool-icon">💼</div>
     <h3>Business Days Calculator</h3>
-    <p>Count workdays between two dates.</p>
+    <p>Count working days, excluding weekends and selected holidays.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
 </div>
@@ -325,22 +282,30 @@ Edge inputs: the same start and end gives 0 seconds; an end before the start wit
     var out = document.getElementById("tdc-result");
     var sRaw = document.getElementById("tdc-start").value;
     var eRaw = document.getElementById("tdc-end").value;
-    if(!sRaw || !eRaw){ out.innerHTML = '<p class="result-note">Please pick a start and an end date and time.</p>'; return; }
+    var startEl = document.getElementById("tdc-start"), endEl = document.getElementById("tdc-end");
+    startEl.removeAttribute("aria-invalid"); endEl.removeAttribute("aria-invalid");
+    if(!sRaw){ startEl.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please pick a start date and time.</p>'; startEl.focus(); return; }
+    if(!eRaw){ endEl.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please pick an end date and time.</p>'; endEl.focus(); return; }
     var start = new Date(sRaw);
     var end = new Date(eRaw);
-    if(isNaN(start.getTime()) || isNaN(end.getTime())){ out.innerHTML = '<p class="result-note">Please enter valid dates and times.</p>'; return; }
+    if(isNaN(start.getTime())){ startEl.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please enter a valid start date and time.</p>'; startEl.focus(); return; }
+    if(isNaN(end.getTime())){ endEl.setAttribute("aria-invalid", "true"); out.innerHTML = '<p class="result-note" role="alert">Please enter a valid end date and time.</p>'; endEl.focus(); return; }
     var overnight = false;
     var overnightBox = document.getElementById("tdc-overnight");
     if(end < start){
       if(overnightBox && overnightBox.checked){
-        end = new Date(end.getTime() + 86400000);
+        /* Next calendar day at the same clock time. Never add a fixed
+           86400000 ms: on DST nights that shifts the displayed end clock
+           time and hides the true elapsed time (F-005). */
+        end = new Date(end.getFullYear(), end.getMonth(), end.getDate() + 1,
+          end.getHours(), end.getMinutes(), end.getSeconds(), end.getMilliseconds());
         overnight = true;
         if(end < start){
-          out.innerHTML = '<p class="result-note">The end is more than a day before the start, so even counting it as the next day does not work. Please pick an end date and time that comes after the start.</p>';
+          out.innerHTML = '<p class="result-note" role="alert">The end is more than a day before the start, so even counting it as the next day does not work. Please pick an end date and time that comes after the start.</p>';
           return;
         }
       } else {
-        out.innerHTML = '<p class="result-note">The end date and time is before the start. Pick an end that comes after the start, or tick "End time is on the next day (overnight)" if the end time falls on the next day.</p>';
+        out.innerHTML = '<p class="result-note" role="alert">The end date and time must not precede the start. Select the actual ending date, or use the overnight option when appropriate.</p>';
         return;
       }
     }
@@ -348,12 +313,13 @@ Edge inputs: the same start and end gives 0 seconds; an end before the start wit
     var totalHours = totalSeconds / 3600;
     var totalMinutes = totalSeconds / 60;
     var dur = fmtDuration(totalSeconds);
-    var note = overnight ? '<p class="result-note">End time was earlier than the start time, so it counts as the next day.</p>' : "";
+    var note = (overnight ? '<p class="result-note">End time was earlier than the start time, so it counts as the next calendar day at the same clock time.</p>' : "") +
+      '<p class="result-note">This is actual elapsed time in your device time zone, so a daylight saving change inside the span is counted. Total hours and minutes are rounded; seconds are exact.</p>';
     out.innerHTML =
       '<div class="result-grid">' +
       '<div class="result-box"><span class="num">' + dur + '</span><span class="lbl">Duration</span></div>' +
-      '<div class="result-box"><span class="num">' + totalHours.toLocaleString(undefined, { maximumFractionDigits: 2 }) + '</span><span class="lbl">Total hours</span></div>' +
-      '<div class="result-box"><span class="num">' + Math.round(totalMinutes).toLocaleString() + '</span><span class="lbl">Total minutes</span></div>' +
+      '<div class="result-box"><span class="num">' + totalHours.toLocaleString(undefined, { maximumFractionDigits: 2 }) + '</span><span class="lbl">Total hours (rounded)</span></div>' +
+      '<div class="result-box"><span class="num">' + Math.round(totalMinutes).toLocaleString() + '</span><span class="lbl">Total minutes (rounded)</span></div>' +
       '</div>' +
       '<p class="result-note">From <strong>' + fmtDT(start) + '</strong> to <strong>' + fmtDT(end) + '</strong> is <strong>' + dur + '</strong> (' + totalSeconds.toLocaleString() + ' seconds).</p>' + note;
   }
