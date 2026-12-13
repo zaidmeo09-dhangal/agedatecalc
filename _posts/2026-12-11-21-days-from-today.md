@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "21 Days From Today: New Year's Day 2027 Date"
+title: "21 Days From Today: Date, Weeks and Plan"
 slug: 21-days-from-today
 date: '2026-12-11'
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Date Arithmetic
@@ -20,15 +20,15 @@ secondary_keywords:
 - how many weeks is 21 days
 - 21 days from december 11 2026
 - what is 21 days from today
-meta_title: "21 Days From Today: New Year's Day 2027 Date"
-meta_description: "Work out what date falls 21 days from today, with the weekday, weeks, business days and a New Year plan for the three weeks to January 1, 2027."
-excerpt: "21 days from today is Friday, January 1, 2027. See the weekday, weeks, business days and a New Year plan for the three weeks ahead."
+meta_title: "21 Days From Today: Date, Weeks and Plan"
+meta_description: "Work out what date falls 21 days from today, with a live answer, the weekday, weeks and business days, plus a dated example counted from December 11, 2026."
+excerpt: "Counted from December 11, 2026, 21 days lands on Friday, January 1, 2027. See the live answer, weekday, weeks and business days."
 featured_image: /assets/images/21-days-from-today.webp
 image_alt: New Year flat lay with a January 2027 calendar card, gold star confetti and a clock on teal and warm paper
 read_time: 6 min read
 faqs_raw: 'What date is 21 days from today?
 
-  Friday, January 1, 2027, counted from Friday, December 11, 2026. That is exactly 3 weeks ahead.
+  The live answer at the top of this page is counted from your today. As a dated example, counted from Friday, December 11, 2026, it was Friday, January 1, 2027, exactly 3 weeks ahead.
 
   ---
 
@@ -60,7 +60,21 @@ tool_name: Days From Today Calculator
 
 <div class="prose" markdown="1">
 
-**21 days from today is Friday, January 1, 2027.** The count starts from Friday, December 11, 2026, and today is not counted. That is exactly 3 weeks ahead, with 15 weekdays, 6 weekend days and 13 US business days in the span. Because the 21 days end on New Year's Day, this is also a useful window for new year planning: the target date is the first day of 2027. Check any other count on our [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}), which gives the exact date, weekday and business days for any number of days from any start date.
+**As a dated example, 21 days counted from Friday, December 11, 2026 lands on Friday, January 1, 2027.** That start date is not counted. The live answer below is counted from your today. That is exactly 3 weeks ahead, with 15 weekdays, 6 weekend days and 13 US business days in the span. Because that example span ends on New Year's Day, it is also a useful window for new year planning: the target date is the first day of 2027. Check any other count on our [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}), which gives the exact date, weekday and business days for any number of days from any start date.
+
+<p id="live-21-days" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live answer...</strong></p>
+
+<script>
+(function(){
+  "use strict";
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var result = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 21);
+  function fmt(d){ return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
+  document.getElementById("live-21-days").innerHTML =
+    "<strong>Live answer: 21 days from today, " + fmt(today) + ", is " + fmt(result) + ".</strong>";
+})();
+</script>
 
 ## How the 21 days split across two months
 
@@ -128,7 +142,7 @@ The check is 20 plus 1 equals 21, and the landing date is Friday, January 1, 202
 
 **What date is 21 days from today?**
 
-Friday, January 1, 2027, counted from Friday, December 11, 2026. That is exactly 3 weeks ahead.
+The live answer at the top of this page is counted from your today. As a dated example, counted from Friday, December 11, 2026, it was Friday, January 1, 2027, exactly 3 weeks ahead.
 
 **How many weeks is 21 days?**
 
