@@ -3,7 +3,7 @@ layout: post
 title: "How Many Days Until Valentine's Day? 2027 Dates"
 slug: how-many-days-until-valentines-day
 date: '2026-11-23'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -80,7 +80,7 @@ As a dated example, there were 83 days until Valentine's Day, Sunday, February 1
 })();
 </script>
 
-## Weeks, weekdays and business days left
+## Weeks, weekdays and business days in the dated example
 
 In that November 23, 2026 example, 83 days is 11 weeks and 6 days. Inside that span there are 59 weekdays, 24 weekend days and 55 US business days. The business day count removes four federal holidays: Thanksgiving on Thursday, November 26, 2026, Christmas on Friday, December 25, 2026, New Year's Day on Friday, January 1, 2027, and Martin Luther King Jr. Day on Monday, January 18, 2027. If you are ordering for delivery or booking time off, the business day count is the one that matters, not the plain day count.
 
