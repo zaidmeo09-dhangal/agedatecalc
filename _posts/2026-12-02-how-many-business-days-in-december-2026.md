@@ -34,7 +34,7 @@ faqs_raw: 'How many business days are in December 2026?
 
   How many business days are left in December 2026?
 
-  13 including today, Sunday, December 13, 2026, and 13 after today. The last business day of the year is Thursday, December 31, 2026.
+  The live count at the top of this page gives the current number. As a dated example, on Sunday, December 13, 2026 there were 13 business days left in December including that day, and 13 after it. The last business day of the year is Thursday, December 31, 2026.
 
   ---
 
@@ -61,6 +61,41 @@ tool_name: Business Days Calculator
 <div class="prose" markdown="1">
 
 **December 2026 has 22 US business days.** The month has 31 calendar days, 23 weekdays and 8 weekend days, and one of those weekdays is Christmas Day, Friday, December 25, a federal holiday. Take that one day away from 23 and you get 22. To count business days for your own dates, use our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}), which counts weekdays minus US federal holidays and any extra days off you add.
+
+<p id="dec-business-live-count" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live count...</strong></p>
+
+<script>
+(function(){
+  "use strict";
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var start = new Date(2026, 11, 1);
+  var end = new Date(2026, 11, 31);
+  function isBusinessDay(d){
+    var wd = d.getDay();
+    return wd !== 0 && wd !== 6 && !(d.getMonth() === 11 && d.getDate() === 25);
+  }
+  function count(from, to){
+    var n = 0;
+    var cur = new Date(from.getFullYear(), from.getMonth(), from.getDate());
+    while(cur <= to){
+      if(isBusinessDay(cur)){ n += 1; }
+      cur.setDate(cur.getDate() + 1);
+    }
+    return n;
+  }
+  var el = document.getElementById("dec-business-live-count");
+  if(today < start){
+    el.innerHTML = "<strong>Live count: December 2026 has 22 US business days in total.</strong>";
+  }else if(today > end){
+    el.innerHTML = "<strong>Live count: December 2026 has passed, so no business days are left in it.</strong>";
+  }else{
+    var including = count(today, end);
+    var after = including - (isBusinessDay(today) ? 1 : 0);
+    el.innerHTML = "<strong>Live count: " + including + " business days left in December 2026 including today, and " + after + " after today.</strong>";
+  }
+})();
+</script>
 
 ## The count at a glance
 
@@ -100,9 +135,9 @@ December 2026 has exactly one federal holiday: Christmas Day on Friday, December
 
 Two things can still change the number for a real workplace. State holidays are not federal holidays, and company closures are not holidays at all. If your office closes for extra days, add them in the calculator's custom holidays box and the count adjusts. The 22 day figure is the federal baseline, not a promise about your employer.
 
-## How many business days are left in December
+## How many business days were left in December on December 13?
 
-As of Sunday, December 13, 2026, there are 13 business days left in December including today, and 13 after today. The last business day of 2026 is Thursday, December 31, which is also the last business day of the year.
+As a dated example, on Sunday, December 13, 2026 there were 13 business days left in December including that day, and 13 after it. The live count at the top of this page gives the current number. The last business day of 2026 is Thursday, December 31, which is also the last business day of the year.
 
 | Event | Date | Days from December 1 |
 |---|---|---|
@@ -154,7 +189,7 @@ December 2027 has 21 business days, one fewer than December 2026. The month agai
 
 **How many business days are left in December 2026?**
 
-13 including today, Sunday, December 13, 2026, and 13 after today. The last business day of the year is Thursday, December 31, 2026.
+The live count at the top of this page gives the current number. As a dated example, on Sunday, December 13, 2026 there were 13 business days left in December including that day, and 13 after it. The last business day of the year is Thursday, December 31, 2026.
 
 **Is Christmas Eve a business day in 2026?**
 
