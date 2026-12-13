@@ -1,9 +1,9 @@
 ---
 layout: default
-last_modified_at: 2026-12-07
-title: Online Stopwatch with Lap Times - Free
-meta_title: "Online Stopwatch with Lap Times - Free & Precise"
-description: Free online stopwatch with lap and split times. Time workouts, study sessions and races with start, pause, reset and lap recording. No sign-up.
+last_modified_at: 2026-12-13
+title: Online Stopwatch
+meta_title: "Online Stopwatch with Lap and Split Times"
+description: Use a free online stopwatch with lap and split times. Start, pause, resume, reset, and copy your results. Track elapsed time to hundredths of a second.
 permalink: /stopwatch/
 breadcrumb: Stopwatch
 schema: |
@@ -31,78 +31,46 @@ schema: |
         "@type": "FAQPage",
         "mainEntity": [
           {
-                    "@type": "Question",
-                    "name": "How accurate is an online stopwatch?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Very accurate for everyday use. This stopwatch measures elapsed time from real timestamps using the browser high-resolution clock, not by counting ticks, so it does not drift. Display resolution is hundredths of a second. Your button press adds 150-300 milliseconds of reaction time, far more than the timer itself."
-                    }
+            "@type": "Question",
+            "name": "Can I use the stopwatch for 30 seconds, 1 minute, or 30 minutes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Start it and watch the elapsed time until your desired duration is reached. A count-up stopwatch does not inherently stop or notify you at a preset duration."
+            }
           },
           {
-                    "@type": "Question",
-                    "name": "What is the difference between lap time and split time?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Lap time is how long one segment took. Split time is the total elapsed time at that checkpoint."
-                    }
+            "@type": "Question",
+            "name": "Does pausing the stopwatch clear my lap times?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Pausing holds the elapsed time. Resume continues the same session. Reset is the action that clears your recorded laps and returns the clock to zero."
+            }
           },
           {
-                    "@type": "Question",
-                    "name": "Does the stopwatch keep running if I switch tabs?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Yes. Elapsed time is computed from timestamps, so switching tabs loses no time. The display resyncs instantly on return."
-                    }
+            "@type": "Question",
+            "name": "How do I save my lap times?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use Copy laps after recording your laps, then paste the copied text into a document, note, or spreadsheet. Save your results before resetting or leaving the page rather than relying on automatic recovery. Select Fullscreen to expand the stopwatch card."
+            }
           },
           {
-                    "@type": "Question",
-                    "name": "What is the difference between a stopwatch and a timer?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "A stopwatch counts up from zero to measure duration. A timer counts down from a set duration to zero."
-                    }
+            "@type": "Question",
+            "name": "Why might the stopwatch display stop updating in another tab?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Browsers can suspend visual updates in background tabs to reduce resource use. MDN's Page Visibility API documentation explains this behavior. Keep the stopwatch visible for time-sensitive measurements, and avoid letting your device go to sleep."
+            }
           },
           {
-                    "@type": "Question",
-                    "name": "Can I use an online stopwatch for official sports timing?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "No. Official competition requires certified hardware. The Olympics use photo-finish cameras resolving to 1/1000th of a second."
-                    }
-          },
-          {
-                    "@type": "Question",
-                    "name": "What is the smallest time unit this stopwatch measures?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Hundredths of a second (0.01 s)."
-                    }
-          },
-          {
-                    "@type": "Question",
-                    "name": "How do I save my lap times?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Use the Copy laps button to copy the lap list, then paste it into a spreadsheet. Copy before hitting Reset, because clearing erases them."
-                    }
-          },
-          {
-                    "@type": "Question",
-                    "name": "How do I time something accurately by hand?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Start and stop on the same kind of cue every time, compare splits within one session, and have the same person press the button for every attempt."
-                    }
-          },
-          {
-                    "@type": "Question",
-                    "name": "If I pause the stopwatch, switch tabs, and come back an hour later, will my laps still be there and will the time be right?",
-                    "acceptedAnswer": {
-                              "@type": "Answer",
-                              "text": "Yes, both. The elapsed time comes from timestamps, so the display resyncs to the correct time when you return, and your laps stay on the page as long as the tab stays open. Close the tab or hit Reset and the laps are gone, so copy them first."
-                    }
+            "@type": "Question",
+            "name": "How do I calculate the average lap time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Add the durations of the completed laps and divide by the number of laps. For example, three laps of 40, 42, and 44 seconds have an average lap time of 42 seconds. Exclude any incomplete lap from the calculation."
+            }
           }
-  ]
+        ]
       }
     ]
   }
@@ -120,164 +88,141 @@ related_posts:
       <span>{{ page.breadcrumb }}</span>
     </nav>
     <h1>Online <span class="accent">Stopwatch</span></h1>
-    <p class="lead">A clean stopwatch with lap times. Time workouts, study sessions, races, and anything else.</p>
+    <p class="lead">Measure how long an activity takes with this free online stopwatch. Start counting from zero, pause and resume whenever you need to, or record individual laps without stopping the clock. Compare your fastest and slowest laps and copy your results when you finish.</p>
     <p class="byline">By Daniel Carter, Date and Time Editor &amp; Calculator Reviewer. Every result on this page is checked against calendar math. <a href="/team/">How we check our tools</a></p>
     <div class="calc-card" style="text-align:center">
-      <div class="mono" id="sw-display" style="font-size:clamp(2.4rem,8vw,3.6rem);font-weight:600;color:var(--teal-deep);margin:8px 0 20px">00:00.00</div>
+      <div class="mono" id="sw-display" role="timer" aria-live="off" aria-label="Elapsed time" style="font-size:clamp(2.4rem,8vw,3.6rem);font-weight:600;color:var(--teal-deep);margin:8px 0 20px">00:00.00</div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
         <button class="btn btn-primary" id="sw-start" type="button">Start</button>
         <button class="btn btn-outline" id="sw-lap" type="button" disabled>Lap</button>
-        <button class="btn btn-outline" id="sw-copy" type="button" disabled>Copy laps</button>
         <button class="btn btn-outline" id="sw-reset" type="button">Reset</button>
+        <button class="btn btn-outline" id="sw-copy" type="button" disabled>Copy laps</button>
         <button class="btn btn-outline" id="sw-full" type="button">Fullscreen</button>
         <span id="sw-copy-msg" style="font-size:.85rem;align-self:center"></span>
       </div>
-      <p class="result-note" style="font-size:.82rem;margin-top:12px">Keyboard shortcuts: Space starts and pauses, L records a lap, R resets. Hundredth-second precision. Runs entirely in your browser, nothing uploaded.</p>
-      <div id="sw-laps" style="margin-top:20px;text-align:left"></div>
+      <p class="result-note" style="font-size:.82rem;margin-top:12px">Select Lap while the stopwatch is running to record a time.</p>
+      <h2 style="font-size:1.15rem;margin:20px 0 12px;text-align:left">Lap Results</h2>
+      <div id="sw-laps" style="text-align:left" aria-live="polite"><p class="result-note">No laps recorded yet.</p></div>
+      <p class="sr-only" id="sw-live" aria-live="polite"></p>
     </div>
   </div>
 </section>
 
 <div class="prose" markdown="1">
 
-<p class="result-note" style="font-size:.85rem">Guide updated October 2026.</p>
+## How to Use the Online Stopwatch
 
-## What is an online stopwatch?
+1. Select Start when your activity begins.
+2. Select Lap at the end of each stage, round, or distance you want to measure. The main clock keeps running.
+3. Select Pause to stop counting temporarily. Select Resume to continue from the same elapsed time.
+4. Copy your lap results if you want to keep a record, then select Reset to clear the stopwatch and start again from zero.
 
-An online stopwatch counts up from zero to measure how long something takes, with lap recording for splits along the way. It runs in your browser with hundredth-second precision, needs no app install, and works for workouts, cooking, study sessions, presentations, and experiments. Timing a call with someone in another time zone? Convert the start time first with our [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}), then start the clock.
+You do not need to set a duration before starting. A stopwatch counts upward until you stop it, which makes it useful when you do not know in advance how long an activity will take.
 
-## How to use the stopwatch
+## Lap Times vs. Split Times
 
-1. Click **Start** to begin timing.
-2. Click **Lap** to record a split without stopping the clock. Each lap lists its own time and the running total.
-3. Click **Start** again to pause, and **Reset** to clear everything and start over. Keyboard shortcuts work too: Space starts and pauses, L records a lap, R resets.
+A lap time measures the duration of one segment. A split time, also called a cumulative or total time, measures the elapsed time from the start of the session to that checkpoint.
 
-Tip: use the **Copy laps** button to save your laps before hitting Reset, because clearing erases them. The fastest lap is highlighted in teal and the slowest in amber. If you log a start time, write it in 24-hour form so AM and PM never get mixed up. Our guide on [AM/PM vs 24-hour clock]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }}) shows both systems side by side.
+Suppose you run three laps without pausing. Your first lap takes 32.40 seconds, your second takes 30.85 seconds, and your third takes 33.15 seconds.
 
-## How this stopwatch keeps accurate time
+**Lap 1**
 
-This stopwatch measures elapsed time from real timestamps using the browser's high-resolution clock. It does not count ticks, so it cannot drift: even if the browser slows the visible display in a background tab to save battery, the readout jumps to the correct elapsed time the moment you return. The formula is one subtraction: elapsed time equals the current timestamp minus the start timestamp, plus any time already banked before a pause.
+Lap time: 00:32.40 | Total time: 00:32.40
 
-The browser's `performance.now()` clock resolves down to 100 microseconds in standard browsing (finer in isolated contexts), which is far more precise than the hundredth-second display. The approach follows the same measurement principles documented in [NIST Special Publication 960-12](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50659) on time and frequency measurement.
+**Lap 2 (Fastest)**
 
-## Lap times vs split times
+Lap time: 00:30.85 | Total time: 01:03.25
 
-**Lap time** is how long one segment took. **Split time** is the total elapsed time at that checkpoint.
+**Lap 3 (Slowest)**
 
-Worked example: your laps land at 01:05.20 and 02:12.70. The split at lap 2 is 02:12.70, but lap 2 itself took 01:07.50 (02:12.70 minus 01:05.20). Runners watch lap times to compare effort per segment; they watch splits to check overall pace against a target finish time. Counting the days to race day instead of timing splits? The [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) gives the date in one tap.
+Lap time: 00:33.15 | Total time: 01:36.40
 
-## Your finger is the real limit
+The total at the third checkpoint is 1 minute and 36.40 seconds. Your second lap is the fastest because it took the least time. Compare lap durations rather than cumulative times to see which segment was quickest.
 
-Here is the honest truth about hand timing: your own reaction time adds 150-300 milliseconds of error every time you press the button, which dwarfs the timer's precision. The IAAF false-start rule treats any reaction under 100 milliseconds as a false start, which shows how seriously sports takes this.
+Use the same approach to time individual exercises, successive practice questions, or repeated stages of a task. For a meaningful comparison, keep the segments similar in length or difficulty.
 
-Practical tips for cleaner timing:
+## How to Read a Digital Stopwatch
 
-- Start and stop on the same kind of cue every time, so your reaction delay cancels out.
-- Compare splits within one session rather than treating any single absolute time as exact.
-- Have the same person press the button for every attempt.
+The stopwatch display uses minutes, seconds, and hundredths of a second. When the elapsed duration reaches an hour, the display also shows hours.
 
-## How this compares to professional timing
+For example, 02:14.75 means 2 minutes and 14.75 seconds. A display of 01:03:08.25 means 1 hour, 3 minutes, and 8.25 seconds.
 
-The Olympics use photo-finish cameras resolving to 1/1000th of a second, and Omega has been the official Olympic timekeeper since 1932. Even so, swimming records are kept to 1/100th of a second because pool lanes cannot be built exactly identical in length. This stopwatch is excellent for training, practice, and personal records, but official competition needs certified hardware.
+### Does This Stopwatch Display Milliseconds?
 
-## Common uses
+The two digits after the decimal point represent centiseconds, or hundredths of a second. One centisecond equals 10 milliseconds. For instance, 00:01.25 represents 1 second and 250 milliseconds.
 
-- **Running:** interval splits, 5K pacing, track workouts.
-- **Gym:** rest periods between sets, circuit timing.
-- **Cooking:** multi-stage recipes where each stage needs its own lap.
-- **Study and work:** Pomodoro-style focus blocks, presentation rehearsals.
-- **Classroom:** science experiments, timed quizzes.
-- **Games:** speedrun attempts, puzzle timing.
+Display resolution is not the same as measurement accuracy. A browser stopwatch is suitable for everyday timing, but manual button presses, device performance, and browser behavior can affect practical results. Do not rely on it for certified competition timing or other measurements that require calibrated equipment.
 
-Timing a race is seconds and minutes. Counting the days between two dates is a different job, and the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) does that. Counting the days in a year instead? A year has 365 days, or 366 in a leap year, and 2028 is the next leap year; see [how many days are in a year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}) and [is 2028 a leap year]({{ '/blog/is-2028-a-leap-year/' | relative_url }}).
+## Keyboard Shortcuts
 
-Need to count down to a moment instead of timing up from zero? The [Countdown Timer]({{ '/countdown-timer/' | relative_url }}) is the right tool.
+When focus is not on a button, input, select field, or link, you can use these shortcuts on your computer:
 
-## What each control does
+- Space: start, pause, or resume the stopwatch.
+- L: record a lap while the stopwatch is running.
+- R: reset the stopwatch and clear recorded laps.
 
-- **Start / Pause:** starts the clock, pauses it, and resumes from the same elapsed time. The button label changes to show the state.
-- **Lap:** records a split without stopping the clock. Each lap lists its own time and the running total.
-- **Copy laps:** copies the lap list as text, ready to paste into a spreadsheet.
-- **Reset:** clears the elapsed time and all laps.
-- **Fullscreen:** expands the stopwatch card to fill the screen.
+If a shortcut does not respond after clicking a button, move focus away from the interactive control and try again. You can also use the on-screen buttons.
 
-Edge inputs: pressing Lap while the clock is paused does nothing; pressing Reset erases the laps, so copy them first; the Space shortcut only works when the keyboard focus is not inside a button or input.
+## Use the Stopwatch for Study, Work, and Exercise
 
-## What this stopwatch does not do
+### Study Sessions and Practice Tests
 
-- It does not save laps if you close the page. Copy them before you leave.
-- It does not sound an alarm at a set time. To count down to a moment instead, use the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}).
-- It does not record the date or time of day a lap happened, only the elapsed time.
-- It is not certified for official competition. For anything with prizes or records on the line, use approved timing equipment.
+Start the stopwatch when you begin studying and pause it during breaks. Record a lap after each chapter or practice section to compare how long each part takes. Resume when you return so your paused breaks are not included in the measured study time.
 
-## Frequently asked questions
+### Workouts and Lap Training
+
+Record a lap after each circuit, running lap, or set you want to compare. If you want rest periods included, leave the stopwatch running. If you only want to measure active exercise time, pause during rest and resume before the next set.
+
+### Work Tasks and Everyday Activities
+
+Use the stopwatch to measure a presentation rehearsal, a repeated task, or the time needed to finish a project stage. Copy your lap results into a note or spreadsheet if you want to compare sessions later.
+
+## Stopwatch or Countdown Timer: Which Do You Need?
+
+Choose a stopwatch when you want to know how much time has passed. Choose a countdown when you already know the ending time and want to see how much time remains.
+
+For example, a stopwatch can measure how long you spend on a task without a preset limit. If you want to count down to an exam, meeting, or other future date and time, use the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}). For an automatic alarm at the end of a fixed 10-minute interval, use a dedicated duration timer with an alarm.
+
+## Frequently Asked Questions
 
 </div>
 
 <div class="faq">
 <details>
-<summary>How accurate is an online stopwatch?</summary>
-<p>Very accurate for everyday use. This stopwatch measures elapsed time from real timestamps using the browser high-resolution clock, not by counting ticks, so it does not drift when the tab slows down. Display resolution is hundredths of a second. The bigger error source is your own finger: pressing the button adds 150-300 milliseconds of reaction time, far more than the timer itself.</p>
+<summary>Can I use the stopwatch for 30 seconds, 1 minute, or 30 minutes?</summary>
+<p>Yes. Start it and watch the elapsed time until your desired duration is reached. A count-up stopwatch does not inherently stop or notify you at a preset duration.</p>
 </details>
 <details>
-<summary>What is the difference between lap time and split time?</summary>
-<p>Lap time is how long one segment took. Split time is the total elapsed time at that checkpoint. If your laps land at 01:05.20 and 02:12.70, the split at lap 2 is 02:12.70 but lap 2 itself took 01:07.50. Runners watch lap times to compare effort per segment; they watch splits to check overall pace against a target finish.</p>
-</details>
-<details>
-<summary>Does the stopwatch keep running if I switch tabs?</summary>
-<p>Yes. The elapsed time is computed from start and end timestamps, so switching tabs or minimizing the window does not lose any time. Browsers may slow the visible display updates in background tabs to save battery, but when you return, the readout jumps to the correct elapsed time instantly.</p>
-</details>
-<details>
-<summary>What is the difference between a stopwatch and a timer?</summary>
-<p>A stopwatch counts up from zero to measure how long something took. A timer counts down from a set duration to zero and usually alerts you at the end. Use a stopwatch for races, workouts, and experiments where the length is unknown. Use a timer for cooking, Pomodoro sessions, and anything with a fixed deadline.</p>
-</details>
-<details>
-<summary>Can I use an online stopwatch for official sports timing?</summary>
-<p>No. It is excellent for training, practice, and personal records, but official competition requires certified hardware. The Olympics use photo-finish cameras resolving to 1/1000th of a second, and even then swimming records are kept to 1/100th because pool lanes cannot be built identical. For anything with prizes or records on the line, use approved timing equipment.</p>
-</details>
-<details>
-<summary>What is the smallest time unit this stopwatch measures?</summary>
-<p>Hundredths of a second (0.01 s). That is finer than you can usefully read while timing by hand, since your button-press reaction alone varies by 150-300 milliseconds. Chasing smaller display units does not make hand timing more accurate; it only makes the numbers look more precise than they are.</p>
+<summary>Does pausing the stopwatch clear my lap times?</summary>
+<p>No. Pausing holds the elapsed time. Resume continues the same session. Reset is the action that clears your recorded laps and returns the clock to zero.</p>
 </details>
 <details>
 <summary>How do I save my lap times?</summary>
-<p>Use the Copy laps button to copy the lap list, then paste it into a spreadsheet to chart pace or find your slowest segment. Copy before hitting Reset, because clearing the stopwatch erases them.</p>
+<p>Use Copy laps after recording your laps, then paste the copied text into a document, note, or spreadsheet. Save your results before resetting or leaving the page rather than relying on automatic recovery. Select Fullscreen to expand the stopwatch card.</p>
 </details>
 <details>
-<summary>How do I time something accurately by hand?</summary>
-<p>Start and stop on the same kind of cue every time, for example the flash of a light or the exact moment a foot crosses a line, so your reaction delay cancels out. Compare splits within one session rather than treating any single absolute time as exact. For the fairest comparison, have the same person press the button for every attempt.</p>
+<summary>Why might the stopwatch display stop updating in another tab?</summary>
+<p>Browsers can suspend visual updates in background tabs to reduce resource use. <a href="https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API">MDN's Page Visibility API documentation</a> explains this behavior. Keep the stopwatch visible for time-sensitive measurements, and avoid letting your device go to sleep.</p>
 </details>
 <details>
-<summary>If I pause the stopwatch, switch tabs, and come back an hour later, will my laps still be there and will the time be right?</summary>
-<p>Yes, both. The elapsed time comes from timestamps, so the display resyncs to the correct time when you return, and your laps stay on the page as long as the tab stays open. Close the tab or hit Reset and the laps are gone, so copy them first.</p>
+<summary>How do I calculate the average lap time?</summary>
+<p>Add the durations of the completed laps and divide by the number of laps. For example, three laps of 40, 42, and 44 seconds have an average lap time of 42 seconds. Exclude any incomplete lap from the calculation.</p>
 </details>
 </div>
 
 <div class="wrap">
-<h2>Related tools</h2>
+<h2>Related Date and Time Tools</h2>
 <div class="tools-grid tools-grid-4">
-  <a class="tool-card" href="{{ '/age-calculator/' | relative_url }}">
-    <div class="tool-icon">🎂</div>
-    <h3>Age Calculator</h3>
-    <p>Your exact age in years, months, and days.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
-  <a class="tool-card" href="{{ '/date-difference-calculator/' | relative_url }}">
-    <div class="tool-icon">📅</div>
-    <h3>Date Difference Calculator</h3>
-    <p>Days, weeks, months between any two dates.</p>
-    <span class="go">Use tool &rarr;</span>
-  </a>
   <a class="tool-card" href="{{ '/countdown-timer/' | relative_url }}">
     <div class="tool-icon">⏳</div>
     <h3>Countdown Timer</h3>
-    <p>Live countdown to any future date and time.</p>
+    <p>See the time remaining until a future date and time.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
-  <a class="tool-card" href="{{ '/time-zone-converter/' | relative_url }}">
-    <div class="tool-icon">🌍</div>
-    <h3>Time Zone Converter</h3>
-    <p>Convert times across world time zones.</p>
+  <a class="tool-card" href="{{ '/time-duration-calculator/' | relative_url }}">
+    <div class="tool-icon">⏱️</div>
+    <h3>Time Duration Calculator</h3>
+    <p>Find the difference between two known clock times.</p>
     <span class="go">Use tool &rarr;</span>
   </a>
 </div>
@@ -295,6 +240,8 @@ Edge inputs: pressing Lap while the clock is paused does nothing; pressing Reset
   var resetBtn = document.getElementById("sw-reset");
   var fullBtn = document.getElementById("sw-full");
   var lapsBox = document.getElementById("sw-laps");
+  var live = document.getElementById("sw-live");
+  function announce(t){ if(live){ live.textContent = t; } }
 
   function fmt(ms){
     var cs = Math.floor(ms / 10) % 100;
@@ -316,11 +263,13 @@ Edge inputs: pressing Lap while the clock is paused does nothing; pressing Reset
       elapsed = current(); running = false;
       cancelAnimationFrame(raf); draw();
       startBtn.textContent = "Resume";
+      announce("Stopwatch paused at " + fmt(elapsed) + ".");
     } else {
       running = true; startStamp = performance.now();
       loop();
       startBtn.textContent = "Pause";
       lapBtn.disabled = false;
+      announce(elapsed > 0 ? "Stopwatch resumed." : "Stopwatch started.");
     }
   }
 
@@ -330,6 +279,7 @@ Edge inputs: pressing Lap while the clock is paused does nothing; pressing Reset
     var prev = laps.length ? laps[laps.length - 1].total : 0;
     laps.push({ n: laps.length + 1, split: total - prev, total: total });
     renderLaps();
+    announce("Lap " + laps.length + ": " + fmt(total - prev) + ", total " + fmt(total) + ".");
   }
 
   function renderLaps(){
@@ -359,10 +309,11 @@ Edge inputs: pressing Lap while the clock is paused does nothing; pressing Reset
     running = false; elapsed = 0; laps = [];
     cancelAnimationFrame(raf);
     display.textContent = "00:00.00";
-    lapsBox.innerHTML = "";
+    lapsBox.innerHTML = '<p class="result-note">No laps recorded yet.</p>';
     startBtn.textContent = "Start";
     lapBtn.disabled = true;
     copyBtn.disabled = true;
+    announce("Stopwatch reset.");
   }
 
   startBtn.addEventListener("click", toggleStart);
