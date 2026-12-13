@@ -1,6 +1,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if page.noindex %}<meta name="robots" content="noindex, nofollow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">{% endif %}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script>
+/* Privacy (F-006): strip any legacy dob query parameter before analytics
+   loads, so a date of birth never reaches Google Analytics, the address
+   bar, or browser history. The value is kept only in memory for this page
+   load so an old shared link still works once, then it is deleted by the
+   tool script that reads it. It is never stored. */
+(function(){try{
+  var u=new URL(window.location.href);
+  if(u.searchParams.has("dob")){
+    window.__agedatecalcLegacyDob=u.searchParams.get("dob");
+    u.searchParams.delete("dob");
+    window.history.replaceState(null,"",u.toString());
+  }
+}catch(e){}})();
+</script>
 <meta name="ahrefs-site-verification" content="569d61c1731cf8e258e7900dabf967c51b375e4a346b3f61b70e7d6f9cb6511d">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q6NE2Q4XTM"></script>
@@ -8,7 +24,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-Q6NE2Q4XTM');
+  gtag('config', 'G-Q6NE2Q4XTM', { page_location: window.location.origin + window.location.pathname });
 </script>
 <title>{% if page.meta_title %}{{ page.meta_title }}{% elsif page.title %}{{ page.title }}{% else %}{{ site.title }} | Free Date and Time Tools{% endif %}</title>
 <meta name="description" content="{% if page.meta_description %}{{ page.meta_description }}{% elsif page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
