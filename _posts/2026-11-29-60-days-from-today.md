@@ -3,7 +3,7 @@ layout: post
 title: "60 Days From Today: Date, Weeks and New Year Plan"
 slug: 60-days-from-today
 date: '2026-11-29'
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 status: Published
 author: Daniel Carter
 category: Date Arithmetic
@@ -21,14 +21,14 @@ secondary_keywords:
 - 60 days from november 29 2026
 - what is 60 days from today
 meta_title: "60 Days From Today: Date, Weeks and New Year Plan"
-meta_description: "Work out what date falls 60 days from today, with the weekday, weeks, business days, month split and a new year planning timeline for the two months ahead."
-excerpt: "60 days from today is Thursday, January 28, 2027. See the weekday, weeks, business days and a new year planning timeline."
+meta_description: "Work out what date falls 60 days from today, with a live answer, the weekday, weeks, business days and month split, plus a dated example counted from November 29, 2026."
+excerpt: "Counted from November 29, 2026, 60 days lands on Thursday, January 28, 2027. See the live answer, weekday, weeks and business days."
 featured_image: /assets/images/60-days-from-today.webp
 image_alt: Overhead New Year flat lay with a January calendar card, champagne flutes and bottle, silver ribbon and star confetti on pink and grey paper
 read_time: 6 min read
 faqs_raw: 'What date is 60 days from today?
 
-  Thursday, January 28, 2027, counted from Sunday, November 29, 2026. That is 8 weeks and 4 days ahead.
+  The live answer at the top of this page is counted from your today. As a dated example, counted from Sunday, November 29, 2026, it was Thursday, January 28, 2027, which is 8 weeks and 4 days ahead.
 
   ---
 
@@ -60,7 +60,21 @@ tool_name: Days From Today Calculator
 
 <div class="prose" markdown="1">
 
-**60 days from today is Thursday, January 28, 2027.** The count starts from Sunday, November 29, 2026, and today is not counted. That is 8 weeks and 4 days ahead, with 44 weekdays, 16 weekend days and 41 US business days in the span. Because the 60 days cross the end of the year, this is also a useful window for new year planning: the target date lands in the last week of January 2027. Check any other count on our [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}), which gives the exact date, weekday and business days for any number of days from any start date.
+**As a dated example, 60 days counted from Sunday, November 29, 2026 lands on Thursday, January 28, 2027.** That start date is not counted. The live answer below is counted from your today. That is 8 weeks and 4 days ahead, with 44 weekdays, 16 weekend days and 41 US business days in the span. Because that example span crosses the end of the year, it is also a useful window for new year planning: the target date lands in the last week of January 2027. Check any other count on our [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}), which gives the exact date, weekday and business days for any number of days from any start date.
+
+<p id="live-60-days" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live answer...</strong></p>
+
+<script>
+(function(){
+  "use strict";
+  var now = new Date();
+  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var result = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 60);
+  function fmt(d){ return d.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }); }
+  document.getElementById("live-60-days").innerHTML =
+    "<strong>Live answer: 60 days from today, " + fmt(today) + ", is " + fmt(result) + ".</strong>";
+})();
+</script>
 
 ## How the 60 days split across three months
 
@@ -132,7 +146,7 @@ The check is 1 plus 31 plus 28 equals 60, and the landing date is Thursday, Janu
 
 **What date is 60 days from today?**
 
-Thursday, January 28, 2027, counted from Sunday, November 29, 2026. That is 8 weeks and 4 days ahead.
+The live answer at the top of this page is counted from your today. As a dated example, counted from Sunday, November 29, 2026, it was Thursday, January 28, 2027, which is 8 weeks and 4 days ahead.
 
 **How many weeks is 60 days?**
 
