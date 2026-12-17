@@ -52,7 +52,7 @@ faqs_raw: 'How many business days are in December 2026?
 
   How many business days are in December 2027?
 
-  21. December 2027 has 23 weekdays, but Christmas Day falls on a Saturday and is observed on Friday, December 24, and New Year''s Day 2028 falls on a Saturday and is observed on Friday, December 31, 2027.'
+  21 business days. December 2027 has 23 weekdays, but Christmas Day falls on a Saturday and is observed on Friday, December 24, and New Year''s Day 2028 falls on a Saturday and is observed on Friday, December 31, 2027.'
 permalink: /blog/how-many-business-days-in-december-2026/
 tool_url: /business-days-calculator/
 tool_name: Business Days Calculator
@@ -201,7 +201,7 @@ Thursday, December 31, 2026. It is a Thursday and not a federal holiday. The nex
 
 **How many business days are in December 2027?**
 
-21. December 2027 has 23 weekdays, but Christmas Day falls on a Saturday and is observed on Friday, December 24, and New Year's Day 2028 falls on a Saturday and is observed on Friday, December 31, 2027.
+21 business days. December 2027 has 23 weekdays, but Christmas Day falls on a Saturday and is observed on Friday, December 24, and New Year's Day 2028 falls on a Saturday and is observed on Friday, December 31, 2027.
 
 ## Related guides
 
