@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "How Many Business Days in December 2026: 22 Work Days"
+title: How Many Business Days Are in December 2026?
 slug: how-many-business-days-in-december-2026
 date: '2026-12-02'
-last_modified_at: 2026-12-13
+last_modified_at: '2026-12-18'
 status: Published
 author: Daniel Carter
 category: Business Days
@@ -13,46 +13,48 @@ tags:
 - how many work days in december 2026
 - december 2026 work days
 - december 2026 business days
+
 primary_keyword: how many business days in December 2026
 secondary_keywords:
-- business days in December 2026
-- how many work days in December 2026
-- working days in December 2026
-- how many business days are left in December 2026
 - December 2026 work days
-meta_title: "How Many Business Days in December 2026: 22 Work Days"
-meta_description: "How many business days in December 2026? 22. See the week-by-week count, the Christmas Day effect, and how many workdays are left from December 1."
-excerpt: "December 2026 has 22 US business days. See the week-by-week count, the Christmas Day effect, and how many workdays are left from December 1."
+- working days in December 2026
+- business days left in December 2026
+- December 2026 weekdays
+- federal holidays December 2026
+
+meta_title: 'Business Days in December 2026: US Workday Count'
+meta_description: December 2026 has 23 weekdays and 22 standard US business days. See the weekly breakdown, Christmas closures, remaining days and work hours.
+excerpt: December 2026 has 23 weekdays and 22 standard US business days. See the weekly breakdown, Christmas closures, remaining days and work hours.
 featured_image: /assets/images/how-many-business-days-in-december-2026.webp
 image_alt: December 2026 desk calendar with a pen and coffee cup, showing the working weeks around Christmas
 read_time: 8 min read
-faqs_raw: 'How many business days are in December 2026?
+faqs_raw: 'Are there 22 or 23 workdays in December 2026?
 
-  22 US business days. December 2026 has 31 days, 23 weekdays and 8 weekend days, and one weekday, Christmas Day on Friday, December 25, is a federal holiday. 23 minus 1 is 22.
-
-  ---
-
-  How many business days are left in December 2026?
-
-  The live count at the top of this page gives the current number. As a dated example, on Sunday, December 13, 2026 there were 13 business days left in December including that day, and 13 after it. The last business day of the year is Thursday, December 31, 2026.
+  There are 23 weekdays before holidays and 22 after excluding the standard Christmas Day holiday. The count is 21 for schedules that also exclude the additional December 24 closure.
 
   ---
 
-  Is Christmas Eve a business day in 2026?
+  How many weekends does December 2026 have?
 
-  Yes. Christmas Eve is Thursday, December 24, 2026, a normal business day. Only Christmas Day, Friday, December 25, is a federal holiday.
+  There are four Saturdays and four Sundays, for eight weekend days and four complete weekends.
 
   ---
 
-  What is the last business day of 2026?
+  Is December 24 a business day in 2026?
 
-  Thursday, December 31, 2026. It is a Thursday and not a federal holiday. The next day, Friday, January 1, 2027, is the New Year holiday.
+  It is a Thursday. The December 11 executive order closes covered federal executive departments and agencies that day, with exceptions. Private workplaces and other services may follow different rules.
+
+  ---
+
+  Is December 31 a federal holiday in 2026?
+
+  Not under the standard schedule. New Year''s Day 2027 is observed on January 1, 2027. Check your employer for additional year-end closures.
 
   ---
 
   How many business days are in December 2027?
 
-  21 business days. December 2027 has 23 weekdays, but Christmas Day falls on a Saturday and is observed on Friday, December 24, and New Year''s Day 2028 falls on a Saturday and is observed on Friday, December 31, 2027.'
+  There are 23 weekdays and 21 standard US business days. Christmas 2027 is observed on Friday, December 24, and New Year''s Day 2028 is observed on Friday, December 31, 2027 for most federal employees. Both observed holidays fall within December 2027.'
 permalink: /blog/how-many-business-days-in-december-2026/
 tool_url: /business-days-calculator/
 tool_name: Business Days Calculator
@@ -60,7 +62,9 @@ tool_name: Business Days Calculator
 
 <div class="prose" markdown="1">
 
-**December 2026 has 22 US business days.** The month has 31 calendar days, 23 weekdays and 8 weekend days, and one of those weekdays is Christmas Day, Friday, December 25, a federal holiday. Take that one day away from 23 and you get 22. To count business days for your own dates, use our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}), which counts weekdays minus US federal holidays and any extra days off you add.
+December 2026 has 23 weekdays, eight weekend days, and 22 standard US business days after excluding Christmas Day on Friday, December 25. A special federal executive order also closes covered executive departments and agencies on Thursday, December 24, subject to exceptions. For workers affected by both closures, the December count is 21 working days.
+
+As of December 18, 2026, there are 8 standard US business days remaining after today. If the additional December 24 closure applies to you, there are 7. Here is the complete month breakdown and how to adjust the calculation for your own schedule.
 
 <p id="dec-business-live-count" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live count...</strong></p>
 
@@ -97,118 +101,142 @@ tool_name: Business Days Calculator
 })();
 </script>
 
-## The count at a glance
+## December 2026 Workdays at a Glance
 
-December 2026 starts on Tuesday, December 1, and ends on Thursday, December 31. Every number below was counted from the calendar, not copied from another site.
-
-| Count | Days |
+| **Metric** | **December 2026** |
 |---|---|
-| Calendar days | 31 |
-| Weekdays (Monday to Friday) | 23 |
-| Weekend days (Saturday and Sunday) | 8 |
-| US federal holidays on weekdays | 1 |
-| US business days | 22 |
-| Work hours at 8 hours a day | 176 |
+| Calendar dates | 31 |
+| Weekdays before holidays | 23 |
+| Weekend days | 8 |
+| Standard US business days | 22 |
+| Days excluding Dec. 24 and 25 | 21 |
 
-The 8 weekend days are 4 Saturdays (December 5, 12, 19 and 26) and 4 Sundays (December 6, 13, 20 and 27). The single federal holiday inside the month is Christmas Day. At 8 hours a day, the 22 business days add up to 176 work hours.
+The full-month count includes December 1 and December 31 when eligible. The remaining-days count starts tomorrow and ends on December 31. The standard federal-holiday model excludes regularly observed nationwide federal holidays, not every special closure, state holiday, or private-company day off.
 
-## Business days week by week
+## December 2026 Business Days by Week
 
-The 22 business days are not spread evenly across the month, because the month starts on a Tuesday and Christmas Day takes one day out of the fourth week.
+December starts on Tuesday and ends on Thursday. There are four Saturdays and four Sundays. Of its 31 calendar dates, 23 are Monday through Friday.
 
-| Week | Dates | Business days |
+| **Week (inclusive)** | **Weekdays** | **Standard business days** | **With Dec. 24 closure** |
+|---|---|---|---|
+| Dec. 1–6 | 4 | 4 | 4 |
+| Dec. 7–13 | 5 | 5 | 5 |
+| Dec. 14–20 | 5 | 5 | 5 |
+| Dec. 21–27 | 5 | 4 | 3 |
+| Dec. 28–31 | 4 | 4 | 4 |
+| Total | 23 | 22 | 21 |
+
+The week containing Christmas has five weekdays, four standard business days, and three days if both December 24 and 25 are excluded. The final partial week runs from December 28 to 31 and contains four weekdays.
+
+## Which Holidays Affect December 2026?
+
+### Christmas Day: Friday, December 25
+
+The [US Office of Personnel Management's federal holiday calendar](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) lists Christmas Day on Friday, December 25, 2026. No weekend adjustment is required this year. Subtracting that one weekday holiday from 23 weekdays gives 22 standard business days.
+
+### Christmas Eve: Thursday, December 24
+
+The [December 11, 2026 executive order](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/) excuses employees of covered federal executive departments and agencies from duty on December 24, with exceptions where public needs require operations to continue. For employees whose schedules follow that closure, December has 21 workdays.
+
+The extra closure does not establish a permanent annual Christmas Eve holiday, and it does not automatically require private businesses, retailers, or banks to close. Use your organization's actual calendar for payroll, delivery and processing deadlines.
+
+### New Year's Eve: Thursday, December 31
+
+December 31 is a normal weekday in the standard December 2026 model. New Year's Day 2027 falls on Friday, January 1, so its holiday is outside December 2026. Some employers may nevertheless close early or grant the full day off on December 31. Treat that as a custom exclusion if it applies to you.
+
+## How Many Business Days Are Left in December 2026?
+
+The remaining count changes every day. On December 15, there are 16 calendar dates after today through December 31, of which 12 are weekdays. Exclude December 25 to get 11 standard business days, or exclude both December 24 and 25 to get 10.
+
+| **Starting date** | **Calendar days left** | **Standard business days left** | **With Dec. 24 closure** |
+|---|---|---|---|
+| Dec. 15 | 16 | 11 | 10 |
+| Dec. 18 | 13 | 8 | 7 |
+| Dec. 21 | 10 | 7 | 6 |
+| Dec. 24 | 7 | 4 | 4 |
+| Dec. 28 | 3 | 3 | 3 |
+| Dec. 31 | 0 | 0 | 0 |
+
+Each row is a dated example, not a continuously updated claim. All remaining counts exclude the starting date. For instance, if today is December 18, you can still use that Friday as a working day if your deadline allows it. The inclusive count would add one eligible day.
+
+For the rest of the month, enter today's date and December 31 in the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}). Leave inclusive counting off to count only dates after today; choose the federal holiday option for the standard model. Add December 24 and any other days off as custom excluded dates.
+
+## How Many Working Hours Are in December?
+
+For an eight-hour, Monday-through-Friday schedule, multiply the number of eligible dates by eight. The full month's 23 weekdays contain 184 scheduled hours before holidays, 22 standard workdays contain 176 hours, and 21 days contain 168 hours if the additional closure applies.
+
+| **Schedule** | **Eligible days** | **8-hour days total** |
 |---|---|---|
-| Week 1 (partial) | December 1 to 6 | 4 |
-| Week 2 | December 7 to 13 | 5 |
-| Week 3 | December 14 to 20 | 5 |
-| Week 4 | December 21 to 27 | 4 |
-| Week 5 (partial) | December 28 to 31 | 4 |
-| Total | December 1 to 31 | 22 |
+| Weekdays only | 23 | 184 hours |
+| Standard federal holidays | 22 | 176 hours |
+| Additional Dec. 24 closure | 21 | 168 hours |
 
-Week 1 is short because the month starts on a Tuesday, so it holds only 4 weekdays before the first weekend. Weeks 2 and 3 are the only full 5 day working weeks in the month. Week 4 loses Friday, December 25, to Christmas Day, and Week 5 is short because the month ends on a Thursday. The five weeks add up exactly: 4 plus 5 plus 5 plus 4 plus 4 is 22. This is the complete answer to how many business days in December 2026: 22, split 4, 5, 5, 4 and 4 across the five weeks.
+These totals describe a uniform schedule. Actual paid or worked hours can differ if employees take paid leave, work overtime, have unpaid breaks, work part time, or operate on shifts. A paid holiday may count as paid time even when it is not a day worked.
 
-## How the count is worked out
+## Calculate December Workdays in Excel or Google Sheets
 
-A business day here means a Monday to Friday that is not a US federal holiday. That is the same definition the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) uses. The federal holiday list comes from the [Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/).
+A spreadsheet is helpful if you need to track a custom schedule for staff or projects. Enter actual dates in the cells and use NETWORKDAYS to count eligible weekdays between two dates, including both endpoints when they qualify.
 
-December 2026 has exactly one federal holiday: Christmas Day on Friday, December 25. Christmas Eve on Thursday, December 24, is a normal business day, and so is New Year's Eve on Thursday, December 31. The observed day rule does not change anything in December 2026, because Christmas Day falls on a Friday, so there is no weekend holiday to move.
+For all weekdays in December 2026:
 
-Two things can still change the number for a real workplace. State holidays are not federal holidays, and company closures are not holidays at all. If your office closes for extra days, add them in the calculator's custom holidays box and the count adjusts. The 22 day figure is the federal baseline, not a promise about your employer.
+=NETWORKDAYS(DATE(2026,12,1),DATE(2026,12,31))
 
-## How many business days were left in December on December 13?
+Result: 23.
 
-As a dated example, on Sunday, December 13, 2026 there were 13 business days left in December including that day, and 13 after it. The live count at the top of this page gives the current number. The last business day of 2026 is Thursday, December 31, which is also the last business day of the year.
+For standard US business days, enter December 25, 2026 in H2:
 
-| Event | Date | Days from December 1 |
-|---|---|---|
-| Winter solstice | Monday, December 21, 2026 | 20 |
-| Christmas Day | Friday, December 25, 2026 | 24 |
-| New Year's Eve | Thursday, December 31, 2026 | 30 |
-| New Year's Day | Friday, January 1, 2027 | 31 |
+=NETWORKDAYS(DATE(2026,12,1),DATE(2026,12,31),H2)
 
-Christmas Day is 24 days after December 1, so there are 18 business days from December 1 through Christmas Eve. New Year's Day 2027 is 31 days after December 1. The month feels long because 31 calendar days hold only 22 working days: 8 weekend days and Christmas Day take the other 9.
+Result: 22.
 
-## December 2026 dates that matter for planning
+If the additional Christmas Eve closure applies, enter December 24 in H3:
 
-These are the dates that change a December plan. All of them fall inside the 31 day month or the first days of January.
+=NETWORKDAYS(DATE(2026,12,1),DATE(2026,12,31),H2:H3)
 
-- Monday, December 21, 2026: winter solstice, the shortest day of the year. The day itself is a normal business day.
-- Thursday, December 24, 2026: Christmas Eve, a normal business day. Many offices close early, but it still counts.
-- Friday, December 25, 2026: Christmas Day, a federal holiday and the only weekday holiday in the month.
-- Thursday, December 31, 2026: New Year's Eve, a normal business day and the last business day of 2026.
-- Friday, January 1, 2027: New Year's Day, a federal holiday. It is the first holiday of the new year, not the last day of the old one.
-- Monday, January 18, 2027: Martin Luther King Jr. Day, the first federal holiday of 2027 and the first weekday holiday after the new year starts.
+Result: 21.
 
-If you are counting down to the holidays themselves rather than counting work days, see [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}) and [How Many Days Until New Year 2027? Countdown]({{ '/blog/how-many-days-until-new-year/' | relative_url }}).
+Microsoft's [NETWORKDAYS documentation](https://support.microsoft.com/en-us/excel/functions/networkdays-function) explains the optional holiday range. Excel does not automatically fetch the correct US holiday list; you must supply it. For a schedule with different weekend days, use NETWORKDAYS.INTL and the appropriate weekend pattern.
 
-## Planning with the 22 days
+## Planning Deadlines Around the Holiday Week
 
-December is the month where a few days off stretch the furthest, because the holidays and weekends sit next to each other.
+The monthly total is useful for capacity planning, but it is not a substitute for a deadline-specific calculation. A vendor or customer may have a different set of closures.
 
-One day of paid time off gives a 4 day break. Take Thursday, December 24, off and you are away from December 24 through December 27: one day off, one federal holiday and a weekend. Five days off give a 9 day break. Take December 24, 28, 29, 30 and 31 off and you are away from December 24 through January 1: 5 days off, Christmas Day, a weekend and the New Year holiday fill the rest.
+- Work backward from the actual due date, not simply the end of the month.
+- Check whether the start date counts. A task beginning today and a response due five business days after today can use different counting rules.
+- Account for holidays at both organizations if a task requires their availability.
+- Reserve a buffer for handoffs and closing hours. A transaction submitted late in the day may not be processed until the next business date.
 
-Deadlines need the same care, because the holidays hide inside the count. A task that needs 10 business days starting on December 1 ends on Monday, December 14, 2026, counting December 1 itself. A task that needs 5 business days starting on Monday, December 21, ends on Monday, December 28, 2026, because Christmas Day and the weekend sit in the middle. If you count calendar days instead, both deadlines land days early. Check any deadline on the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) before you promise it, and add your company closures to the custom holidays box.
+For example, a task requiring five standard business days after Friday, December 18, 2026, would use December 21, 22, 23, 24, and 28. If the December 24 special closure also applies, the fifth eligible date is December 29. This illustration assumes the usual Monday-to-Friday schedule and no other excluded dates.
 
-The quietest stretch is the week between Christmas and New Year. December 28 to 31 holds 4 business days, and many offices run with skeleton staff. Put work that needs replies from others before December 24, and keep the last week for work you can finish alone.
+For a full-year comparison, see [how many workdays are in a year]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }}). For general calculation methods, read [how to count business days between two dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }}).
 
-## How many business days are in December 2027?
+## Frequently Asked Questions
 
-December 2027 has 21 business days, one fewer than December 2026. The month again has 23 weekdays, but two of them are lost to observed holidays. Christmas Day falls on Saturday, December 25, 2027, so it is observed on Friday, December 24. New Year's Day 2028 falls on Saturday, January 1, 2028, so it is observed on Friday, December 31, 2027. Take those 2 away from 23 and you get 21. The full year table, with every month for 2026 and 2027, is in [How Many Work Days in a Year? 2026 US Count]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }}).
+**Are there 22 or 23 workdays in December 2026?**
 
-## Three mistakes people make
+There are 23 weekdays before holidays and 22 after excluding the standard Christmas Day holiday. The count is 21 for schedules that also exclude the additional December 24 closure.
 
-- Counting Christmas Eve as a holiday. Christmas Eve, Thursday, December 24, 2026, is a normal business day. Only Christmas Day is a federal holiday. Some other sites list December 24 as the Christmas holiday, which is wrong for 2026.
-- Counting all 23 weekdays as business days. The 23 weekdays include Christmas Day. The business day count is 22, and the difference matters for payroll and deadlines.
-- Using December 2027's count for 2026. December 2027 has 21 business days because two holidays are observed inside it. December 2026 has 22. The two Decembers look alike on a calendar and give different answers.
+**How many weekends does December 2026 have?**
 
-## FAQ
+There are four Saturdays and four Sundays, for eight weekend days and four complete weekends.
 
-**How many business days are in December 2026?**
+**Is December 24 a business day in 2026?**
 
-22 US business days. December 2026 has 31 days, 23 weekdays and 8 weekend days, and one weekday, Christmas Day on Friday, December 25, is a federal holiday. 23 minus 1 is 22.
+It is a Thursday. The December 11 executive order closes covered federal executive departments and agencies that day, with exceptions. Private workplaces and other services may follow different rules.
 
-**How many business days are left in December 2026?**
+**Is December 31 a federal holiday in 2026?**
 
-The live count at the top of this page gives the current number. As a dated example, on Sunday, December 13, 2026 there were 13 business days left in December including that day, and 13 after it. The last business day of the year is Thursday, December 31, 2026.
-
-**Is Christmas Eve a business day in 2026?**
-
-Yes. Christmas Eve is Thursday, December 24, 2026, a normal business day. Only Christmas Day, Friday, December 25, is a federal holiday.
-
-**What is the last business day of 2026?**
-
-Thursday, December 31, 2026. It is a Thursday and not a federal holiday. The next day, Friday, January 1, 2027, is the New Year holiday.
+Not under the standard schedule. New Year's Day 2027 is observed on January 1, 2027. Check your employer for additional year-end closures.
 
 **How many business days are in December 2027?**
 
-21 business days. December 2027 has 23 weekdays, but Christmas Day falls on a Saturday and is observed on Friday, December 24, and New Year's Day 2028 falls on a Saturday and is observed on Friday, December 31, 2027.
+There are 23 weekdays and 21 standard US business days. Christmas 2027 is observed on Friday, December 24, and New Year's Day 2028 is observed on Friday, December 31, 2027 for most federal employees. Both observed holidays fall within December 2027.
+
 
 ## Related guides
 
-- [How Many Work Days in a Year? 2026 US Count]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }})
 - [How Many Days Are Left in the Year? 2026 Count]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }})
 - [How Many Days Until Christmas? 2026 Countdown]({{ '/blog/how-many-days-until-christmas/' | relative_url }})
 - [How Many Days Until New Year 2027? Countdown]({{ '/blog/how-many-days-until-new-year/' | relative_url }})
-- [Business Days Between Two Dates: Count Work Days Only]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }})
 
 </div>
