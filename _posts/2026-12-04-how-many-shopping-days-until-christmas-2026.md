@@ -167,7 +167,7 @@ The [US Postal Service's 2026 holiday mailing and shipping guidance](https://abo
 | Priority Mail | Friday, December 18 |
 | Priority Mail Express | Saturday, December 19 |
 
-As of December 15, Ground Advantage and First-Class Mail have two calendar days until their recommended send-by date. Priority Mail has three, and Priority Mail Express has four. Send packages earlier whenever possible.
+Once a service's recommended send-by date has passed, choose a faster service or buy locally. Send packages earlier whenever possible.
 
 These are recommended dates rather than universal arrival guarantees. Delivery to Alaska, Hawaii, Puerto Rico, US territories, military addresses, and international destinations may follow different schedules. Check the origin and destination ZIP codes and the selected service using [USPS service commitments](https://postcalc.usps.com/ServiceCommitments). Also confirm the local acceptance or collection cutoff.
 
