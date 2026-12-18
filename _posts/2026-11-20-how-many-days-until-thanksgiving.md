@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "How Many Days Until Thanksgiving? 2026 Dates"
+title: How Many Days Until Thanksgiving?
 slug: how-many-days-until-thanksgiving
 date: '2026-11-20'
-last_modified_at: 2026-12-13
+last_modified_at: '2026-12-18'
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -12,51 +12,47 @@ tags:
 - thanksgiving countdown
 - thanksgiving 2026 date
 - thanksgiving dates
-primary_keyword: how many days until thanksgiving
+
+primary_keyword: how many days until Thanksgiving
 secondary_keywords:
-- thanksgiving countdown
-- when is thanksgiving 2026
-- thanksgiving 2026 date
-- what day is thanksgiving
-meta_title: "How Many Days Until Thanksgiving? 2026 Dates"
-meta_description: "Thanksgiving 2026 was Thursday, November 26. See the live count to the next Thanksgiving, dates to 2030, the date rule, turkey thaw times and what is open."
-excerpt: "Thanksgiving 2026 was Thursday, November 26. See the live count to the next Thanksgiving, dates to 2030, the date rule and turkey thaw times."
+- Thanksgiving countdown
+- Thanksgiving 2027 date
+- weeks until Thanksgiving
+- sleeps until Thanksgiving
+
+meta_title: How Many Days Until Thanksgiving? Countdown & Dates
+meta_description: Count down to US Thanksgiving with days, weeks and sleeps. Find the 2027 holiday date, the fourth Thursday rule and future Thanksgiving dates.
+excerpt: Count down to US Thanksgiving with days, weeks and sleeps. Find the 2027 holiday date, the fourth Thursday rule and future Thanksgiving dates.
 featured_image: /assets/images/how-many-days-until-thanksgiving.webp
 image_alt: Overhead view of a Thanksgiving dinner table with carved turkey, cranberry sauce, mashed potatoes and autumn leaves on a wooden table
-read_time: 6 min read
-faqs_raw: 'When is Thanksgiving 2026?
+read_time: 5 min read
+faqs_raw: 'Is Thanksgiving always on November 25?
 
-  Thursday, November 26, 2026. The live count at the top of this page gives the days to the next Thanksgiving. As a dated example, there were 4 days until Thanksgiving from Sunday, November 22, 2026.
-
-  ---
-
-  Is Thanksgiving always on a Thursday?
-
-  Yes. Thanksgiving is always the fourth Thursday in November in the United States, so the date moves between November 22 and November 28.
+  No. In the United States it is the fourth Thursday of November, so November 25 is the 2027 date, not a fixed annual date.
 
   ---
 
-  How do I start a thanksgiving countdown?
+  Is Canadian Thanksgiving on the same day?
 
-  Open the Countdown Timer and pick the Thanksgiving preset, which always points to the next occurrence, and the live count ticks down in days, hours, minutes and seconds.
-
-  ---
-
-  How many business days are left before Thanksgiving?
-
-  As a dated example, 3 business days from November 22, 2026: Monday, November 23, Tuesday, November 24, and Wednesday, November 25. Thanksgiving Day itself is a federal holiday. For the current count, use the live count at the top of this page and the Business Days Calculator.
+  No. Canadian Thanksgiving is generally observed on the second Monday of October. This countdown is specifically for the US holiday.
 
   ---
 
-  When is Thanksgiving 2027?
+  Does the countdown include today?
 
-  Thursday, November 25, 2027. Canadian Thanksgiving 2027 is Monday, October 11, 2027.
+  The main calendar count excludes today. The live clock still includes the actual remaining time during today.
 
   ---
 
-  Is the day after Thanksgiving a holiday?
+  What happens after Thanksgiving passes?
 
-  No. Black Friday, November 27, 2026, is not a federal holiday. Federal offices are closed on Thanksgiving Day itself, Thursday, November 26.'
+  On the holiday the calendar count is zero. Starting the next local date, the countdown targets the following year''s fourth Thursday of November.
+
+  ---
+
+  Is the day after Thanksgiving a federal holiday?
+
+  No, not on the standard federal holiday schedule. Individual organizations may close that day.'
 permalink: /blog/how-many-days-until-thanksgiving/
 tool_url: /countdown-timer/
 tool_name: Countdown Timer
@@ -64,131 +60,135 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-As a dated example, on Sunday, November 22, 2026 there were **4 days until Thanksgiving, Thursday, November 26, 2026**, not counting that start date. The live count to the next Thanksgiving is below. The rest of this post gives the dates to 2030, the rule that fixes the date, the business days in that example, a four-day planning timeline, turkey thaw times, and what is open and closed on the day. Watch the live ticking count on our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}?preset=thanksgiving), whose Thanksgiving preset always points to the next occurrence.
+The next US Thanksgiving Day is Thursday, November 25, 2027. As of December 18, 2026, there are 342 calendar days until Thanksgiving, or 48 weeks and 6 days. The countdown uses your local date and excludes today.
+
+## Live Thanksgiving Countdown
 
 <p id="thanksgiving-live-count" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live count...</strong></p>
 
 <script>
 (function(){
   "use strict";
-  function thanksgiving(year){
-    var first = new Date(year, 10, 1);
-    var offset = (4 - first.getDay() + 7) % 7;
-    return new Date(year, 10, 1 + offset + 21);
+  function thanksgiving(year){var first=new Date(year,10,1);var offset=(4-first.getDay()+7)%7;return new Date(year,10,1+offset+21);}
+  var el=document.getElementById("thanksgiving-live-count");
+  function tick(){
+    var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var target=thanksgiving(today.getFullYear());
+    if(target<today){target=thanksgiving(today.getFullYear()+1);}
+    var diff=Math.round((target-today)/86400000);
+    var label=target.toLocaleDateString("en-US",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
+    if(diff===0){el.innerHTML="<strong>Live count: Thanksgiving is today, "+label+".</strong>";return;}
+    var s=Math.floor((target-now)/1000), d=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60), sec=s%60;
+    el.innerHTML="<strong>Live count: "+diff+(diff===1?" day":" days")+" until Thanksgiving, "+label+". Live clock: "+d+"d "+h+"h "+m+"m "+sec+"s.</strong>";
   }
-  var now = new Date();
-  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  var target = thanksgiving(today.getFullYear());
-  if(target < today){ target = thanksgiving(today.getFullYear() + 1); }
-  var diff = Math.round((target - today) / 86400000);
-  var label = target.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
-  document.getElementById("thanksgiving-live-count").innerHTML = diff === 0
-    ? "<strong>Live count: Thanksgiving is today, " + label + ".</strong>"
-    : "<strong>Live count: " + diff + (diff === 1 ? " day" : " days") + " until Thanksgiving, " + label + ".</strong>";
+  tick(); setInterval(tick,1000);
 })();
 </script>
 
-## How many days until Thanksgiving?
+- Calendar days remaining: 345
+- Weeks and days: 49 weeks and 2 days
+- Sleeps until Thanksgiving: 345
+- Thanksgiving date: Thursday, November 25, 2027
 
-In that dated example, Thanksgiving 2026 was 4 days away from November 22. The count is simple: November 23, 24, 25 and 26 are four days, and the start date is not counted. If you are reading this on another date, the live count above and on the Countdown Timer is the number to trust.
+These are dated example values for December 15, 2026. A live calendar counter updates at midnight, while the clock counts the actual time until the holiday begins. You can also set your own dinner or travel deadline with the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}).
 
-## Thanksgiving dates 2026 to 2030
+## When Is Thanksgiving in the United States?
 
-| Year | Thanksgiving | Day of the week |
+Thanksgiving takes place on the fourth Thursday in November. The [US Office of Personnel Management federal holiday schedule](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) lists November 25 as Thanksgiving Day in 2027. The date can fall anywhere from November 22 to November 28.
+
+The weekday is always Thursday, but the numbered date changes each year. For instance, Thanksgiving in 2026 fell on November 26. In 2027, it occurs a day earlier on the calendar.
+
+## Thanksgiving Dates for the Next Six Years
+
+| **Year** | **US Thanksgiving date** | **Following Friday** |
 |---|---|---|
-| 2026 | November 26 | Thursday |
-| 2027 | November 25 | Thursday |
-| 2028 | November 23 | Thursday |
-| 2029 | November 22 | Thursday |
-| 2030 | November 28 | Thursday |
+| 2027 | November 25 | November 26 |
+| 2028 | November 23 | November 24 |
+| 2029 | November 22 | November 23 |
+| 2030 | November 28 | November 29 |
+| 2031 | November 27 | November 28 |
+| 2032 | November 25 | November 26 |
 
-Every date in this table is a Thursday, and every one is the fourth Thursday of its November. The earliest possible date is November 22 and the latest is November 28, a seven-day range. Thanksgiving 2029 is the earliest in this run at November 22, and Thanksgiving 2030 is the latest at November 28.
+The Friday following Thanksgiving is commonly known as Black Friday. It is not itself a regularly scheduled US federal holiday. Some employers offer it as a separate day off, so check your own calendar.
 
-## How to work out the date yourself
+## How Many Weeks and Sleeps Until Thanksgiving?
 
-Find the first Thursday in November, then add 21 days. That lands on the fourth Thursday every time, because the first, second, third and fourth Thursdays are exactly seven days apart.
+Divide the calendar-day count by seven. Keep the whole number as complete weeks and the remainder as extra days. For example, 345 days equals 49 full weeks and two days.
 
-For 2026: the Thursdays in November are November 5, 12, 19 and 26. The first Thursday is November 5, and November 5 plus 21 days is November 26. For 2027: the first Thursday is November 4, and November 4 plus 21 days is November 25. The range follows from the same rule: if November 1 is a Thursday, Thanksgiving is November 22; if November 1 is a Friday, the first Thursday is November 7 and Thanksgiving is November 28.
+If you count sleeps, the night before Thanksgiving is the final sleep. Under this convention, the number of sleeps is the same as the calendar-day difference. On Wednesday, November 24, 2027, there is one day and one sleep until Thanksgiving. On Thanksgiving morning, both counters show zero.
 
-## Why it is not always the last Thursday
+## Thanksgiving Countdown Milestones for 2027
 
-Thanksgiving is the fourth Thursday, and in years with five Thursdays it is not the last Thursday. November 2026 has only four Thursdays, November 5, 12, 19 and 26, so in 2026 the fourth Thursday, November 26, is also the last Thursday. The difference shows in years with five Thursdays. November 2028 has five Thursdays: November 2, 9, 16, 23 and 30. Thanksgiving 2028 is November 23, the fourth, not November 30, the last. November 2029 is the same: five Thursdays, November 1, 8, 15, 22 and 29, and Thanksgiving is November 22, a full week before the last Thursday.
+| **Starting date** | **Days to November 25** |
+|---|---|
+| October 26 | 30 |
+| October 31 (Halloween) | 25 |
+| November 1 | 24 |
+| November 11 (Veterans Day) | 14 |
+| November 18 | 7 |
+| November 22 | 3 |
+| November 24 | 1 |
+| November 25 | 0 |
 
-The fourth-Thursday rule is law, not custom. President Lincoln proclaimed a national Thanksgiving in 1863, and Congress [fixed it as the fourth Thursday in November in 1941](https://www.govinfo.gov/content/pkg/STATUTE-55/pdf/STATUTE-55-Pg862.pdf). The 1621 harvest feast in Plymouth is the origin story most people know, but the date itself comes from the 1941 law.
+All intervals exclude the starting date and include Thanksgiving. If you count today's available preparation time as well, use an inclusive range for your plan.
 
-## Days, weeks and business days in the dated example
+## How to Find Thanksgiving's Date Yourself
 
-From Sunday, November 22, 2026, that example countdown read 4 days, 0 full weeks, and 3 [business days]({{ '/business-days-calculator/' | relative_url }}). The three business days are Monday, November 23, Tuesday, November 24, and Wednesday, November 25. The start date, Sunday, November 22, was not counted, and Thanksgiving Day itself is a federal holiday, so it is not a business day either.
+1. Start with November 1 of the year you want.
+1. Find the first Thursday on or after November 1.
+1. Add three weeks (21 days) to reach the fourth Thursday.
+1. Subtract your starting date from that holiday date to find the days remaining.
 
-In that example, that was the number that mattered for errands and deliveries. Four calendar days sounds comfortable, but only three of them were working days, so anything that needed a weekday, a delivery slot, or an open office had to happen by Wednesday, November 25.
+For example, November 1, 2027, is a Monday. The first Thursday is November 4. Adding 21 days gives Thursday, November 25. Use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) to verify the interval.
 
-## Thanksgiving planning timeline: the 4 day example
+If you are working in a spreadsheet, place the year in A2 and use:
 
-Four days is enough time to shop, thaw and prep without rushing, as long as the turkey moves first.
+=DATE(A2,11,1)+MOD(4-WEEKDAY(DATE(A2,11,1),2),7)+21
 
-- Sunday, November 22: move a frozen turkey from the freezer to the fridge. A 12 to 16 pound turkey needs 3 to 4 days in the fridge, so one moved today is ready by November 25 to 26. Confirm the guest count and the seating plan today. Buy everything that keeps: canned goods, baking supplies, drinks, paper goods and decorations. Check the oven, the roasting pan and the thermometer.
-- Monday, November 23: shop for fresh produce and dairy. Start any dish that keeps for two days, such as cranberry sauce.
-- Tuesday, November 24: bake pies and prep vegetables. Chill drinks and clear fridge space for the turkey and the leftovers.
-- Wednesday, November 25: finish cooking prep and set the table. This is the last full day before Thanksgiving, so keep the list short: pies in the oven, vegetables prepped, table set.
-- Thursday, November 26: Thanksgiving. Cook the turkey, serve, and rest.
+The WEEKDAY function with return type 2 numbers Monday as 1 and Thursday as 4. Format the result as a date. Subtract your chosen start date if you need a day count.
 
-The timeline shrinks fast if the turkey is still frozen on Monday. That is the one mistake that cannot be fixed on Wednesday, which is why the thaw times below come first in practice.
+## Working Days Before Thanksgiving
 
-## Turkey thaw and cooking countdown
+Calendar days include weekends and holidays. A business-day count excludes dates that are not part of your working schedule. Thanksgiving itself is excluded when applying the standard US federal holiday schedule.
 
-The US Department of Agriculture gives two safe thaw methods, and the fridge method is the one to use with four days left.
+For a deadline before the holiday, enter your actual start date and November 24, 2027, into the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}). Select your counting convention and add any extra office closures. The tool uses Monday through Friday rather than the operating schedule of a particular store or restaurant.
 
-| Turkey size | Fridge thaw | Cold water thaw |
-|---|---|---|
-| 12 pounds | 3 days | 6 hours |
-| 16 pounds | 4 days | 8 hours |
-| 20 pounds | 4 to 5 days | 10 hours |
+## Thanksgiving Travel and Preparation Dates
 
-The fridge rule is about 1 day per 4 to 5 pounds, so a 12 pound turkey needs 3 days and a 16 pound turkey needs 4 days. A 20 pound turkey needs 4 to 5 days, so it should be in the fridge by today, November 22, at the latest. The cold water rule is 30 minutes per pound, with the water changed every 30 minutes, so a 12 pound turkey takes 6 hours and a 16 pound turkey takes 8 hours. Cold water is the fallback for a turkey that is still frozen on Wednesday, not the plan.
+Use the event date as a reference, then set separate deadlines for the things you need to finish. This avoids treating the entire countdown as available working time.
 
-Cook the turkey to 165 F internal temperature, measured in the thickest part of the breast and the thigh. Let it rest for 20 minutes before carving, and refrigerate leftovers within 2 hours.
+- Travel: use your departure date, not Thanksgiving Day, as the deadline.
+- Reservations: confirm the time and any cancellation deadline.
+- Work commitments: finish tasks before the last day your colleagues are available.
+- Household preparations: count backward from your planned gathering and leave a buffer.
 
-## What is open and closed on Thanksgiving
+If your plans extend into December, our [Christmas countdown]({{ '/blog/how-many-days-until-christmas/' | relative_url }}) tracks the next major fixed-date holiday. Thanksgiving 2027 is 30 calendar days before Christmas.
 
-Thanksgiving Day is a US federal holiday, so federal offices, post offices and banks are closed, and the New York Stock Exchange is closed.
+## Frequently Asked Questions
 
-Grocery stores are the exception most people need. Many stay open with reduced hours on Thanksgiving Day, usually closing in the early afternoon, but hours vary by chain and by store. Pharmacies follow the same pattern: some locations open with holiday hours, others closed. Restaurants are mixed: many are closed, some serve a Thanksgiving meal by reservation, and fast food hours vary by franchise. Do the shopping by Wednesday, November 25, and treat Thursday as a day with no errands.
+**Is Thanksgiving always on November 25?**
 
-## The day after: Black Friday
+No. In the United States it is the fourth Thursday of November, so November 25 is the 2027 date, not a fixed annual date.
 
-Black Friday is Friday, November 27, 2026, the day after Thanksgiving. It is not a federal holiday, so federal offices reopen, banks reopen, and the stock market runs a shortened session. Many private employers treat it as a day off even though the government does not.
+**Is Canadian Thanksgiving on the same day?**
 
-For planning, the point is the weekend shape. Thanksgiving Thursday, Black Friday, and the weekend give four days off for many workers, which is why travel peaks on Wednesday, November 25, and again on Sunday, November 29. If you are driving home, Sunday is the return peak, not Friday.
+No. Canadian Thanksgiving is generally observed on the second Monday of October. This countdown is specifically for the US holiday.
 
-## FAQ
+**Does the countdown include today?**
 
-**When is Thanksgiving 2026?**
+The main calendar count excludes today. The live clock still includes the actual remaining time during today.
 
-Thursday, November 26, 2026. The live count at the top of this page gives the days to the next Thanksgiving. As a dated example, there were 4 days until Thanksgiving from Sunday, November 22, 2026.
+**What happens after Thanksgiving passes?**
 
-**Is Thanksgiving always on a Thursday?**
+On the holiday the calendar count is zero. Starting the next local date, the countdown targets the following year's fourth Thursday of November.
 
-Yes. Thanksgiving is always the fourth Thursday in November in the United States, so the date moves between November 22 and November 28.
+**Is the day after Thanksgiving a federal holiday?**
 
-**How do I start a thanksgiving countdown?**
+No, not on the standard federal holiday schedule. Individual organizations may close that day.
 
-Open the Countdown Timer and pick the Thanksgiving preset, which always points to the next occurrence, and the live count ticks down in days, hours, minutes and seconds.
-
-**How many business days are left before Thanksgiving?**
-
-As a dated example, 3 business days from November 22, 2026: Monday, November 23, Tuesday, November 24, and Wednesday, November 25. Thanksgiving Day itself is a federal holiday. For the current count, use the live count at the top of this page and the Business Days Calculator.
-
-**When is Thanksgiving 2027?**
-
-Thursday, November 25, 2027. Canadian Thanksgiving 2027 is Monday, October 11, 2027.
-
-**Is the day after Thanksgiving a holiday?**
-
-No. Black Friday, November 27, 2026, is not a federal holiday. Federal offices are closed on Thanksgiving Day itself, Thursday, November 26.
 
 ## Related guides
 
-- [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }})
 - [How Many Days Are Left in the Year? 2026 Count]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }})
 - [How Many Work Days in a Year? 2026 US Count]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }})
 - [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }})
