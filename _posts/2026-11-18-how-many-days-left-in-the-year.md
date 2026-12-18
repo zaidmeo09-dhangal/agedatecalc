@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "How Many Days Are Left in the Year? 2026 Count"
+title: How Many Days Are Left in the Year?
 slug: how-many-days-left-in-the-year
 date: '2026-11-18'
-last_modified_at: 2026-12-13
+last_modified_at: '2026-12-18'
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -11,45 +11,49 @@ tags:
 - days left in the year
 - days until New Year
 - year progress
+
 primary_keyword: how many days left in the year
 secondary_keywords:
-- how many days into the year are we
-- how many days are we in the year
 - days left in 2026
-- how many weeks left in 2026
-meta_title: "How Many Days Are Left in the Year? 2026 Count"
-meta_description: "See the live count of days left in the year, plus a dated November 22, 2026 example with business days, weekends, year progress and a year-end plan."
-excerpt: "See the live count of days left in the year, plus a dated November 22, 2026 example with business days, weekends and year progress."
+- how many days into the year are we
+- how many weeks left in the year
+- percent of the year passed
+- workdays left in the year
+- day of the year
+
+meta_title: How Many Days Are Left in the Year? Year Progress
+meta_description: Find the days, weeks and workdays left in the year. Check today's day number, percentage of the year completed and practical year-end calculations.
+excerpt: Find the days, weeks and workdays left in the year. Check today's day number, percentage of the year completed and practical year-end calculations.
 featured_image: /assets/images/how-many-days-left-in-the-year.webp
 image_alt: A classic brass hourglass with sand running down on a wooden table against a dark background
-read_time: 6 min read
-faqs_raw: 'How many days are left in the year?
+read_time: 11 min read
+faqs_raw: 'Does the number of days left in the year include today?
 
-  The live count at the top of this page gives the current number. As a dated example, it was 39 days on November 22, 2026, when December 31, 2026 was 39 days away and New Year 2027 was 40 days away.
-
-  ---
-
-  How many business days are left in 2026?
-
-  As a dated example, 27 US business days on November 22, 2026. That was the 29 weekdays left after that date, minus Thanksgiving on Thursday, November 26, and Christmas Day itself, Friday, December 25, a federal holiday.
+  The main count excludes today. The inclusive count adds today back, so December 31 has zero days after today but one date remaining when you include December 31 itself.
 
   ---
 
-  What day of the year is it today?
+  How many days are left on January 1?
 
-  November 22, 2026 was day 326 of 365, so 89.3% of that year was done. It was ISO week 47 of 53.
-
-  ---
-
-  How many weeks left in 2026?
-
-  As a dated example, 5 weeks and 4 days on November 22, 2026. ISO weeks 48 to 53 were left, 39 days in total.
+  After January 1, 364 days remain in a common year and 365 in a leap year. Including January 1 gives the full 365 or 366 dates.
 
   ---
 
-  Is December 31 a business day?
+  How can there be zero days left on December 31 when the year is not over?
 
-  Yes. December 31, 2026 is a Thursday and it is not a federal holiday, so it counts as a business day. January 1, 2027 is a federal holiday.'
+  There are no additional calendar dates after December 31 in that year. The current day is still in progress until midnight, which is why the inclusive count is one and date-based year progress has not yet reached 100%.
+
+  ---
+
+  Is 2026 a leap year?
+
+  No. It contains 365 days. The next leap year is 2028, which includes February 29. Use the leap-year rules when calculating the day number and total length of a different year.
+
+  ---
+
+  Do public holidays reduce the number of calendar days left?
+
+  No. Calendar days include holidays and weekends. Only a business-day or workday count excludes selected nonworking dates.'
 permalink: /blog/how-many-days-left-in-the-year/
 tool_url: /countdown-timer/
 tool_name: Countdown Timer
@@ -57,7 +61,11 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-As a dated example, on November 22, 2026 there were **39 days left in the year**. December 31, 2026 was 39 days away, and New Year 2027 was 40 days away. The live count below is counted from your today.
+As of Friday, December 18, 2026, there are 13 calendar days left in the year after today, or 14 if you include today. December 18 is day 352 of 365. There is one full week and six extra days remaining after today, and 96.2% of the year was complete at the start of December 18.
+
+Use the current-year figures below to see how much time is still available for deadlines, appointments, or personal goals. The main days-left count stops on December 31 and excludes today.
+
+## Days Left in the Year at a Glance
 
 <p id="year-left-live-count" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live count...</strong></p>
 
@@ -73,135 +81,188 @@ As a dated example, on November 22, 2026 there were **39 days left in the year**
 })();
 </script>
 
-That count was right on November 22, and it drops by one every day. For a ticking count, use our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}), which ticks down to midnight in real time.
+| **Measure** | **December 15, 2026 example** |
+|---|---|
+| Calendar days after today | 16 |
+| Calendar days including today | 17 |
+| Weeks and days after today | 2 weeks, 2 days |
+| Current day of the year | 349 of 365 |
+| Completed calendar days before today | 348 |
+| Year complete at start of today | 95.3% |
+| Weekdays after today | 12 |
+| Weekend days after today | 4 |
+| Standard US business days after today | 11 |
+| Full calendar months after this month | 0 |
 
-## How many days are left in the year?
+The displayed example is dated December 15, 2026. The live numbers use the current local calendar date. Workdays exclude Saturday and Sunday and, where specified, standard observed US federal holidays. They do not automatically exclude every employer-specific closure.
 
-Short answer for the dated example: 39 days on Sunday, November 22, 2026. The live count at the top of this page gives the current number.
+## How Many Days Into the Year Are We?
 
-The year ends on Thursday, December 31, 2026, which was 39 days away in that example. New Year's Day, Friday, January 1, 2027, was 40 days away.
+The day-of-year number tells you the position of today's date within the calendar year. January 1 is day 1, January 2 is day 2, and December 31 is the final numbered day. The final number is 365 in a common year and 366 in a leap year.
 
-Why two numbers? Because January 1 itself is the extra day. In that example there were 39 days left in 2026 through December 31, and 40 days until January 1. If a page says 40 days left in the year, it is counting to New Year, not to the end of this year. If it says 39 days until New Year, it is counting to New Year's Eve. Both are right for different questions. This post keeps them apart so you never mix them up.
+On December 15, 2026, it is day 349. That means 348 full calendar dates have passed before today, and 16 dates remain after today. Together with today itself, those figures account for every day of the year.
 
-## Days left vs days until New Year
+The relationship is simple:
 
-Search results show both numbers side by side with no explanation. Here is the rule in one line:
+- Completed calendar days before today = day of year − 1.
+- Days remaining after today = total days in the year − day of year.
+- Days remaining including today = total days in the year − day of year + 1.
 
-- Days left in the year: count to December 31. On November 22, that was 39.
-- Days until New Year: count to January 1. On November 22, that was 40.
-- Days until New Year's Eve: count to December 31. On November 22, that was also 39, the same as days left in the year.
+For example, on February 29 of a leap year, the day number is 60. There are 59 completed dates before it and 306 dates after it. Check whether the year has 365 or 366 days using the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}) before applying the same calculation to another year.
 
-The same rule works from any date. From December 1, 2026, there are 30 days left in the year and 31 days until New Year. From Christmas Day, December 25, there are 6 days left in the year and 7 days until New Year, exactly one week, because Christmas and New Year fall on the same weekday this year: Friday.
+## What Percentage of the Year Has Passed?
 
-Want the number for any other date? Check it with our [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}): enter the date and December 31, 2026, and it gives the exact day count.
+A year-progress percentage is useful for comparing a goal's progress with the calendar. Our date-based indicator measures the share of calendar days that were complete at the start of today. It does not count today's unfinished day as a full completed day.
 
-## What day of the year was November 22, 2026?
+Year progress (%) = (completed calendar days before today ÷ total days in year) × 100.
 
-November 22, 2026 was day 326 of 365. That meant 89.3% of the year was done and 10.7% was left. It was [ISO week 47]({{ '/week-number-calculator/' | relative_url }}) of 53, in the fourth quarter, which started on October 1.
+On December 15, 2026, the calculation is 348 ÷ 365 × 100 = 95.342%, or 95.3% when rounded to one decimal place. At the end of that date, the completed count will be 349 of 365, or 95.6%. That difference explains why another progress display may show a slightly different figure.
 
-Quote the percent when someone asks how far through the year we are. Use the day count when you are planning, because 39 days is a deadline and 89.3% is not. Both come from the same fact: 2026 is not a leap year, so it has 365 days, and November 22 is the 326th of them.
+At the start of January 1, progress is 0%. At the start of December 31, one calendar date remains including today even though the after-today count is zero. The year is fully complete only when the next January 1 begins. A live progress bar based on elapsed hours can also differ from this calendar-based percentage because of partial days and local time-zone changes.
 
-## How many weeks were left in 2026 on November 22?
+### Year progress milestones
 
-In that example, the 39 days left broke down like this:
+The table shows the first date at the start of which the specified percentage of a common or leap year has already been completed. These thresholds use complete calendar days, not a precise time of day.
 
-- 5 weeks and 4 days (39 divided by 7 is 5, with 4 left over)
-- 29 weekdays and 10 weekend days after that date: 5 Saturdays and 5 Sundays
-- 5 Fridays: November 27, December 4, December 11, December 18 and December 25
-
-Read the Friday list carefully, because the fifth Friday is Christmas Day itself. There are 4 ordinary Fridays left before Christmas, and Christmas Day makes the fifth. One of them, November 27, is Black Friday, the day after Thanksgiving on Thursday, November 26.
-
-Weekends are where most of the holiday planning happens, so the split matters more than the single number. Ten weekend days is five full weekends to fit in shopping, travel and family time before the year ends.
-
-## Business days left in the dated example
-
-There were 27 US business days left in 2026 on November 22, 2026. That was the 29 weekdays left after that date, minus two federal holidays: Thanksgiving on Thursday, November 26, and Christmas Day itself, Friday, December 25.
-
-Weekdays and business days are not the same thing. A weekday is any Monday to Friday. A business day is a weekday minus public holidays. Here the difference is only two days, but it is the difference that decides whether a delivery arrives on time or a project finishes before the holidays. Count business days for shipping, time off and deadlines, and count calendar days only for the countdown itself. Read our guide [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }}) for the full method, or count it with our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}).
-
-Two worked examples show how the holidays move a deadline. A parcel that needs 5 business days and is sent on Monday, December 21, 2026 uses December 21, 22, 23, 24 and 28, because Christmas Day is a federal holiday and December 26 and 27 are weekend days. A parcel sent on Monday, December 28 uses December 28, 29, 30, 31 and January 4, because January 1 is a federal holiday and January 2 and 3 are weekend days. Federal holidays come from the [Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/).
-
-## Holidays left in 2026 after November 22
-
-Only two federal holidays were left in 2026 after November 22, and both fell inside those 39 days:
-
-- Thanksgiving: Thursday, November 26, 2026
-- Christmas Day: Friday, December 25, 2026
-
-New Year's Eve, Thursday, December 31, is not a federal holiday, so it counts as a business day. New Year's Day, Friday, January 1, 2027, is a federal holiday, but it belongs to next year, so it does not reduce the 2026 business-day count. If you are planning time off, those two holidays plus the weekends around them are the only free days left in the year. Winter begins on Monday, December 21, 2026, four days before Christmas; see the [winter countdown]({{ '/blog/how-many-days-until-winter/' | relative_url }}) for the live count.
-
-## Days left on the first of each month
-
-This table gives the days left after the first day of each month, so you can look up any month without doing the math. The 2028 column shows the leap-year difference: February has 29 days in 2028, so January and February start one day further from the end of the year, and every month from March onward matches 2026 exactly.
-
-| Month | Days left in 2026 | Days left in 2028 (leap year) |
+| **Progress reached** | **2026 (365 days)** | **2028 (366 days)** |
 |---|---|---|
-| January 1 | 364 | 365 |
-| February 1 | 333 | 334 |
-| March 1 | 305 | 305 |
-| April 1 | 274 | 274 |
-| May 1 | 244 | 244 |
-| June 1 | 213 | 213 |
-| July 1 | 183 | 183 |
-| August 1 | 152 | 152 |
-| September 1 | 121 | 121 |
-| October 1 | 91 | 91 |
-| November 1 | 60 | 60 |
-| December 1 | 30 | 30 |
+| 25% | April 3 | April 2 |
+| 50% | July 3 | July 2 |
+| 75% | October 2 | October 2 |
+| 90% | November 26 | November 26 |
+| 95% | December 14 | December 14 |
 
-Two rows are worth remembering for this year. On November 1 there were 60 days left, and on December 1 there will be 30 days left. The year halves in that one month: November 1 to December 1 is 30 days, and December 1 to December 31 is 30 days.
+For example, halfway through a common year is 182.5 calendar days. The first date that starts after at least half the year's calendar dates have finished is July 3. In a leap year, 183 complete dates bring you exactly halfway at the start of July 2.
 
-## How to work it out yourself, and in Excel
+## How Many Weeks Are Left in the Year?
 
-The formula is simple: days left equals the days in the year minus the day number of today. On November 22, that is 365 minus 326, which is 39.
+Divide the number of dates remaining after today by seven and keep the remainder. For December 15, 2026, 16 ÷ 7 gives two complete weeks and two extra days.
 
-In Excel or Google Sheets, put any date in cell A1 and use this formula for the days left after that date:
+This is not the same as the number of ISO week labels still on the calendar. ISO weeks run Monday through Sunday and can extend into the next calendar year. December 15, 2026, is in ISO week 51, and the year has 53 ISO weeks. The selected ISO week is included in the [Week Number Calculator]({{ '/week-number-calculator/' | relative_url }})'s remaining-weeks figure, so use the day-based count if you need a deadline before December 31.
 
-`=DAYS(DATE(YEAR(A1),12,31),A1)`
+## How Many Working Days Are Left in the Year?
 
-For business days, use NETWORKDAYS with your holiday list in cells H1:H2:
+Work deadlines often require a different count from ordinary calendar dates. From December 16 through December 31, 2026, there are 12 weekdays and four weekend days. The weekdays include Friday, December 25, which is Christmas Day.
 
-`=NETWORKDAYS(A1,DATE(YEAR(A1),12,31),H1:H2)`
+Using the standard US federal holiday schedule published by the [Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/), subtract Christmas Day from the 12 weekdays. That leaves 11 standard business days after December 15.
 
-Put Thanksgiving and Christmas Day in the holiday range, or the formula will count them as work days. The same result comes from our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}), which already removes the federal holidays for you.
+| **Remaining date range** | **Weekdays** | **Standard US business days** |
+|---|---|---|
+| Dec. 16–18 | 3 | 3 |
+| Dec. 19–25 | 5 | 4 |
+| Dec. 26–31 | 4 | 4 |
+| Total after Dec. 15 | 12 | 11 |
 
-## Week-by-week plan to year end
+A special [federal executive order dated December 11, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/), also provides for executive departments and agencies to close on December 24, subject to specified exceptions. If that additional closure applies to your schedule, the total in this example is 10 rather than 11. It is not a universal closure for private employers.
 
-Each checkpoint is one Friday with one job. If you miss one, pick the plan up at whatever week you are in.
+Use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) with your start date and December 31 as the end date. Leave inclusive counting off to exclude your start date, choose the federal holiday option if appropriate, and add your own excluded dates, such as company holidays or personal leave. If you have a nonstandard working week, adjust the count for your actual schedule separately.
 
-- **November 27, 34 days left:** Black Friday. Buy what is left on the list, then rest over Thanksgiving weekend.
-- **December 4, 27 days left:** put up decorations, send cards, confirm who is coming for New Year's Eve.
-- **December 11, 20 days left:** place final orders, check travel bookings, plan time off.
-- **December 18, 13 days left:** wrap gifts, confirm plans, buy food that keeps.
-- **December 25, 6 days left:** Christmas Day. Enjoy it, then do the final New Year prep in the week that follows.
+### Remaining weekends
 
-For the full New Year count and plan, read [How Many Days Until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }}). For the Christmas count, read [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }}). For the total days in the year, including leap years, read [How Many Days in a Year]({{ '/blog/how-many-days-in-a-year/' | relative_url }}).
+After December 15, 2026, there are two complete Saturday-and-Sunday weekends left: December 19–20 and December 26–27. That equals four weekend days. The general formula counts eligible dates, so it also works when a year ends in the middle of a weekend.
 
-## FAQ
+Do not multiply the number of complete weeks remaining by two to assume a weekend-day total. A partial week can contain an additional Saturday or Sunday, or neither.
 
-**How many days are left in the year?**
+## Days Left in 2026 by Month
 
-The live count at the top of this page gives the current number. As a dated example, it was 39 days on November 22, 2026, when December 31, 2026 was 39 days away and New Year 2027 was 40 days away.
+The following reference shows how many calendar dates remain after the first day of each month. The percentages represent the completed calendar days before that date. All values are for the 365-day year 2026.
 
-**How many business days are left in 2026?**
+| **Start date** | **Days after that date** | **Year complete at start** |
+|---|---|---|
+| January 1 | 364 | 0.0% |
+| February 1 | 333 | 8.5% |
+| March 1 | 305 | 16.2% |
+| April 1 | 274 | 24.7% |
+| May 1 | 244 | 32.9% |
+| June 1 | 213 | 41.4% |
+| July 1 | 183 | 49.6% |
+| August 1 | 152 | 58.1% |
+| September 1 | 121 | 66.6% |
+| October 1 | 91 | 74.8% |
+| November 1 | 60 | 83.3% |
+| December 1 | 30 | 91.5% |
 
-As a dated example, 27 US business days on November 22, 2026. That was the 29 weekdays left after that date, minus Thanksgiving on Thursday, November 26, and Christmas Day itself, Friday, December 25, a federal holiday.
+On the first day of any month, the main count excludes that date. Add one if you are planning tasks that can begin on the date shown. For 2027, which is also a common year, these first-of-month day counts and calendar percentages are identical. Leap years have a different total and an extra day in February.
 
-**What day of the year is it today?**
+## Days Left in the Year vs. Days Until New Year
 
-November 22, 2026 was day 326 of 365, so 89.3% of that year was done. It was ISO week 47 of 53.
+These two calculations use different end dates. The year-end count ends on December 31, while the countdown to New Year ends on January 1 of the following year.
 
-**How many weeks left in 2026?**
+On December 31, there are zero dates left after today in the current year. However, January 1 is one calendar day away. The distinction matters if a project must finish before the current year ends rather than at the start of the next one.
 
-As a dated example, 5 weeks and 4 days on November 22, 2026. ISO weeks 48 to 53 were left, 39 days in total.
+If you want a live clock showing hours, minutes and seconds until January 1, use our [New Year countdown]({{ '/blog/how-many-days-until-new-year/' | relative_url }}). That page also explains the midnight transition in different time zones.
 
-**Is December 31 a business day?**
+## How to Calculate the Days Left in Any Year
 
-Yes. December 31, 2026 is a Thursday and it is not a federal holiday, so it counts as a business day. January 1, 2027 is a federal holiday.
+The same method works for a historical date, today's date, or a date in the future.
+
+1. Choose the start date and identify its calendar year.
+1. Set December 31 of that same year as the end date.
+1. Subtract the start date from December 31. The result excludes the start date.
+1. Add one if you want to count the start date as an available day.
+
+For example, July 1 to December 31, 2026, contains 183 days after July 1. Counting July 1 as well gives 184. The [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) returns the elapsed-date result by default, with a separate inclusive option.
+
+## How to Calculate Year Progress and Remaining Days in Excel
+
+These formulas use Excel's [TODAY function](https://support.microsoft.com/en-us/excel/functions/today-function) to update the calculation when the workbook recalculates. They automatically account for leap years because the dates are constructed from the calendar year.
+
+Days left after today:
+
+=DATE(YEAR(TODAY()),12,31)-TODAY()
+
+Day of the year:
+
+=TODAY()-DATE(YEAR(TODAY()),1,1)+1
+
+Completed share of the year at the start of today:
+
+=(TODAY()-DATE(YEAR(TODAY()),1,1))/(DATE(YEAR(TODAY())+1,1,1)-DATE(YEAR(TODAY()),1,1))
+
+Format the first two results as numbers and the last result as a percentage. The percentage formula uses the number of completed calendar days, not the inclusive day number. Microsoft explains how TODAY refreshes with recalculation.
+
+For weekdays after today, use NETWORKDAYS. If the date is December 31, return zero instead of passing a reversed date range.
+
+=IF(TODAY()=DATE(YEAR(TODAY()),12,31),0,NETWORKDAYS(TODAY()+1,DATE(YEAR(TODAY()),12,31)))
+
+To exclude holidays, supply the dates in an additional argument to NETWORKDAYS, for example a range containing your observed federal or company holidays. Microsoft documents the [NETWORKDAYS function](https://support.microsoft.com/en-us/excel/functions/networkdays-function), including the optional holiday range. Keep the list current instead of assuming Excel automatically knows your employer's holiday schedule.
+
+## Use the Remaining Days for a Realistic Year-End Plan
+
+The number of dates left is most useful when you convert it into a schedule you can actually follow. Start with the deadline, then decide whether calendar days or business days are the relevant unit.
+
+- For a daily goal, divide the remaining task by the available calendar dates. A 160-page reading goal spread over the 16 dates after December 15 requires 10 pages per day.
+- For a work project, use the workdays available to you. Eleven standard US business days may become fewer after you account for personal leave or an additional office closure.
+- For a task requiring consecutive dates, count back from the deadline. A 14-day plan that includes December 31 must start no later than December 18 if every calendar date is usable.
+- Leave a buffer before the final date. A task due on December 31 may require completion earlier if you depend on another person's availability or a processing cutoff.
+
+To find the calendar date a certain number of days from now, use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}). Check the resulting year; a goal may extend into January even when the current year has only a few dates left.
+
+## Frequently Asked Questions
+
+**Does the number of days left in the year include today?**
+
+The main count excludes today. The inclusive count adds today back, so December 31 has zero days after today but one date remaining when you include December 31 itself.
+
+**How many days are left on January 1?**
+
+After January 1, 364 days remain in a common year and 365 in a leap year. Including January 1 gives the full 365 or 366 dates.
+
+**How can there be zero days left on December 31 when the year is not over?**
+
+There are no additional calendar dates after December 31 in that year. The current day is still in progress until midnight, which is why the inclusive count is one and date-based year progress has not yet reached 100%.
+
+**Is 2026 a leap year?**
+
+No. It contains 365 days. The next leap year is 2028, which includes February 29. Use the leap-year rules when calculating the day number and total length of a different year.
+
+**Do public holidays reduce the number of calendar days left?**
+
+No. Calendar days include holidays and weekends. Only a business-day or workday count excludes selected nonworking dates.
+
 
 ## Related guides
 
-- [How Many Days Until New Year 2027]({{ '/blog/how-many-days-until-new-year/' | relative_url }})
 - [How Many Days Until Christmas]({{ '/blog/how-many-days-until-christmas/' | relative_url }})
 - [How Many Days in a Year]({{ '/blog/how-many-days-in-a-year/' | relative_url }})
 - [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }})
