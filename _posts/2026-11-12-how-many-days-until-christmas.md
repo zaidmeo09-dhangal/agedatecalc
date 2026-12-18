@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "How Many Days Until Christmas? 2026 Countdown"
+title: How Many Days Until Christmas?
 slug: how-many-days-until-christmas
 date: '2026-11-12'
-last_modified_at: 2026-12-13
+last_modified_at: '2026-12-18'
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -11,140 +11,212 @@ tags:
 - days until Christmas
 - Christmas countdown
 - Christmas 2026
-primary_keyword: how many days until christmas
+
+primary_keyword: how many days until Christmas
 secondary_keywords:
-- days until Christmas 2026
-- Christmas countdown 2026
-- how many days till Christmas
-meta_title: "How Many Days Until Christmas? 2026 Countdown"
-meta_description: "Plan Christmas 2026 with calendar days, weekdays and business days left until December 25, plus Christmas dates from 2026 to 2030."
-excerpt: "Plan Christmas 2026 with calendar days, weekdays and business days left until December 25, plus Christmas dates from 2026 to 2030."
+- days until Christmas
+- Christmas countdown
+- how many sleeps until Christmas
+- how many weeks until Christmas
+- days until Christmas Eve
+- workdays until Christmas
+
+meta_title: How Many Days Until Christmas? Days, Weeks & Sleeps
+meta_description: See how many days, weeks and sleeps until Christmas. Check the live countdown, Christmas Eve, remaining workdays and upcoming Christmas dates.
+excerpt: See how many days, weeks and sleeps until Christmas. Check the live countdown, Christmas Eve, remaining workdays and upcoming Christmas dates.
 featured_image: /assets/images/how-many-days-until-christmas.webp
 image_alt: Pine branches, holly berries and eucalyptus arranged in a frame on a light background
-read_time: 6 min read
-faqs_raw: 'How many days until Christmas 2026?
+read_time: 11 min read
+faqs_raw: 'Does the countdown include today?
 
-  The number changes every day, so check the live Countdown Timer for the current count. As a dated example, it was 33 days on November 22, 2026. Christmas Day is Friday, December 25, 2026.
-
-  ---
-
-  How many weeks until Christmas 2026?
-
-  The live count at the top of this page gives the current number. As a dated example, on November 22, 2026 there were 4 full weeks and 5 days until Christmas, Friday, December 25, 2026.
+  No. Today is day zero. On December 24, there is one calendar day until Christmas Day. The live clock, however, still counts the time remaining today.
 
   ---
 
-  How many weekends are left until Christmas?
+  Why does the clock show fewer days than the calendar countdown?
 
-  8 weekend days, which is 4 Saturdays and 4 Sundays, between November 23 and December 25, 2026.
-
-  ---
-
-  What day of the week is Christmas 2026?
-
-  Friday. Christmas Day 2026 falls on Friday, December 25, 2026. Christmas 2027 falls on a Saturday and Christmas 2028 falls on a Monday.
+  The clock shows complete 24-hour periods plus hours, minutes and seconds. The calendar count compares dates, regardless of what time it is today. At noon on December 24 in a place without an offset change, Christmas is one calendar day away but only 12 hours away.
 
   ---
 
-  How many weekdays are left until Christmas?
+  What happens to the countdown on December 25?
 
-  From November 23 through December 25, 2026 there are 25 weekdays. Removing Thanksgiving on Thursday, November 26, 2026 and Christmas Day itself, Friday, December 25, leaves 23 business days.
-
-  ---
-
-  Is Christmas Day a federal holiday?
-
-  Yes. Christmas Day, December 25, is a US federal holiday. In 2026 it falls on a Friday, so federal offices close on Christmas Day itself.
+  The calendar count reaches zero and the page marks Christmas Day. On December 26, the countdown begins tracking December 25 of the following year.
 
   ---
 
-  How many days until Christmas 2027?
+  How many days are there between Thanksgiving and Christmas?
 
-  Christmas 2027 is Saturday, December 25, 2027. From November 22, 2026 that was 398 days away.'
+  In the United States, Thanksgiving is the fourth Thursday of November. In 2026, Thanksgiving falls on November 26, so Christmas comes 29 calendar days later. This interval varies by year because Thanksgiving moves while Christmas stays on December 25.
+
+  ---
+
+  How many days are there between Christmas and New Year''s Day?
+
+  There are seven calendar days between December 25 and January 1. Check the New Year countdown for the number of days remaining from your current date.'
 permalink: /blog/how-many-days-until-christmas/
 redirect_from:
-  - /blog/how-many-weeks-until-christmas/
+- /blog/how-many-weeks-until-christmas/
+
 tool_url: /countdown-timer/
 tool_name: Countdown Timer
 ---
 
 <div class="prose" markdown="1">
 
-On November 22, 2026, Christmas was **33 days away**. Christmas Day falls on **Friday, December 25, 2026**. That count is a dated example: it was correct on November 22, 2026, and it drops by one every day. For the live number, see the count below, or use our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}), which ticks down to Christmas in real time.
+As of December 18, 2026, there are 7 days until Christmas, or 1 week. Christmas Day is Friday, December 25, 2026. The countdown below updates using your local date and time.
+
+Whether you're counting sleeps with your family or working out how many days you have to finish your holiday preparations, the live figures below help you choose the right count.
+
+## Live Christmas Countdown
 
 <p id="xmas-live-count" class="result-note" style="text-align:center"><strong>Loading live count...</strong></p>
 
 <script>
 (function(){
   "use strict";
-  var now = new Date();
-  var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  var target = new Date(today.getFullYear(), 11, 25);
-  var diff = Math.round((target - today) / 86400000);
-  if(diff < 0){
-    target = new Date(today.getFullYear() + 1, 11, 25);
-    diff = Math.round((target - today) / 86400000);
+  var el=document.getElementById("xmas-live-count");
+  function tick(){
+    var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var target=new Date(today.getFullYear(),11,25);
+    if(today.getMonth()===11&&today.getDate()===25){el.innerHTML="<strong>Merry Christmas. Christmas Day is today.</strong>";return;}
+    if(target<today){target=new Date(today.getFullYear()+1,11,25);}
+    var diff=Math.round((target-today)/86400000);
+    var ms=target-now, s=Math.floor(ms/1000), d=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60), sec=s%60;
+    el.innerHTML="<strong>"+diff+(diff===1?" day":" days")+" until Christmas "+target.getFullYear()+" ("+Math.floor(diff/7)+(Math.floor(diff/7)===1?" week":" weeks")+" and "+(diff%7)+(diff%7===1?" day":" days")+"). Live clock: "+d+"d "+h+"h "+m+"m "+sec+"s.</strong>";
   }
-  var weeks = Math.floor(diff / 7);
-  var days = diff % 7;
-  var el = document.getElementById("xmas-live-count");
-  el.innerHTML = "<strong>" + diff + " days</strong> until Christmas " + target.getFullYear() + " (" + weeks + " weeks and " + days + " days)";
+  tick(); setInterval(tick,1000);
 })();
 </script>
 
-## How many days until Christmas 2026?
+### Christmas at a glance
 
-The short answer, worked from November 22, 2026, is 33 days. That is the calendar day count, and it is the number most people want. The rest of this guide breaks that worked example down, because a countdown and a work plan are not the same thing: in that example the calendar says 33 days, but only 23 of the days left are business days, and only 25 are weekdays.
+- **Calendar days left:** <span id="xmas-calendar-days-left">Loading</span>
+- **Weeks and days left:** <span id="xmas-weeks-and-days-left">Loading</span>
+- **Sleeps until Christmas:** <span id="xmas-sleeps-until-christmas">Loading</span>
+- **Weekdays left:** <span id="xmas-weekdays-left">Loading</span>
+- **Weekend days left:** <span id="xmas-weekend-days-left">Loading</span>
+- **US business days left** (standard observed federal holidays excluded): <span id="xmas-us-business-days-left-standard-observed-federal-holidays-excluded">Loading</span>
+- **Days until Christmas Eve:** <span id="xmas-days-until-christmas-eve">Loading</span>
 
-## Using the three counts
+The calendar counts exclude today and include the target date. Sleeps count the nights from tonight through Christmas Eve. The clock measures the actual time remaining until December 25 begins in your time zone.
 
-Each count fits a different job. Use the calendar day count for the countdown itself, for advent calendars, and for travel plans, because those run on calendar days. Use the weekday count for school and office planning, since classes and most offices run Monday to Friday. Use the business day count for shipping, payroll, and deadlines, since those stop on weekends and on Thanksgiving.
+<script>
+(function(){
+  "use strict";
+  var now=new Date(), today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var target=new Date(today.getFullYear(),11,25);
+  if(target<today){target=new Date(today.getFullYear()+1,11,25);}
+  var diff=Math.round((target-today)/86400000), weekdays=0, weekend=0, business=0;
+  for(var i=1;i<=diff;i++){var d=new Date(today.getFullYear(),today.getMonth(),today.getDate()+i);var wd=d.getDay();
+    if(wd===0||wd===6){weekend++;}else{weekdays++; var hol={"2026-11-26":1,"2026-12-25":1,"2027-1-1":1,"2027-1-18":1,"2027-2-15":1,"2027-5-31":1,"2027-6-18":1,"2027-7-5":1,"2027-9-6":1,"2027-10-11":1,"2027-11-11":1,"2027-11-25":1,"2027-12-24":1,"2027-12-31":1};
+    var key=d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+    if(!hol[key]){business++;}}}
+  function set(id,v){var el=document.getElementById(id); if(el){el.textContent=v;}}
+  set("xmas-calendar-days-left",diff);
+  set("xmas-weeks-and-days-left",Math.floor(diff/7)+" weeks and "+(diff%7)+" days");
+  set("xmas-sleeps-until-christmas",diff);
+  set("xmas-weekdays-left",weekdays);
+  set("xmas-weekend-days-left",weekend);
+  set("xmas-us-business-days-left-standard-observed-federal-holidays-excluded",business);
+  set("xmas-days-until-christmas-eve",Math.max(diff-1,0));
+})();
+</script>
 
-A common mistake is to plan a delivery on calendar days and miss the holiday. December 25 is a Friday in 2026 and a federal holiday, so a five business day shipment sent in the last week before Christmas crosses the holiday and the weekend. Count business days for anything with a promised date, and count calendar days only for the countdown itself.
+## How Many Hours, Minutes and Seconds Until Christmas?
 
-## Calendar days, weekdays and business days in the dated example
+The live clock at the top of this page measures the time until 12:00 AM on December 25, when Christmas Day begins. It breaks the remaining time into full days, hours, minutes, and seconds rather than rounding to the next calendar date.
 
-The answer depends on what you are counting. All three counts below start from November 22, 2026:
+For example, at 6:00 PM on December 24, Christmas is still one calendar day away. In a location without a clock change that evening, the live countdown has 6 hours, 360 minutes, or 21,600 seconds left.
 
-| Count | What it measures | Days left |
+If you need to count down to breakfast, a gift exchange, or a family video call instead of midnight, choose the exact date and time in the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}). Confirm your device's local time zone before starting.
+
+### Christmas in different time zones
+
+Christmas begins at local midnight, not at one simultaneous moment around the world. For example, when it reaches midnight on December 25 in New York, it is still 9:00 PM on December 24 in Los Angeles. If you are coordinating a celebration between cities, use the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) to find the equivalent local time.
+
+## How Many Weeks Until Christmas?
+
+A full week contains seven days. Divide the days remaining by seven to find the number of complete weeks and the leftover days. For example, 10 days until Christmas means 1 week and 3 days, not two full weeks.
+
+### Christmas countdown dates and milestones
+
+Use this reference to find the number of days left on common dates before Christmas. These month-and-day intervals are the same every year. The table counts the difference from the date shown to December 25.
+
+| **Starting date** | **Days left** | **Weeks and days** |
 |---|---|---|
-| Calendar days until Christmas Day | November 22 to December 25, 2026 | 33 |
-| Calendar days before Christmas | November 23 to December 24, 2026 | 32 |
-| Weekdays | Monday to Friday, November 23 to December 25, 2026 | 25 |
-| Business days | Weekdays minus Thanksgiving, November 26, 2026, and Christmas Day | 23 |
+| **September 26** | **90** | **12 weeks, 6 days** |
+| **October 26** | **60** | **8 weeks, 4 days** |
+| **November 25** | **30** | **4 weeks, 2 days** |
+| **December 1** | **24** | **3 weeks, 3 days** |
+| **December 4** | **21** | **3 weeks** |
+| **December 11** | **14** | **2 weeks** |
+| **December 18** | **7** | **1 week** |
+| **December 24** | **1** | **1 day** |
+| **December 25** | **0** | **Christmas Day** |
 
-The 33 counts every day up to and including Christmas Day. The 32 counts only the days before it. Of those 32 days, 24 are weekdays and 8 are weekend days. Thanksgiving falls on Thursday, November 26, 2026, so removing it from the weekdays, and removing Christmas Day itself, leaves 23 business days for shopping, shipping, and work before Christmas. For the shopping count alone, see [how many shopping days until Christmas 2026]({{ '/blog/how-many-shopping-days-until-christmas-2026/' | relative_url }}), which counts the Monday to Saturday shopping days through Christmas Eve and gives the USPS mail-by dates.
+If you need an uninterrupted week for travel or preparations, use the full-week count rather than rounding the countdown up.
+
+## How Many Sleeps Until Christmas?
+
+A sleep means one night before Christmas morning. Tonight is the first sleep, and Christmas Eve is the last. Under this convention, the number of sleeps equals the number of calendar days remaining.
+
+For example, on December 22, there are three sleeps left: the nights of December 22, 23, and 24. On Christmas Eve, there is one sleep left. On Christmas Day, there are none.
+
+## How Many Working Days Until Christmas?
+
+Calendar days tell you how long you have to wait. Working days are more useful when you need to finish a project, arrange a delivery, or request time off. Which count applies depends on your schedule.
+
+- **Calendar days:** Every day after the starting date, including Saturdays, Sundays, and holidays.
+- **Weekdays:** Monday through Friday, even when a holiday falls on one of those days.
+- **Standard US business days:** Monday through Friday, excluding regularly scheduled observed US federal holidays.
+
+For example, from December 15 through December 25, 2026, excluding December 15, there are 10 calendar days, 8 weekdays, and 7 standard US business days. Christmas Day accounts for the difference between the weekday and standard business-day counts.
+
+The regularly scheduled federal holidays come from the [US Office of Personnel Management (OPM)](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/). Private employers, schools, delivery companies, and government agencies may observe additional closures or follow different schedules.
+
+### Christmas Eve closure in 2026
+
+A [December 11, 2026 executive order](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/) directs federal executive departments and agencies to close on Thursday, December 24, subject to exceptions for essential operations. If that additional closure applies to your work schedule, the December 15 to December 25 example has 6 business days instead of 7. It does not make Christmas Eve a regularly scheduled annual federal holiday or automatically close private businesses.
+
+Use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) with the actual dates and select Exclude US Federal Holidays. Add any additional days off, such as December 24, to the custom holidays field when they apply to you.
+
+## How Many Weekends Are Left Until Christmas?
+
+If you work during the week, the number of weekends left may be more useful than the total day count. A weekend day is an individual Saturday or Sunday. A full weekend is a Saturday and the following Sunday that both fall within the remaining date range.
+
+For example, on December 15, 2026, there is one complete weekend before Christmas: Saturday, December 19, and Sunday, December 20. That gives you two weekend days. If you check the countdown on a Saturday afternoon, the remaining weekend-day count excludes that Saturday, even though you still have some time left that day.
+
+Use the weekend-day total above to plan your remaining days off. Check the calendar for complete weekends if you need two consecutive days for travel or a longer task.
+
+## How Many Days Until Christmas Eve?
+
+Christmas Eve is December 24, the day before Christmas Day. It falls on Thursday in 2026. Before Christmas Eve, its calendar countdown is one day shorter than the Christmas Day countdown.
+
+For gift shopping, December 24 is often the more practical target. The number of shopping days is not necessarily the same as the number of business days: many stores open on weekends. See our guide to [shopping days until Christmas 2026]({{ '/blog/how-many-shopping-days-until-christmas-2026/' | relative_url }}) for a separate counting method. Check your retailer or carrier for actual opening hours and delivery deadlines.
 
 <img src="{{ '/assets/images/how-many-days-until-christmas-stocking.webp' | relative_url }}" alt="A red Christmas stocking and shiny red ornaments hanging on a Christmas tree" width="1200" height="630" loading="lazy">
 
-If you are planning deliveries, the business day count is the one that matters. A parcel that needs 5 business days and is sent on Monday, December 21, 2026 uses December 21, 22, 23, 24, and 28, because Christmas Day itself is a federal holiday and December 26 and 27 are weekend days.
+## Plan Your Remaining Time Before Christmas
 
-## Full weeks vs leftover days: how the count works
+Once you know how many days are left, work backward from the date you actually need something completed. Christmas Day may not be your deadline if you need to mail a gift, travel on Christmas Eve, or finish work before an office closes.
 
-Divide the days left by 7. The whole number is the full weeks, and the remainder is the leftover days. From November 22, 2026: 33 days divided by 7 is 4, with 5 left over. So the answer is 4 full weeks and 5 days.
+- **Four weeks or more:** Set your budget, book travel if needed, and identify orders with long lead times.
+- **Two to three weeks:** Confirm family plans, check delivery estimates, and schedule any work that needs several business days.
+- **One week:** Complete tasks that depend on retailers or businesses being open. Check whether a holiday closure affects your schedule.
+- **Christmas Eve:** Focus on local pickup or preparation, and double-check opening hours instead of relying on a normal weekday schedule.
 
-The same method works from any date. From December 1, 2026, Christmas is 24 days away. 24 divided by 7 is 3, with 3 left over, so that is 3 full weeks and 3 days. Check any date with our [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}): enter the date and December 25, 2026, and it gives the exact day count.
+For instance, if a retailer tells you an order needs five business days, start with its actual ordering cutoff and count forward through the eligible dates. Do not assume five calendar days will be enough. Holidays, processing times, and carrier schedules can change the delivery date.
 
-A common mistake is to round up. 33 days is not 5 weeks. It is 4 full weeks and 5 days, and the 5 leftover days matter, because they hold the last weekend before Christmas.
+If you need to identify a date a certain number of calendar days before Christmas, use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}). Enter December 25 as the starting date, select Days, and choose Ago.
 
-## Week by week plan to Christmas
+<img src="{{ '/assets/images/how-many-days-until-christmas-lights.webp' | relative_url }}" alt="A gold glitter Christmas ornament hanging on a tree branch with warm lights glowing behind it" width="1200" height="630" loading="lazy">
 
-Four checkpoints, one per Friday, counted from the November 22, 2026 example:
+## When Is Christmas in the Coming Years?
 
-| Checkpoint | Date | Weeks to go | Do this |
-|---|---|---|---|
-| Friday | November 27 | 4 weeks to go | Order gifts that ship. November 27 is Black Friday in 2026. |
-| Friday | December 4 | 3 weeks to go | Send parcels. Check your carrier's Christmas cut-off before you ship. |
-| Friday | December 11 | 2 weeks to go | Wrap gifts and confirm travel plans. |
-| Friday | December 18 | 1 week to go | Final shopping, groceries and cooking prep. |
+Christmas Day falls on December 25 in the Gregorian calendar. The weekday changes from year to year, as shown below.
 
-The plan works because each checkpoint is a Friday, the same day the week count drops. Miss a Friday and the next one is a week closer.
-
-## Christmas dates 2026 to 2030
-
-Christmas always falls on December 25, but the weekday moves every year:
-
-| Year | Christmas Day | Weekday |
+| **Year** | **Christmas Day** | **Weekday** |
 |---|---|---|
 | 2026 | December 25 | Friday |
 | 2027 | December 25 | Saturday |
@@ -152,51 +224,55 @@ Christmas always falls on December 25, but the weekday moves every year:
 | 2029 | December 25 | Tuesday |
 | 2030 | December 25 | Wednesday |
 
-Christmas 2027 falls on a Saturday, which means the federal observance moves to Friday, December 24, 2027. From November 22, 2026, Christmas 2027 was 398 days away. Christmas 2028 falls on a Monday, the first Monday Christmas since 2023.
+When Christmas falls on a Saturday or Sunday, the standard observed federal holiday for most federal employees is the preceding Friday or following Monday, respectively. For example, Christmas Day 2027 falls on a Saturday, so the standard federal observance is Friday, December 24. The actual Christmas date remains December 25.
 
-Christmas Eve is Thursday, December 24, 2026, which is 32 days after November 22, 2026. Advent in 2026 begins on Sunday, November 29, 2026, the fourth Sunday before Christmas.
+## How to Calculate Days Until Christmas
 
-<img src="{{ '/assets/images/how-many-days-until-christmas-lights.webp' | relative_url }}" alt="A gold glitter Christmas ornament hanging on a tree branch with warm lights glowing behind it" width="1200" height="630" loading="lazy">
+Follow these steps to calculate the countdown for any calendar date:
 
-## How to count the days yourself
+1. Write down the starting date. Use today's local date if you want the current count.
+1. Choose December 25 of the same year if the holiday has not passed. Otherwise, choose December 25 of the following year.
+1. Find the difference between the two calendar dates, treating the starting date as day zero.
+1. For weeks, divide the result by seven and keep the remainder as days. To find workdays, exclude the weekends and holidays that apply to your schedule.
 
-Pick the method that fits the question you are asking:
+For example, from December 18 to December 25, the difference is seven calendar days. You can use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) to check the interval without including both endpoints.
 
-1. **Calendar days:** subtract today's date from December 25. December 25, 2026 minus November 22, 2026 is 33 days.
-2. **Weekdays:** count Monday to Friday only, and skip Saturdays and Sundays.
-3. **Business days:** count weekdays, then remove Thanksgiving and any other holiday your office observes. Read our guide [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }}) for the full method with a worked example.
+Do not simply divide the remaining seconds by 86,400 to calculate calendar days. A daylight saving transition or a partly elapsed day can make the elapsed-time count different from the calendar count.
 
-The fastest way is our [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}). Enter today's date and December 25, 2026 and it gives the exact day count, or read [How to Count Days Between Two Dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }}) to do it by hand.
+## How to Make a Christmas Countdown in Excel
 
-## FAQ
+If you keep a holiday planning spreadsheet, you can calculate the days until Christmas with a formula that automatically moves to next year's holiday after December 25.
 
-**How many days until Christmas 2026?**
+Enter this formula in a cell:
 
-The number changes every day, so check the live Countdown Timer for the current count. As a dated example, it was 33 days on November 22, 2026. Christmas Day is Friday, December 25, 2026.
+=DATE(YEAR(TODAY())+IF(TODAY()>DATE(YEAR(TODAY()),12,25),1,0),12,25)-TODAY()
 
-**How many weeks until Christmas 2026?**
+Format the result as a whole number rather than a date. The formula uses Excel's [TODAY function](https://support.microsoft.com/en-us/excel/functions/today-function) to find the current date and its [DATE function](https://support.microsoft.com/en-us/excel/functions/date-function) to construct the next Christmas date.
 
-The live count at the top of this page gives the current number. As a dated example, on November 22, 2026 there were 4 full weeks and 5 days until Christmas, Friday, December 25, 2026.
+On December 24 the result is 1, on December 25 it is 0, and on December 26 it switches to the following year's Christmas. In Excel, the date refreshes when the workbook recalculates. It is not a continuously ticking clock.
 
-**How many weekends are left until Christmas?**
+## Frequently Asked Questions
 
-8 weekend days, which is 4 Saturdays and 4 Sundays, between November 23 and December 25, 2026.
+**Does the countdown include today?**
 
-**What day of the week is Christmas 2026?**
+No. Today is day zero. On December 24, there is one calendar day until Christmas Day. The live clock, however, still counts the time remaining today.
 
-Friday. Christmas Day 2026 falls on Friday, December 25, 2026. Christmas 2027 falls on a Saturday and Christmas 2028 falls on a Monday.
+**Why does the clock show fewer days than the calendar countdown?**
 
-**How many weekdays are left until Christmas?**
+The clock shows complete 24-hour periods plus hours, minutes and seconds. The calendar count compares dates, regardless of what time it is today. At noon on December 24 in a place without an offset change, Christmas is one calendar day away but only 12 hours away.
 
-From November 23 through December 25, 2026 there are 25 weekdays. Removing Thanksgiving on Thursday, November 26, 2026 and Christmas Day itself, Friday, December 25, leaves 23 business days.
+**What happens to the countdown on December 25?**
 
-**Is Christmas Day a federal holiday?**
+The calendar count reaches zero and the page marks Christmas Day. On December 26, the countdown begins tracking December 25 of the following year.
 
-Yes. Christmas Day, December 25, is a US federal holiday. In 2026 it falls on a Friday, so federal offices close on Christmas Day itself.
+**How many days are there between Thanksgiving and Christmas?**
 
-**How many days until Christmas 2027?**
+In the United States, Thanksgiving is the fourth Thursday of November. In 2026, Thanksgiving falls on November 26, so Christmas comes 29 calendar days later. This interval varies by year because Thanksgiving moves while Christmas stays on December 25.
 
-Christmas 2027 is Saturday, December 25, 2027. From November 22, 2026 that was 398 days away.
+**How many days are there between Christmas and New Year's Day?**
+
+There are seven calendar days between December 25 and January 1. Check the [New Year countdown]({{ '/blog/how-many-days-until-new-year/' | relative_url }}) for the number of days remaining from your current date.
+
 
 ## Related guides
 
