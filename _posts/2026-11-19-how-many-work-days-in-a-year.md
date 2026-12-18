@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "How Many Work Days in a Year? 2026 US Count"
+title: How Many Work Days in a Year?
 slug: how-many-work-days-in-a-year
 date: '2026-11-19'
-last_modified_at: 2026-12-13
+last_modified_at: '2026-12-18'
 status: Published
 author: Daniel Carter
 category: Business Days
@@ -12,51 +12,48 @@ tags:
 - business days in a year
 - working days 2026
 - PTO math
+
 primary_keyword: how many work days in a year
 secondary_keywords:
-- how many business days in a year
 - how many working days in a year
-- how many work days have i worked this year
-- days worked calculator
-meta_title: "How Many Work Days in a Year? 2026 US Count"
-meta_description: "How many work days are in a year in the US? Year and month tables for 2026 and 2027, the 260 mistake, PTO math and work hours, with a worked example."
-excerpt: "How many work days are in a year in the US? Year and month tables for 2026 and 2027, the 260 mistake, PTO math and work hours, with a worked example."
+- business days in 2027
+- work days in 2026
+- annual working hours
+- working days per month
+
+meta_title: How Many Work Days in a Year? 2027 US Count
+meta_description: Find the working days and hours in 2027 and 2026. Compare weekdays, US federal holidays, monthly totals and formulas for your own schedule.
+excerpt: Find the working days and hours in 2027 and 2026. Compare weekdays, US federal holidays, monthly totals and formulas for your own schedule.
 featured_image: /assets/images/how-many-work-days-in-a-year.webp
 image_alt: A wooden office desk with a laptop, a handwritten planner showing daily work entries, a smartphone and a pen
-read_time: 7 min read
-faqs_raw: 'How many work days are in a year?
+read_time: 8 min read
+faqs_raw: 'How many business days are in 2027 in the United States?
 
-  250 work days in the US in 2026: 261 weekdays minus 11 federal holidays. 2027 has 249 work days, and 2028 has 250.
-
-  ---
-
-  How many weekdays are in a year?
-
-  261 weekdays in 2026 and 2027, and 260 weekdays in the leap year 2028.
+  There are 249 under the standard Monday-through-Friday federal holiday calendar, which includes the observed New Year''s Day 2028 holiday on December 31, 2027.
 
   ---
 
-  How many business days are in a year?
+  Is a year always 260 working days?
 
-  250 business days in the US in 2026. Business days and work days mean the same thing here: weekdays minus federal holidays.
-
-  ---
-
-  How many work days have I worked so far this year?
-
-  As a dated example, 223 business days from January 1 to November 22, 2026: 231 weekdays minus 8 federal holidays, with 27 work days left in that year after November 22. For the current count, enter January 1 and today in the Business Days Calculator.
+  No. A full year has 260 to 262 weekdays before holidays. The exact value depends on the year length and the weekdays at its boundaries.
 
   ---
 
-  How many work days are there in 2027?
+  How many weeks does a full-time employee work in a year?
 
-  249 work days. 2027 has 261 weekdays, but 12 observed holidays fall inside the year, because Christmas and New Year 2028 both fall on Saturdays.
+  A five-day schedule has about 52 weeks of potential work, but holidays and leave reduce actual working dates. Divide the eligible workday total by five if you want equivalent five-day workweeks.
 
   ---
 
-  Does every company observe all 11 federal holidays?
+  Does a paid holiday count as a day worked?
 
-  No. Federal holidays are days off for federal offices. Private employers choose their own holiday list, so your own count can differ. Use 250 as the standard US baseline, then adjust for your employer. The UK figure is different, about 253 days.'
+  Not necessarily. A holiday can be paid without work taking place. Define whether your calculation is for attendance, available workdays or payroll.
+
+  ---
+
+  How many business days are in a typical month?
+
+  A calendar month contains 20 to 23 weekdays, before holidays. The number of business days is lower when eligible holiday dates occur. Use the monthly table for a precise year.'
 permalink: /blog/how-many-work-days-in-a-year/
 tool_url: /business-days-calculator/
 tool_name: Business Days Calculator
@@ -64,138 +61,172 @@ tool_name: Business Days Calculator
 
 <div class="prose" markdown="1">
 
-A year has **250 work days in the US in 2026**: 261 weekdays minus 11 federal holidays. Work days and business days mean the same thing in this post: a weekday that is not a federal holiday. The rest of this post shows the working, the year and month tables, and the PTO and hours math. Check any date range yourself on our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}), which counts business days between two dates and removes federal holidays for you.
+A typical year contains 260 to 262 Monday-through-Friday weekdays before holidays. In 2027, there are 261 weekdays and 249 standard US business days after excluding 12 observed federal holiday dates that fall in the calendar year. In 2026, there are 261 weekdays and 250 standard US business days.
 
-## Why 260 is the wrong answer
+Why does 2027 have 12 observed holiday dates when there are 11 recurring federal holidays? New Year's Day 2028 falls on a Saturday and is normally observed on Friday, December 31, 2027. That extra observed date affects the calendar-year total.
 
-The number 260 appears on page after page about work days, and it is wrong for the US in 2026. It comes from a rough estimate: 52 weeks times 5 weekdays equals 260. That estimate forgets two things: 2026 has 261 weekdays, not 260, because a 365 day year is 52 weeks plus one extra day, and in 2026 that extra day is Thursday, January 1; and the 260 figure never removes any holidays, even though 11 federal holidays fall inside the year.
+The answer for your own workplace may differ. This guide separates weekday counts, scheduled federal holidays, additional closures and actual days worked.
 
-The honest arithmetic is 261 minus 11 equals 250. Any page that gives 260 is quoting the weekday estimate before holidays are removed, and it is 10 days too high.
+## Working Days in 2026 and 2027 at a Glance
 
-## The formula
-
-Work days equal calendar days minus weekend days minus holidays minus time off:
-
-- Start with 365 calendar days, or 366 in a leap year.
-- Remove weekend days: 104 Saturdays and Sundays in a normal year.
-- Remove the 11 federal holidays, counting each one on the weekday it is observed.
-- Remove your own paid time off to get your personal work days.
-
-For 2026: 365 minus 104 weekend days equals 261 weekdays, then 261 minus 11 federal holidays equals 250 work days. The federal holiday list comes from the [Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/). Its observed-day rule is what moves the count: a holiday on a Saturday is observed on the Friday before it, and a holiday on a Sunday is observed on the Monday after it. So Independence Day 2026 is observed on Friday, July 3, Christmas 2027 on Friday, December 24, and New Year 2028 on Friday, December 31, 2027, which is why 2027 loses an extra day.
-
-## Work days in each year, 2024 to 2030
-
-| Year | Weekdays | Federal holidays observed | Work days |
+| **Year** | **Weekdays** | **Regular observed holidays** | **Standard US business days** |
 |---|---|---|---|
-| 2024 | 262 | 11 | 251 |
-| 2025 | 261 | 11 | 250 |
 | 2026 | 261 | 11 | 250 |
 | 2027 | 261 | 12 | 249 |
-| 2028 | 260 | 10 | 250 |
-| 2029 | 261 | 11 | 250 |
-| 2030 | 261 | 11 | 250 |
 
-Every row was recomputed from the calendar, not copied. The two unusual years are 2027 and 2028. In 2027, 12 observed holidays fall inside the year, so the count drops to 249 even though the weekday count is the usual 261. The extra day is December 31, 2027, the observed day for New Year 2028, which falls on a Saturday. In 2028, the count stays at 250 even though it is a leap year: both extra days fall on the weekend, so the weekday count drops to 260, and only 10 holidays are observed inside the year.
+The regularly scheduled federal-holiday totals come from the [Office of Personnel Management's US federal holiday calendar](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/), including the observed New Year's Day 2028 date. December 24, 2026 was also designated a special closure for federal executive departments and agencies, subject to exceptions, under the [December 11 executive order](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/). For workers affected by that extra closure, the comparable 2026 total is 249 workdays.
 
-## Work days in each month of 2026
+## Why 52 Weeks Times Five Does Not Always Give the Right Answer
 
-| Month | Weekdays | Federal holidays | Work days |
+Fifty-two complete weeks contain 364 calendar days, including 260 weekdays and 104 weekend days. A common year contains 365 days, and a leap year contains 366, so one or two extra dates remain.
+
+- A common year has 260 weekdays if its extra date is a weekend day, or 261 if it is a weekday.
+- A leap year can have 260, 261, or 262 weekdays, depending on where its two extra dates fall.
+- Public holidays and personal leave are separate exclusions from the weekday total.
+
+The calculation 52 × 5 = 260 is a useful approximation, not an exact universal answer. Use the year and schedule you actually need. For the distinction between 365 and 366 dates, see [what is a leap year]({{ '/blog/what-is-a-leap-year/' | relative_url }}).
+
+## Working Days by Month in 2027
+
+The table includes every calendar date in each month. Business days exclude Saturday, Sunday and the regular federal holidays on their observed dates. No additional employer-specific closures are assumed.
+
+| **Month** | **Weekdays** | **Standard business days** | **Hours at 8/day** |
 |---|---|---|---|
-| January | 22 | 2 | 20 |
-| February | 20 | 1 | 19 |
-| March | 22 | 0 | 22 |
-| April | 22 | 0 | 22 |
-| May | 21 | 1 | 20 |
-| June | 22 | 1 | 21 |
-| July | 23 | 1 | 22 |
-| August | 21 | 0 | 21 |
-| September | 22 | 1 | 21 |
-| October | 22 | 1 | 21 |
-| November | 21 | 2 | 19 |
-| December | 23 | 1 | 22 |
-| Total | 261 | 11 | 250 |
+| January | 21 | 19 | 152 |
+| February | 20 | 19 | 152 |
+| March | 23 | 23 | 184 |
+| April | 22 | 22 | 176 |
+| May | 21 | 20 | 160 |
+| June | 22 | 21 | 168 |
+| July | 22 | 21 | 168 |
+| August | 22 | 22 | 176 |
+| September | 22 | 21 | 168 |
+| October | 21 | 20 | 160 |
+| November | 22 | 20 | 160 |
+| December | 23 | 21 | 168 |
+| Total | 261 | 249 | 1,992 |
 
-November ties February as the shortest working month of 2026, with 19 work days each. November loses Veterans Day on November 11 and Thanksgiving on November 26; February loses Presidents Day on February 16 but starts with only 20 weekdays. March, April, July and December tie as the longest working months at 22 each. Use this table for payroll, billing and project planning: the gap between the shortest and longest month is three full work days.
+March has 23 business days, the largest monthly total under this schedule. January and February each have 19. December has 21 because both Christmas Day 2027 and New Year's Day 2028 are observed on Fridays during December.
 
-## Work days in each month of 2027
+For budgeting, 249 days divided by 12 months is 20.75 standard business days per month on average. Do not treat that average as the exact count for an individual month.
 
-| Month | Weekdays | Federal holidays | Work days |
-|---|---|---|---|
-| January | 21 | 2 | 19 |
-| February | 20 | 1 | 19 |
-| March | 23 | 0 | 23 |
-| April | 22 | 0 | 22 |
-| May | 21 | 1 | 20 |
-| June | 22 | 1 | 21 |
-| July | 22 | 1 | 21 |
-| August | 22 | 0 | 22 |
-| September | 22 | 1 | 21 |
-| October | 21 | 1 | 20 |
-| November | 22 | 2 | 20 |
-| December | 23 | 2 | 21 |
-| Total | 261 | 12 | 249 |
+## Working Days by Month in 2026
 
-December 2027 shows the 2027 quirk: 23 weekdays, but two days lost to Christmas observed on Friday, December 24, and New Year observed on Friday, December 31, leaving 21 work days. March 2027 is the longest working month of the year at 23, with 23 weekdays and no federal holiday at all.
+For comparison, the 2026 calendar contains the following weekdays and standard US business days.
 
-## Work days so far in 2026: the November 22 example
+| **Month** | **Weekdays** | **Standard business days** |
+|---|---|---|
+| January | 22 | 20 |
+| February | 20 | 19 |
+| March | 22 | 22 |
+| April | 22 | 22 |
+| May | 21 | 20 |
+| June | 22 | 21 |
+| July | 23 | 22 |
+| August | 21 | 21 |
+| September | 22 | 21 |
+| October | 22 | 21 |
+| November | 21 | 19 |
+| December | 23 | 22 |
+| Total | 261 | 250 |
 
-From January 1 to November 22, 2026, there were 223 business days: 231 weekdays minus 8 federal holidays (Martin Luther King Jr. Day, Presidents Day, Memorial Day, Juneteenth, Independence Day observed on July 3, Labor Day, Columbus Day and Veterans Day).
+December 2026 has 22 standard business days, or 21 where the additional federal Christmas Eve closure applies. See the [December 2026 business day breakdown]({{ '/blog/how-many-business-days-in-december-2026/' | relative_url }}) for the weekly and remaining-day counts.
 
-That count is dated November 22, 2026, and it grows by one on every weekday. Check the live count on our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) if you are reading this later. The same tool works as a days worked calculator: enter January 1 and any date, and it gives the business days between them. You can also check any two dates with our [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+## US Federal Holidays Affecting 2027
 
-There were 27 work days left in that year after November 22: 5 in the rest of November and 22 in December. Thanksgiving on November 26 and Christmas Day on December 25 were the only holidays still to come at that date.
+Observed dates matter more than the nominal holiday date when counting a Monday-through-Friday work schedule. The usual federal convention moves a Saturday holiday to the preceding Friday, and a Sunday holiday to the following Monday, for most federal employees.
 
-## PTO math
-
-Your own work days are 250 minus the paid time off you take:
-
-| PTO days taken | Your work days in 2026 |
+| **Observed date in 2027** | **Holiday** |
 |---|---|
-| 0 | 250 |
-| 5 | 245 |
-| 10 | 240 |
-| 15 | 235 |
-| 20 | 230 |
+| Jan. 1 | New Year's Day |
+| Jan. 18 | Martin Luther King Jr. Day |
+| Feb. 15 | Washington's Birthday |
+| May 31 | Memorial Day |
+| June 18 | Juneteenth (observed) |
+| July 5 | Independence Day (observed) |
+| Sept. 6 | Labor Day |
+| Oct. 11 | Columbus Day |
+| Nov. 11 | Veterans Day |
+| Nov. 25 | Thanksgiving |
+| Dec. 24 | Christmas (observed) |
+| Dec. 31 | New Year's Day 2028 (observed) |
 
-The average US worker gets 11 vacation days after one year of service, according to the Bureau of Labor Statistics National Compensation Survey. At that average, the typical worker actually works 239 days in 2026: 250 minus 11. The same subtraction works for any year: a worker who takes 20 days of PTO in 2027 works 229 days, because 2027 starts at 249, not 250.
+This list contains 12 observed holiday dates within 2027 because it includes New Year's Day 2028. Inauguration Day is not a nationwide recurring holiday; certain federal employees have additional applicable rules. Private employers and state or local government offices may use different holiday calendars.
 
-## Work hours in a year: 2,080 or 2,000?
+## How Many Working Hours Are in a Year?
 
-Payroll uses 2,080 hours: 52 weeks times 40 hours. The calendar says 2,000 hours: 250 work days times 8 hours. The gap is 80 hours, or 10 work days: payroll counts 260 weekdays, 52 weeks times 5, while the calendar has 261 weekdays minus 11 holidays, which is 250. Dividing a salary by 2,000 instead of 2,080 overstates the hourly rate by 4 percent. For 2027 the calendar figure is 1,992 hours, and for 2028 it is 2,000 hours again.
+An eight-hour daily schedule makes the conversion straightforward: multiply eligible workdays by eight. A standard 2027 schedule with 249 business days has 1,992 scheduled hours. Before holidays, 261 weekdays have 2,088 hours.
 
-## Part-time and 4-day weeks
+| **Schedule** | **Days** | **Hours at 8/day** |
+|---|---|---|
+| 2027 weekdays only | 261 | 2,088 |
+| 2027 standard business days | 249 | 1,992 |
+| 2026 standard business days | 250 | 2,000 |
+| 2026 with additional Dec. 24 closure | 249 | 1,992 |
 
-A 4-day week in 2026 gives about 200 work days, but the exact figure depends on which weekday is the day off: 203 days with Monday off, 198 with Tuesday off, 199 with Wednesday or Thursday off, and 201 with Friday off. The day off matters because holidays are not spread evenly across weekdays: Friday holds three of the 2026 holidays in their observed form, so a Friday off wastes fewer work days than a Tuesday off. The range is only 5 days, from 198 to 203, so use 200 as the planning figure and the exact number only when the contract needs it.
+The often-used figure of 2,080 hours is 40 hours multiplied by 52 weeks. It is a conventional annualization figure, not an exact annual calendar-hour total. Actual payroll and worked hours can depend on leave, overtime, paid holidays, breaks, and the pay period structure.
 
-## FAQ
+## How to Calculate Working Days for Your Own Year
 
-**How many work days are in a year?**
+Use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) when you want the count for a specific year or interval.
 
-250 work days in the US in 2026: 261 weekdays minus 11 federal holidays. 2027 has 249 work days, and 2028 has 250.
+1. Enter January 1 and December 31 of the year you want to measure.
+1. Select the option to count both start and end dates. Otherwise, an eligible January 1 would be omitted.
+1. Choose the US federal holiday option if it matches your schedule.
+1. Add company closures, personal leave or other excluded dates where appropriate.
+1. Review the weekday, holiday and business-day breakdown before using the result.
 
-**How many weekdays are in a year?**
+An excluded date should be deducted only once. If a personal leave date overlaps a weekend or federal holiday, it does not reduce the business-day count again. For a complete year of 2027 under the standard model, the expected result is 249.
 
-261 weekdays in 2026 and 2027, and 260 weekdays in the leap year 2028.
+For a manual interval method, read [how to count business days between two dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }}).
 
-**How many business days are in a year?**
+## Calculate Annual Workdays in Excel
 
-250 business days in the US in 2026. Business days and work days mean the same thing here: weekdays minus federal holidays.
+Microsoft's [NETWORKDAYS function](https://support.microsoft.com/en-us/excel/functions/networkdays-function) returns the number of eligible weekdays including both endpoints. Enter the year in A2 and the applicable observed holidays as actual date values in H2:H13.
 
-**How many work days have I worked so far this year?**
+=NETWORKDAYS(DATE(A2,1,1),DATE(A2,12,31),H2:H13)
 
-As a dated example, 223 business days from January 1 to November 22, 2026: 231 weekdays minus 8 federal holidays, with 27 work days left in that year after November 22. For the current count, enter January 1 and today in the Business Days Calculator.
+With A2 set to 2027 and the 12 observed dates above in the holiday range, the result is 249. If you omit the holiday argument, the result is 261.
 
-**How many work days are there in 2027?**
+For a different weekly schedule, use [NETWORKDAYS.INTL](https://support.microsoft.com/en-us/excel/functions/networkdays-intl-function). The weekend pattern defines the recurring nonworking weekdays. Add additional nonworking dates as a holiday range; do not assume the spreadsheet knows them automatically.
 
-249 work days. 2027 has 261 weekdays, but 12 observed holidays fall inside the year, because Christmas and New Year 2028 both fall on Saturdays.
+## How Many Days Have You Actually Worked This Year?
 
-**Does every company observe all 11 federal holidays?**
+A workday calendar shows the days available for work under a defined schedule. Actual days worked require attendance information.
 
-No. Federal holidays are days off for federal offices. Private employers choose their own holiday list, so your own count can differ. Use 250 as the standard US baseline, then adjust for your employer. The UK figure is different, about 253 days.
+Suppose a worker has 249 scheduled business days in 2027, takes 15 days of leave on dates that would otherwise be worked, and has no other absences or extra weekend shifts. Their expected actual working days are 234. If their employer pays for those 15 leave days, the number of paid days may be higher than the days actually worked.
+
+- Start with the correct eligible date range, such as your first employment date through today.
+- Subtract only absences that fall on eligible working dates.
+- Add any actual work outside the normal schedule if you are measuring attendance rather than available days.
+
+For a current-year planning figure rather than an annual total, see [days left in the year]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }}).
+
+## Frequently Asked Questions
+
+**How many business days are in 2027 in the United States?**
+
+There are 249 under the standard Monday-through-Friday federal holiday calendar, which includes the observed New Year's Day 2028 holiday on December 31, 2027.
+
+**Is a year always 260 working days?**
+
+No. A full year has 260 to 262 weekdays before holidays. The exact value depends on the year length and the weekdays at its boundaries.
+
+**How many weeks does a full-time employee work in a year?**
+
+A five-day schedule has about 52 weeks of potential work, but holidays and leave reduce actual working dates. Divide the eligible workday total by five if you want equivalent five-day workweeks.
+
+**Does a paid holiday count as a day worked?**
+
+Not necessarily. A holiday can be paid without work taking place. Define whether your calculation is for attendance, available workdays or payroll.
+
+**How many business days are in a typical month?**
+
+A calendar month contains 20 to 23 weekdays, before holidays. The number of business days is lower when eligible holiday dates occur. Use the monthly table for a precise year.
+
 
 ## Related guides
 
-- [How to Count Business Days Between Two Dates]({{ '/blog/how-to-count-business-days-between-two-dates/' | relative_url }})
 - [How Many Days in a Year]({{ '/blog/how-many-days-in-a-year/' | relative_url }})
 - [How to Count Days Between Two Dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }})
 
