@@ -3,7 +3,7 @@ layout: post
 title: How Many Days Until Winter?
 slug: how-many-days-until-winter
 date: '2026-11-24'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -61,7 +61,7 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-As of December 18, 2026, there are three calendar days until astronomical winter begins in the Northern Hemisphere on Monday, December 21. The 2026 December solstice occurs at 20:50 UTC, or 3:50 PM Eastern Standard Time in the United States. Meteorological winter has already begun: it started on December 1.
+Astronomical winter in the Northern Hemisphere begins at the December solstice. In 2026 that is Monday, December 21 at 20:50 UTC, or 3:50 PM Eastern Standard Time in the United States. Meteorological winter starts on December 1. The live countdown below shows the time left until the next solstice.
 
 The answer depends on which definition of winter you use and where you live. This countdown follows the Northern Hemisphere's astronomical winter, with the meteorological season shown separately.
 
