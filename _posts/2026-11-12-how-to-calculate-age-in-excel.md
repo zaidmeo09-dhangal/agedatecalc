@@ -3,7 +3,7 @@ layout: post
 title: "How to Calculate Age in Excel: DATEDIF Formula"
 slug: how-to-calculate-age-in-excel
 date: '2026-11-12'
-last_modified_at: 2026-12-07
+last_modified_at: '2026-12-29'
 status: Published
 author: Daniel Carter
 category: Age & Birthday
@@ -11,161 +11,216 @@ tags:
 - calculate age in Excel
 - DATEDIF formula
 - Excel age formula
+
 primary_keyword: how to calculate age in excel
 secondary_keywords:
 - DATEDIF age formula
 - Excel age in years months days
 - age from date of birth Excel
+
 meta_title: "How to Calculate Age in Excel: DATEDIF Formula"
-meta_description: "Calculate age in Excel with DATEDIF. Full formula for years, months and days, three worked examples, and the errors that break it."
-excerpt: "Calculate age in Excel with DATEDIF. Full formula for years, months and days, three worked examples, and the errors that break it."
+meta_description: Learn how to calculate age in Excel with DATEDIF. Copy formulas for years, months and days, see worked examples, YEARFRAC, and fixes for common errors.
+excerpt: Learn how to calculate age in Excel with DATEDIF. Copy formulas for years, months and days, see worked examples, YEARFRAC, and fixes for common errors.
 featured_image: /assets/images/how-to-calculate-age-in-excel.webp
 image_alt: A laptop showing charts and data tables on a desk in a bright office
-read_time: 7 min read
+read_time: 11 min read
 faqs_raw: 'What is the formula to calculate age in Excel?
 
-  Put the date of birth in A2 and the end date in B2, then use =DATEDIF(A2, B2, "Y") for complete years. For the full breakdown in years, months, and days, combine DATEDIF with EDATE as shown in this guide, because Microsoft warns against the MD unit.
+  Put the date of birth in A2 and the end date in B2, then use =DATEDIF(A2,B2,"Y") for age in complete years. For age today, use =DATEDIF(A2,TODAY(),"Y").
 
   ---
 
-  Why does DATEDIF not appear when I type it?
+  Why does DATEDIF not appear when I start typing it?
 
-  DATEDIF is a compatibility function kept for older Lotus 1-2-3 workbooks. Excel supports it, but it does not appear in autocomplete or the Insert Function dialog, so type the full name by hand.
-
-  ---
-
-  Why do I get #VALUE! from DATEDIF?
-
-  The birth date cell usually holds text, not a real date. Test it with =ISNUMBER(A2). If it returns FALSE, convert the text to a date with DATEVALUE or by typing it in a format Excel recognizes, such as 6/15/1990.
+  Excel keeps DATEDIF for Lotus 1-2-3 compatibility and leaves it out of autocomplete and the function list. Type the full formula, including the unit in quotes, and it works normally.
 
   ---
 
-  Can I use DATEDIF in Google Sheets?
+  How do I show age in years, months and days in one cell?
 
-  Yes. Google Sheets supports DATEDIF with the same units, and unlike Excel it lists the function in its help. The formulas in this guide work in both Excel and Google Sheets.
+  Use the full formula from the Quick Answer above: DATEDIF with "Y" for years, DATEDIF with "YM" for the remaining months, and B2 minus EDATE for the remaining days. Avoid the "MD" unit, which can return negative days at month ends.
 
   ---
 
-  What is the fastest way to calculate an age?
+  Should I use DATEDIF or YEARFRAC for age?
 
-  Use our Age Calculator. Enter the date of birth and it gives the exact age, total days lived, the weekday born, and the next birthday countdown, with no formulas to type.'
+  Use DATEDIF for age as people state it, in complete years, months and days. Use YEARFRAC, such as =YEARFRAC(A2,B2,3), when you need a decimal age for averages or pro-rating.
+
+  ---
+
+  Why does my age formula return #NUM!, #VALUE! or #NAME??
+
+  #NUM! usually means the end date is before the date of birth. #VALUE! usually means a date is stored as text, which =ISNUMBER(A2) will reveal. #NAME? usually means a misspelling or a unit without quotes. The error table above walks through each fix.
+
+  ---
+
+  How does Excel handle a February 29 birthday?
+
+  DATEDIF treats March 1 as the birthday in non-leap years. Someone born February 29, 2000 is 24 on February 28, 2025 and turns 25 on March 1, 2025. If your organization observes February 28 instead, document that rule and apply it consistently.'
 permalink: /blog/how-to-calculate-age-in-excel/
+
 tool_url: /age-calculator/
 tool_name: Age Calculator
 ---
 
 <div class="prose" markdown="1">
 
-This guide shows how to calculate age in Excel with the DATEDIF function, with three worked examples you can copy. Put the date of birth in cell A2 and the end date in cell B2, then use this formula:
+To calculate age in Excel, put the date of birth in cell A2 and the end date in cell B2, then use DATEDIF to count the complete years between them. The same function can also return complete months, complete days, and the remaining months or days after the last birthday, so one setup can produce an age in years, months and days.
 
-`=DATEDIF(A2, B2, "Y") & " years, " & DATEDIF(A2, B2, "YM") & " months, " & (B2 - EDATE(A2, DATEDIF(A2, B2, "Y") * 12 + DATEDIF(A2, B2, "YM"))) & " days"`
+This guide gives copy-ready formulas, worked examples you can check by hand, and fixes for the errors that catch most people out. If you only need one age and do not want a spreadsheet, use our [Age Calculator]({{ '/age-calculator/' | relative_url }}) instead.
 
-That is the full answer in one line. The rest of this guide explains each piece, works through three examples with the answers checked, and covers the errors that break it. If you only need whole years, the short version is `=DATEDIF(A2, TODAY(), "Y")`, which ticks up on the birthday itself. If you want the answer without formulas, the [Age Calculator]({{ '/age-calculator/' | relative_url }}) gives the same result instantly.
+## Quick Answer: The Age Formula
 
-## How DATEDIF works
+```
+=DATEDIF(A2,B2,"Y")
+```
 
-DATEDIF measures the gap between a start date and an end date and returns it in the unit you ask for. The syntax is `=DATEDIF(start_date, end_date, unit)`, and the units are:
+With a date of birth of June 15, 1990 in A2 and an end date of October 19, 2026 in B2, that formula returns 36. For the full age in years, months and days, combine the complete years and remaining complete months with the days left after EDATE moves the birth date forward by that many months:
 
-| Unit | What it returns |
-|---|---|
-| "Y" | Complete years in the period |
-| "M" | Complete months in the period |
-| "D" | Total days in the period |
-| "YM" | Complete months after the complete years are removed |
-| "YD" | Days after the complete years are removed |
-| "MD" | Days after the complete months are removed, do not use, see below |
+```
+=DATEDIF(A2,B2,"Y")&" years, "&DATEDIF(A2,B2,"YM")&" months, "&(B2-EDATE(A2,DATEDIF(A2,B2,"Y")*12+DATEDIF(A2,B2,"YM")))&" days"
+```
 
-DATEDIF counts only complete intervals, so it rounds down. Someone born June 15, 1990 is 36 on October 19, 2026, not 37, because the 37th birthday has not arrived yet. Replace B2 with `TODAY()` and the age updates itself every day, because `TODAY()` is volatile and recalculates with the workbook.
+For June 15, 1990 to October 19, 2026, the full formula returns 36 years, 4 months, 4 days. To calculate age as of today instead of a fixed end date, replace B2 with TODAY(), as in `=DATEDIF(A2,TODAY(),"Y")`.
 
-One warning before the examples: Microsoft warns against the "MD" unit. Its own documentation says "MD" can return a negative number, a zero, or an inaccurate result, and it recommends against using it. That is why the formula at the top does not use "MD" at all. The days part uses `B2 - EDATE(...)` instead: EDATE moves the birth date forward by the completed years and months, and subtracting that date from the end date leaves the remaining days. Every example below is checked against that method.
+## Age Formulas at a Glance
 
-## Worked example 1: a full age
+| **What you want** | **Formula** | **Example result** |
+|---|---|---|
+| Age in complete years | `=DATEDIF(A2,B2,"Y")` | 36 |
+| Age today | `=DATEDIF(A2,TODAY(),"Y")` | Updates daily |
+| Age in complete months | `=DATEDIF(A2,B2,"M")` | 436 |
+| Age in days | `=B2-A2` | 13,275 |
+| Decimal age | `=YEARFRAC(A2,B2,3)` | 36.37 |
+| Full breakdown | Full DATEDIF and EDATE formula above | 36 years, 4 months, 4 days |
 
-Birth date June 15, 1990 in A2. End date October 19, 2026 in B2.
+DATEDIF counts complete intervals only, so it always rounds down. The day before the 36th birthday it still returns 35, and the result ticks up to 36 on the birthday itself. That is exactly how age is normally stated, which is why DATEDIF is the right tool for it.
 
-- `=DATEDIF(A2, B2, "Y")` returns **36**, the complete years.
-- `=DATEDIF(A2, B2, "YM")` returns **4**, the complete months after those years.
-- `=B2 - EDATE(A2, 36 * 12 + 4)` returns **4**, the remaining days. EDATE moves June 15, 1990 forward 436 months to October 15, 2026, and October 19 minus October 15 is 4.
+## Why DATEDIF Does Not Appear in Autocomplete
 
-The full formula returns **36 years, 4 months, 4 days**. As a check, `=B2 - A2` gives **13,275** total days, which matches the same span counted day by day. June 15, 1990 was a Friday, which our [Age Calculator]({{ '/age-calculator/' | relative_url }}) also shows.
+If you start typing `=DATEDIF` and Excel offers no suggestion, nothing is wrong. Excel keeps DATEDIF for compatibility with old Lotus 1-2-3 workbooks, so it is left out of the function list and autocomplete. Type the whole formula yourself, including the unit in quotes, and it calculates normally.
 
-## Worked example 2: age on a specific date
+[Microsoft documents the function and its units](https://support.microsoft.com/en-us/excel/functions/datedif-function). If you get you get a #NAME? error instead, check the spelling and make sure the unit is in straight quotes, such as "Y".
 
-DATEDIF also answers age on a chosen date, not just today. Birth date March 10, 1985 in A2. Target date January 1, 2027 in B2.
+## DATEDIF Units Explained
 
-- `=DATEDIF(A2, B2, "Y")` returns **41**.
-- `=DATEDIF(A2, B2, "YM")` returns **9**.
-- `=B2 - EDATE(A2, 41 * 12 + 9)` returns **22**. EDATE moves March 10, 1985 forward 501 months to December 10, 2026, and January 1, 2027 minus December 10, 2026 is 22 days.
+| **Unit** | **Meaning** | **Formula** | **Result: June 15, 1990 to October 19, 2026** |
+|---|---|---|---|
+| "Y" | Complete years | `=DATEDIF(A2,B2,"Y")` | 36 |
+| "M" | Complete months | `=DATEDIF(A2,B2,"M")` | 436 |
+| "D" | Complete days | `=DATEDIF(A2,B2,"D")` or `=B2-A2` | 13,275 |
+| "YM" | Complete months after the complete years | `=DATEDIF(A2,B2,"YM")` | 4 |
+| "YD" | Days after the complete years | `=DATEDIF(A2,B2,"YD")` | 126 |
+| "MD" | Days after the complete months - use with care | `=DATEDIF(A2,B2,"MD")` | 4 |
 
-The answer is **41 years, 9 months, 22 days** on January 1, 2027, or **15,272** total days by `=B2 - A2`. Use a fixed date in B2 whenever the answer must stay the same, for example on a form or a record. Use `TODAY()` in B2 only when you want the age to keep updating. For the manual method behind these numbers, read our guide [How to Calculate Your Exact Age]({{ '/blog/how-to-calculate-age/' | relative_url }}).
+Warning: do not rely on "MD" around month ends. From January 31, 2026 to March 1, 2026, `=DATEDIF` with "MD" returns -2, even though the correct remaining time after one complete month (to February 28) is 1 day. Negative or jumping day counts are a known DATEDIF quirk, not a problem with your dates.
 
-## Worked example 3: a younger age
-
-Birth date September 5, 2010 in A2. End date November 12, 2026 in B2.
-
-- `=DATEDIF(A2, B2, "Y")` returns **16**.
-- `=DATEDIF(A2, B2, "YM")` returns **2**.
-- `=B2 - EDATE(A2, 16 * 12 + 2)` returns **7**. EDATE moves September 5, 2010 forward 194 months to November 5, 2026, and November 12 minus November 5 is 7.
-
-The answer is **16 years, 2 months, 7 days**, or **5,912** total days. The same three formulas handle any birth date, so copy the pattern and change only the two date cells.
-
-## Age in whole years only
-
-Most forms ask for whole years, and for that you need one function call:
-
-`=DATEDIF(A2, TODAY(), "Y")`
-
-With June 15, 1990 in A2 and today as November 12, 2026, it returns **36**. It stays 36 until June 15, 2027, when it ticks up to 37. Do not use `=YEAR(TODAY()) - YEAR(A2)` for this. That subtraction ignores whether the birthday has happened yet this year, so it reads one year too high for anyone whose birthday is still ahead.
-
-One more option: `=YEARFRAC(A2, B2)` returns the age as a fractional number of years, for example 36.4, which is handy for interest or pro-rating math. It is not a substitute for the DATEDIF and EDATE breakdown above, because it gives a decimal, not years, months, and days.
+The safer way to get the remaining days is `=B2-EDATE(A2,DATEDIF(A2,B2,"M"))`. EDATE moves June 15, 1990 forward by 436 complete months to October 15, 2026, and October 19 minus October 15 is 4 days. [Microsoft documents EDATE](https://support.microsoft.com/en-us/excel/functions/edate-function).
 
 <img src="{{ '/assets/images/how-to-calculate-age-in-excel-calculator.webp' | relative_url }}" alt="A hand holding a phone with a calculator app open over paperwork" width="1200" height="630" loading="lazy">
 
-## Common errors and how to fix them
+## Worked Examples
 
-| Error | Cause | Fix |
+| **Example** | **Date of birth** | **End date** | **Age** | **Total days** |
+|---|---|---|---|---|
+| 1 | June 15, 1990 | October 19, 2026 | 36 years, 4 months, 4 days | 13,275 |
+| 2 | March 10, 1985 | January 1, 2027 | 41 years, 9 months, 22 days | 15,272 |
+| 3 | September 5, 2010 | November 12, 2026 | 16 years, 2 months, 7 days | 5,912 |
+
+Check example 2 by hand: March 10, 1985 plus 41 years is March 10, 2026, plus 9 complete months is December 10, 2026 (EDATE lands there), and December 10 to January 1 is 22 days. Example 1 works the same way: 36 years to June 15, 2026, 4 months to October 15, then 4 days to October 19.
+
+Example 3 is a teenager: September 5, 2010 plus 16 years is September 5, 2026, plus 2 months is November 5, and November 5 to November 12 is 7 days. In each case `=B2-A2` gives the total days shown, which is a useful cross-check on the breakdown.
+
+## Age as of Today vs a Fixed Date
+
+For a list of people, put one fixed end date in cell B1 and lock it with dollar signs: `=DATEDIF(A2,$B$1,"Y")`. Copy the formula down the column and every row uses the same end date while each row keeps its own date of birth in column A. Change B1 once and the whole list updates.
+
+Use TODAY() when the age should always be current, such as a membership list. Use a fixed date when the age must be reproducible, such as age on January 1, age at enrollment, or age on the day a report was run. TODAY() recalculates every day, so a workbook saved last month will show different ages when you reopen it.
+
+## Decimal Age with YEARFRAC
+
+When you need age as a decimal, for averages or pro-rating, use `=YEARFRAC(A2,B2,3)`. Basis 3 divides the actual number of days by 365. Basis 1 is actual/actual, which weights leap years differently. Leave the basis out and Excel defaults to basis 0, the US 30/360 convention, which treats every month as 30 days and makes adjustments around February and month ends, so it can shift an age by a few days.
+
+For June 15, 1990 to October 19, 2026, `=YEARFRAC(A2,B2,3)` returns about 36.37, which is simply 13,275 days divided by 365. That is handy for pro-rating fees or averaging a group, but it is not a years-months-days breakdown, and 36.37 should never be read as 36 years and 37 of anything.
+
+## Which Method Should You Use?
+
+| **Method** | **Best for** | **Watch out for** |
 |---|---|---|
-| #VALUE! | The birth date cell holds text, not a real date | Test with `=ISNUMBER(A2)`. If it returns FALSE, convert the text with `DATEVALUE`, or retype the date as 6/15/1990 |
-| #NUM! | The start date is later than the end date | Swap the two cells, or check that the birth date is in A2 and the later date is in B2 |
-| #NAME? | A typo in the function name | DATEDIF has no autocomplete, so check the spelling letter by letter. `DATEIF` and `DATEDIFF` are not Excel functions |
-| Wrong days, sometimes negative | The "MD" unit | Do not use "MD". Use the EDATE method from the formula at the top of this guide |
-| Wrong year for old dates | The 1900 leap year bug | Excel intentionally treats February 29, 1900 as a real date for old compatibility reasons, so dates before March 1, 1900 are unreliable in spreadsheets. Use years only for those, or use a tool built for historical dates |
-| Age never updates | A fixed date in B2 | That is by design. Put `TODAY()` in B2 if you want the age to update daily |
+| DATEDIF | Age in complete years, months or days | No autocomplete; avoid "MD" at month ends |
+| EDATE | Remaining days after complete months | It shifts a date; it does not count age by itself |
+| YEARFRAC | Decimal age for averages and pro-rating | Choose the basis; default 0 is US 30/360 |
+| `=YEAR(B2)-YEAR(A2)` | Do not use for age | Ignores whether the birthday has happened |
 
-Two more traps: dates typed as 15/6/1990 in a US locale file are read as text or as the wrong month, because Excel expects month first, and a birth date stored with a time attached can shift the day count by one if the time crosses midnight. Strip times with `INT()` when you only need the date.
+The YEAR shortcut is the most common age mistake in Excel. For someone born December 25, 2000, on January 1, 2026, `=YEAR(B2)-YEAR(A2)` gives 26, but they turned 25 only a week earlier, so the correct age is 25. [Microsoft's own age guide](https://support.microsoft.com/en-us/excel/calculate-age) uses DATEDIF for this reason, and [YEARFRAC is documented](https://support.microsoft.com/en-us/excel/functions/yearfrac-function) by Microsoft.
 
-## When to use the tool instead
+## Leap-Day and Month-End Dates
 
-A spreadsheet is right when the ages live in a list, for example a roster of employees or students, and you need every row at once. A calculator is faster for a one-off age. Our [Age Calculator]({{ '/age-calculator/' | relative_url }}) also gives the total days lived, the weekday you were born, and the days until your next birthday, with a shareable link and no formulas to type. For the gap between any two dates, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}).
+For a February 29 birthday, DATEDIF treats March 1 as the birthday in non-leap years. Someone born February 29, 2000 is 24 on February 29, 2024, still 24 on February 28, 2025, and turns 25 on March 1, 2025:
+
+| **Born February 29, 2000** | **End date** | **=DATEDIF(A2,B2,"Y")** |
+|---|---|---|
+| Leap year | February 29, 2024 | 24 |
+| Day before the March 1 birthday | February 28, 2025 | 24 |
+| Birthday in a non-leap year | March 1, 2025 | 25 |
+
+The full breakdown shows the same jump: 24 years, 11 months, 30 days on February 28, 2025, then 25 years, 0 months, 1 day on March 1. That last day appears because EDATE moves February 29, 2000 forward by 300 months to February 28, 2025, since February 2025 has no 29th, leaving 1 day to March 1. Decide with your team whether February 28 or March 1 is the observed birthday, and be consistent.
+
+Month-end birthdays have a similar quirk. From January 31, DATEDIF still returns 0 complete months on February 28 and only reaches 1 complete month on March 1, even though EDATE(January 31, 1) lands on February 28. If your rule is that a January 31 baby is one month old on February 28, say so in your notes and use the EDATE-based day count rather than "MD".
 
 <img src="{{ '/assets/images/how-to-calculate-age-in-excel-charts.webp' | relative_url }}" alt="A computer screen showing a candlestick chart with green and red bars" width="1200" height="630" loading="lazy">
 
-## FAQ
+## Common Errors and Fixes
+
+| **Error or symptom** | **Likely cause** | **Fix** |
+|---|---|---|
+| #NUM! | End date is before the date of birth | Swap the dates, or check for a future birth date or a mistyped year |
+| #VALUE! | A date is stored as text | Test with `=ISNUMBER(A2)`; re-enter it as a real date or use `=DATE(1990,6,15)` |
+| #NAME? | Misspelling, or the unit is missing quotes | Write `=DATEDIF(A2,B2,"Y")` with straight quotes around Y |
+| Negative or odd days | The "MD" unit at a month end | Use `=B2-EDATE(A2,DATEDIF(A2,B2,"M"))` for remaining days |
+| Age one too high | Using `=YEAR(B2)-YEAR(A2)` | Use DATEDIF so the birthday must have happened |
+| Ages change when reopened | TODAY() recalculates daily | Use a fixed end date in `$B$1` for a reproducible report |
+| Result looks like 1900 or a plain number | The result cell is formatted as a date or General | Format age results as Number with 0 decimal places; format A2 and B2 as dates |
+
+## Dates Excel Misreads: Locale and Times
+
+Date entry depends on your regional settings. In a US locale, 15/6/1990 is not a valid month-first date, so Excel may store it as text and DATEDIF then returns #VALUE!. Worse, 6/7/1990 is read as June 7 in the US but as 6 July in day-first locales, so the same file can give different ages on different computers. The unambiguous fix is `=DATE(1990,6,15)`, which always means June 15, 1990.
+
+Times cause a quieter version of the same problem. If A2 or B2 includes a time, such as a birth timestamp, the fractional part can push a result across a boundary. Strip it with `=INT(A2)` and `=INT(B2)` inside the formula, or clean the source cells first. When in doubt, `=ISNUMBER(A2)` should return TRUE for a real Excel date.
+
+## Excel or an Online Calculator?
+
+Use Excel when you have a list of birth dates, need ages on a fixed reporting date, or want the result inside a workbook you already maintain. Use an online calculator for a one-off check, or to verify a spreadsheet result before you share it. Our [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) counts the days between any two dates, and the Age Calculator gives the years, months and days breakdown.
+
+## Frequently Asked Questions
 
 **What is the formula to calculate age in Excel?**
 
-Put the date of birth in A2 and the end date in B2, then use =DATEDIF(A2, B2, "Y") for complete years. For the full breakdown in years, months, and days, combine DATEDIF with EDATE as shown in this guide, because Microsoft warns against the MD unit.
+Put the date of birth in A2 and the end date in B2, then use `=DATEDIF(A2,B2,"Y")` for age in complete years. For age today, use `=DATEDIF(A2,TODAY(),"Y")`.
 
-**Why does DATEDIF not appear when I type it?**
+**Why does DATEDIF not appear when I start typing it?**
 
-DATEDIF is a compatibility function kept for older Lotus 1-2-3 workbooks. Excel supports it, but it does not appear in autocomplete or the Insert Function dialog, so type the full name by hand.
+Excel keeps DATEDIF for Lotus 1-2-3 compatibility and leaves it out of autocomplete and the function list. Type the full formula, including the unit in quotes, and it works normally.
 
-**Why do I get #VALUE! from DATEDIF?**
+**How do I show age in years, months and days in one cell?**
 
-The birth date cell usually holds text, not a real date. Test it with =ISNUMBER(A2). If it returns FALSE, convert the text to a date with DATEVALUE or by typing it in a format Excel recognizes, such as 6/15/1990.
+Use the full formula from the Quick Answer above: DATEDIF with "Y" for years, DATEDIF with "YM" for the remaining months, and B2 minus EDATE for the remaining days. Avoid the "MD" unit, which can return negative days at month ends.
 
-**Can I use DATEDIF in Google Sheets?**
+**Should I use DATEDIF or YEARFRAC for age?**
 
-Yes. Google Sheets supports DATEDIF with the same units, and unlike Excel it lists the function in its help. The formulas in this guide work in both Excel and Google Sheets.
+Use DATEDIF for age as people state it, in complete years, months and days. Use YEARFRAC, such as `=YEARFRAC(A2,B2,3)`, when you need a decimal age for averages or pro-rating.
 
-**What is the fastest way to calculate an age?**
+**Why does my age formula return #NUM!, #VALUE! or #NAME??**
 
-Use our Age Calculator. Enter the date of birth and it gives the exact age, total days lived, the weekday born, and the next birthday countdown, with no formulas to type.
+#NUM! usually means the end date is before the date of birth. #VALUE! usually means a date is stored as text, which `=ISNUMBER(A2)` will reveal. #NAME? usually means a misspelling or a unit without quotes. The error table above walks through each fix.
+
+**How does Excel handle a February 29 birthday?**
+
+DATEDIF treats March 1 as the birthday in non-leap years. Someone born February 29, 2000 is 24 on February 28, 2025 and turns 25 on March 1, 2025. If your organization observes February 28 instead, document that rule and apply it consistently.
 
 ## Related guides
 
-- [How to Calculate Your Exact Age]({{ '/blog/how-to-calculate-age/' | relative_url }})
-- [How to Count Days Between Two Dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }})
-- [What Is a Leap Year?]({{ '/blog/what-is-a-leap-year/' | relative_url }})
+- [How to Calculate Exact Age]({{ '/blog/how-to-calculate-age/' | relative_url }})
+- [What Is a Golden Birthday? Meaning and Dates]({{ '/blog/what-is-a-golden-birthday/' | relative_url }})
 
 </div>
