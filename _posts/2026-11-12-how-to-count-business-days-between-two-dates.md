@@ -3,7 +3,7 @@ layout: post
 title: "Business Days Between Two Dates: Count Work Days Only"
 slug: how-to-count-business-days-between-two-dates
 date: '2026-11-12'
-last_modified_at: 2026-12-07
+last_modified_at: '2026-12-29'
 status: Published
 author: Daniel Carter
 category: Business Days
@@ -11,157 +11,212 @@ tags:
 - business days calculator
 - count business days
 - NETWORKDAYS
+
 primary_keyword: how to calculate business days between two dates
 secondary_keywords:
 - business days between two dates
 - count workdays between dates
 - NETWORKDAYS formula
+
 meta_title: "Business Days Between Two Dates: Count Work Days Only"
-meta_description: "Work out business days between two dates by hand. Skip weekends and US federal holidays with a three-step method, the 2027 holiday list and NETWORKDAYS."
-excerpt: "Work out business days between two dates by hand. Skip weekends and US federal holidays with a three-step method, the 2027 holiday list and NETWORKDAYS."
+meta_description: Count business days between two dates by hand or with NETWORKDAYS, excluding weekends and US federal holidays, with observed dates and WORKDAY examples.
+excerpt: Count business days between two dates by hand or with NETWORKDAYS, excluding weekends and US federal holidays, with observed dates and WORKDAY examples.
 featured_image: /assets/images/how-to-count-business-days-between-two-dates.webp
 image_alt: A tidy office desk with a laptop, planner and calendar for planning workdays
-read_time: 7 min read
-faqs_raw: 'What counts as a business day?
+read_time: 12 min read
+faqs_raw: 'How many business days are there from December 21, 2026 to January 8, 2027?
 
-  A business day is a weekday, Monday to Friday, that is not a US federal holiday. Saturdays and Sundays never count. The 11 US federal holidays are also removed when the holidays option is on.
-
-  ---
-
-  Does NETWORKDAYS count the start and end dates?
-
-  Yes, but only when each one is a workday. NETWORKDAYS counts an endpoint only if it is a weekday that is not on the holiday list. So the extra day over a count that starts the day after the start date appears only when the start date is a workday. If the start date is a Saturday, a Sunday or a holiday, it adds nothing, and the gap between the two counts can be 0. Same day start and end gives 1 on a weekday and 0 on a weekend day or a holiday, so check which convention your tool uses before you compare answers.
+  There are 13 business days from Monday, December 21, 2026, through Friday, January 8, 2027, counting both end dates. The range has 19 calendar days, 4 weekend days, and 15 weekdays, minus Christmas Day and New Year''s Day, which both fall on Fridays.
 
   ---
 
-  How many business days are in November 2026?
+  Does NETWORKDAYS include both the start and end dates?
 
-  November 2026 has 21 weekdays. Thanksgiving falls on Thursday, November 26, 2026, so removing it leaves 20 business days.
-
-  ---
-
-  Do state holidays count as business days?
-
-  Only if your count includes them. The federal list covers federal offices. State holidays, company holidays, and school closures are separate, so add your own list for those.
+  Yes. NETWORKDAYS includes both the start date and the end date whenever they are working days. To count only the business days after the start date, subtract 1 when the start date is a business day, or use WORKDAY to move forward from it.
 
   ---
 
-  What is the fastest way to count business days?
+  How do I exclude holidays in NETWORKDAYS?
 
-  Use our Business Days Calculator. Pick the two dates, keep the US federal holidays option on, and it counts workdays, shows the calendar days, and lists the holidays it subtracted.'
+  Add the holiday dates as the third argument, for example =NETWORKDAYS(A2,B2,$D$2:$D$23), where D2:D23 holds the 2026 and 2027 federal holidays on their observed dates. Only holidays that fall on weekdays change the result.
+
+  ---
+
+  Do weekend holidays affect the count in 2027?
+
+  Yes. In 2027, Juneteenth is observed on Friday, June 18, Independence Day on Monday, July 5, and Christmas Day on Friday, December 24. New Year''s Day 2028 is also observed early, on Friday, December 31, 2027. Counting only the official weekend dates would miss all four weekday closures.
+
+  ---
+
+  How do I count business days if the weekend is Friday and Saturday?
+
+  Use NETWORKDAYS.INTL with weekend code 7, or the custom string 0000110, which marks Friday and Saturday as the weekend and counts Sunday as a working day. Add a holiday list as the last argument if holidays should also be removed.
+
+  ---
+
+  What is the difference between NETWORKDAYS and WORKDAY?
+
+  NETWORKDAYS counts the business days between two dates, including both end dates. WORKDAY starts from one date and returns the date a given number of business days before or after it, without counting the start date. Use NETWORKDAYS to measure a range and WORKDAY to set a deadline.'
 permalink: /blog/how-to-count-business-days-between-two-dates/
+
 tool_url: /business-days-calculator/
 tool_name: Business Days Calculator
 ---
 
 <div class="prose" markdown="1">
 
-A business day is a weekday, Monday to Friday, that is not a US federal holiday. This guide shows how to calculate business days between two dates: count the weekdays in the range, then subtract the federal holidays that fall on weekdays. That is the whole method. To skip the hand math, the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) counts them for you. The mistakes come from the details: whether the start date counts, which holidays fall on weekends, and what your spreadsheet counts. This guide works through all three.
+To count business days between two dates, count the Monday-through-Friday weekdays in the range, then subtract any holidays that fall on those weekdays. From Monday, December 21, 2026, through Friday, January 8, 2027, there are 15 weekdays. Christmas Day and New Year's Day both fall on Fridays in that range, so the count is 15 - 2 = 13 business days when both the start and end dates are included.
 
-## The three-step method
+That inclusive rule matters. Excel's NETWORKDAYS function includes both dates, so it returns 13 for the example above. A deadline phrased as a number of business days after a date works differently: the start date is day zero and is not counted. Our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) follows the deadline style by default, starting the count on the day after the earlier date; tick Count Both Dates to match the inclusive 13-day result.
 
-**Step 1: Count the calendar days.** Subtract the start date from the end date. This is the raw span, weekends included.
+## December 21, 2026 to January 8, 2027 at a Glance
 
-**Step 2: Remove the weekends.** Count only Monday to Friday inside the range. A full week always contributes exactly 5 business days, so count the full weeks first, then the leftover days one by one.
+| **Item** | **Count** | **Notes** |
+|---|---|---|
+| Calendar days | 19 | December 21-31 (11 days) plus January 1-8 (8 days) |
+| Weekend days | 4 | Saturday and Sunday, December 26-27 and January 2-3 |
+| Weekdays | 15 | 19 calendar days - 4 weekend days |
+| Weekday holidays | 2 | Christmas Day (Friday, December 25) and New Year's Day (Friday, January 1) |
+| Business days | 13 | 15 weekdays - 2 holidays, counting both December 21 and January 8 |
 
-**Step 3: Subtract the federal holidays.** Remove any of the 11 US federal holidays that fall on a weekday inside the range. A holiday that falls on a Saturday or Sunday is already removed by step 2, so do not subtract it twice.
+The method is always the same three steps:
 
-That is it. If the range has no holidays, step 3 changes nothing. If it has one, the answer drops by one.
+1. Count every calendar day in the range, including both end dates.
+1. Remove the Saturdays and Sundays to leave the weekdays.
+1. Subtract each holiday that falls on a weekday. A holiday that falls on a weekend is already removed, so never subtract it twice.
+## What Counts as a Business Day?
+
+| **Term** | **Meaning** |
+|---|---|
+| Calendar day | Every date in the range, including weekends and holidays. |
+| Weekday | A Monday, Tuesday, Wednesday, Thursday, or Friday, whether or not it is a holiday. |
+| Business day | A weekday that is not a holiday or closure day for the organization doing the counting. |
+| Holiday list | The specific dates removed from the weekdays, such as the US federal holidays. |
+| Organization | The employer, bank, court, agency, or contract whose calendar decides which weekdays are not business days. |
+
+There is no universal business-day calendar. A weekday can be a business day for one organization and a closure day for another, so the holiday list has to match the situation you are counting for.
 
 <img src="{{ '/assets/images/how-to-count-business-days-between-two-dates-planner.webp' | relative_url }}" alt="An open desk planner with a monthly calendar grid, a pen and sticky notes" width="1200" height="630" loading="lazy">
 
-## Business days vs calendar days
+## How to Count Business Days by Hand
 
-The two counts answer different questions. Calendar days measure the full span. Business days measure the working time inside it. Here is the same two week range counted both ways:
+For a longer range, count full weeks first. Every full Monday-through-Sunday week contains exactly 5 weekdays, so multiply the number of full weeks by 5, then add the weekdays in the leftover days at the start or end of the range. Finally, subtract the weekday holidays.
 
-| Count | What it includes | Jan 11 to Jan 22, 2027 |
+For example, Monday, June 29, 2026, through Friday, July 10, 2026, is two full Monday-through-Friday workweeks: 10 weekdays. Independence Day, July 4, falls on a Saturday in 2026, so it is observed on Friday, July 3. Subtract that one observed holiday and the range contains 9 business days.
+
+The observed date is the trap. Counting only the official July 4 date would leave 10, because July 4 is already a Saturday. The weekday that actually closes is Friday, July 3, and that is the date your count has to remove.
+
+## US Federal Holidays and Observed Dates in 2026 and 2027
+
+For most federal employees on a Monday-through-Friday schedule, a holiday that falls on a Saturday is observed on the Friday before, and a holiday that falls on a Sunday is observed on the Monday after. The US Office of [Personnel Management (OPM)](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) federal holiday schedule lists the official dates; the table below shows the weekday each holiday is observed in 2026 and 2027.
+
+| **Holiday** | **2026** | **2027** |
 |---|---|---|
-| Calendar days | Every day from start to end | 12 |
-| Weekdays | Monday to Friday only | 10 |
-| Business days | Weekdays minus federal holidays | 9 |
+| New Year's Day | Thursday, January 1 | Friday, January 1 |
+| Birthday of Martin Luther King, Jr. | Monday, January 19 | Monday, January 18 |
+| Washington's Birthday | Monday, February 16 | Monday, February 15 |
+| Memorial Day | Monday, May 25 | Monday, May 31 |
+| Juneteenth National Independence Day | Friday, June 19 | Friday, June 18 (observed; June 19 is a Saturday) |
+| Independence Day | Friday, July 3 (observed; July 4 is a Saturday) | Monday, July 5 (observed; July 4 is a Sunday) |
+| Labor Day | Monday, September 7 | Monday, September 6 |
+| Columbus Day | Monday, October 12 | Monday, October 11 |
+| Veterans Day | Wednesday, November 11 | Thursday, November 11 |
+| Thanksgiving Day | Thursday, November 26 | Thursday, November 25 |
+| Christmas Day | Friday, December 25 | Friday, December 24 (observed; December 25 is a Saturday) |
 
-January 11, 2027 is a Monday and January 22, 2027 is a Friday. The 12 calendar days hold 10 weekdays, and one of those weekdays is Martin Luther King Jr. Day on Monday, January 18, 2027. Removing it leaves 9 business days. For payroll, contracts, and delivery estimates, the 9 is the number that matters, not the 12.
+One more observed date sits at the edge of 2027: New Year's Day 2028 falls on a Saturday, so it is observed on Friday, December 31, 2027. A range that runs into late December 2027 has to remove that Friday as well. For a month-by-month breakdown, see How Many [Business Days Are in December 2026?]({{ '/blog/how-many-business-days-in-december-2026/' | relative_url }}).
 
-## US federal holidays in 2027
+Banks, state governments, schools, and private employers do not all follow the federal list. Some close on the official date rather than the observed weekday, some observe extra holidays, and some stay open on federal holidays. Use the calendar of the organization your deadline or schedule actually follows.
 
-These are the 11 federal holidays under 5 U.S.C. 6103, with the dates federal offices actually close. When a holiday falls on a weekend, the observed day moves: a Saturday holiday is observed on the Friday before, and a Sunday holiday is observed on the Monday after.
+## The NETWORKDAYS Formula in Excel
 
-| Holiday | Observed date in 2027 | Weekday |
+In Excel, NETWORKDAYS counts whole working days between two dates, including both dates, and can remove a list of holidays. Microsoft's [NETWORKDAYS function reference explains](https://support.microsoft.com/en-us/excel/functions/networkdays-function) the syntax in detail. Set up the December-to-January example like this:
+
+- A2: the start date, December 21, 2026.
+- B2: the end date, January 8, 2027.
+- D2:D23: the 22 US federal holidays for 2026 and 2027 from the table above, one observed date per cell.
+Formula: `=NETWORKDAYS(A2,B2,$D$2:$D$23)`
+
+The result is 13. Because NETWORKDAYS includes both December 21 and January 8, it matches the inclusive hand count at the start of this guide.
+
+Set the list up carefully: enter the observed dates, not just the official dates, enter them as real Excel dates rather than text, and include every year your range touches. The 22 dates in D2:D23 cover January 1, 2026 through December 24, 2027. If a range runs into late December 2027, add Friday, December 31, 2027, the observed New Year's Day 2028, and extend the range to include it.
+
+Two behaviors are worth knowing. If the end date is earlier than the start date, NETWORKDAYS returns a negative count. And a holiday that falls on a weekend has no effect, because that day was already excluded; it is never subtracted twice. Leave the holiday argument out entirely if you only want to remove weekends.
+
+## NETWORKDAYS.INTL for a Different Weekend
+
+If your workweek does not run Monday through Friday, NETWORKDAYS.INTL lets you choose which days count as the weekend. Microsoft's NETWORKDAYS.[INTL function reference](https://support.microsoft.com/en-us/excel/functions/networkdays-intl-function) lists every weekend code.
+
+| **Weekend code** | **Weekend days** | **Notes** |
 |---|---|---|
-| New Year's Day | January 1 | Friday |
-| Birthday of Martin Luther King, Jr. | January 18 | Monday |
-| Washington Birthday (Presidents Day) | February 15 | Monday |
-| Memorial Day | May 31 | Monday |
-| Juneteenth National Independence Day | June 18 (observed; June 19 is a Saturday) | Friday |
-| Independence Day | July 5 (observed; July 4 is a Sunday) | Monday |
-| Labor Day | September 6 | Monday |
-| Columbus Day | October 11 | Monday |
-| Veterans Day | November 11 | Thursday |
-| Thanksgiving Day | November 25 | Thursday |
-| Christmas Day | December 24 (observed; December 25 is a Saturday) | Friday |
+| 1 | Saturday and Sunday | The standard weekend, and the NETWORKDAYS default. |
+| 7 | Friday and Saturday | Used where the weekend falls on Friday and Saturday. |
+| 11 | Sunday only | Saturday counts as a working day. |
+| 17 | Saturday only | Sunday counts as a working day. |
+| `0000110` (custom string) | Friday and Saturday | The seven characters run Monday to Sunday; 1 marks a weekend day. |
 
-One more date belongs on a 2027 planner even though it is not a 2027 holiday: New Year's Day 2028 falls on a Saturday, so it is observed on Friday, December 31, 2027. State holidays and company holidays are not on this list. If your count must include them, add them yourself.
+For example, `=NETWORKDAYS.INTL(A2,B2,7,$D$2:$D$23)` treats Friday and Saturday as the weekend. From December 21, 2026 to January 8, 2027, the Friday-Saturday weekend days are December 25 and 26 and January 1, 2, and 8: 19 calendar days - 5 weekend days = 14 business days. Sundays, December 27 and January 3, count as working days, and Christmas Day and New Year's Day need no extra subtraction because they already fall on the Friday weekend.
 
-## Excel: the NETWORKDAYS formula
+## WORKDAY: Find a Date a Set Number of Business Days Later
 
-In Excel or Google Sheets, NETWORKDAYS does steps 2 and 3 in one formula. Put the start date in A2 and the end date in B2:
+WORKDAY answers the opposite question: given a start date, what date is a set number of business days later? The start date itself is not counted. Microsoft's WORKDAY [function reference gives](https://support.microsoft.com/en-us/excel/functions/workday-function) the full syntax.
 
-`=NETWORKDAYS(A2, B2)`
+Formula: `=WORKDAY(A2,10,$D$2:$D$23)`, where A2 is December 21, 2026 and D2:D23 is the same 22-holiday list used above.
 
-That counts weekdays only, including each endpoint that is a workday. To subtract holidays, add a list of holiday dates as the third argument:
+The 10 counted days are December 22, 23, 24, 28, 29, 30, and 31, then January 4, 5, and 6, so the result is Wednesday, January 6, 2027. As a check, NETWORKDAYS from December 21 through January 6 returns 11, because it also counts the December 21 start date.
 
-`=NETWORKDAYS(A2, B2, holidays)`
+Because the start date is not counted, adding 1 business day to a Friday returns the following Monday, unless that Monday is a holiday. A negative number of days moves backward the same way, which is useful for finding a date a set number of business days before a deadline. If your weekend is not Saturday and Sunday, use WORKDAY.INTL with the same weekend codes as NETWORKDAYS.INTL.
 
-**Worked example:** start date Monday, January 11, 2027 in A2, end date Friday, January 22, 2027 in B2, and a holiday list holding January 18, 2027. The formula returns **9**, matching the hand count above: 10 weekdays minus Martin Luther King Jr. Day.
+## How Deadline Wording Changes the Count
 
-For a month total, point the formula at the first and last day of the month. November 2026 runs from November 1 to November 30, and `=NETWORKDAYS(DATE(2026,11,1), DATE(2026,11,30), DATE(2026,11,26))` returns **20**: 21 weekdays minus Thanksgiving on November 26, 2026. For December 2026, the month total is 22 business days, worked out week by week in our guide on [how many business days are in December 2026]({{ '/blog/how-many-business-days-in-december-2026/' | relative_url }}).
+The same dates can give two different answers depending on how the deadline is worded. The table below shows the usual reading of each phrase; a contract, court rule, or company policy that defines business days differently overrides it.
 
-Two things to know about NETWORKDAYS. First, it counts an endpoint only when that day is a workday, a weekday that is not on the holiday list. When the start date is a workday it gives one more than a count that starts the day after the start date. But if the start date is a Saturday, a Sunday or a holiday, it adds nothing, so the gap can be 0. For example, NETWORKDAYS from Saturday, January 16 to Friday, January 22, 2027, with January 18 on the holiday list, returns 4, the same as a count that starts the day after the start date. A same day start and end returns 1 on a weekday and 0 on a weekend day or a holiday. Our [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) counts from the day after the start date by default, so for January 11 to January 22, 2027 it gives 8, and ticking the include box gives 9. Second, NETWORKDAYS ignores the holiday list unless the cells hold real dates, so check with `=ISNUMBER()` before you trust the answer.
-
-Two related functions cover the cases NETWORKDAYS does not. `=NETWORKDAYS.INTL(A2, B2, 1, holidays)` counts business days with a custom weekend, where 1 means Saturday and Sunday off and 11 means Sunday only. For the January 11 to January 22, 2027 example above it also returns 9. `=WORKDAY(A2, 30, holidays)` returns the date 30 business days after the start date: with January 4, 2027 in A2, it returns February 17, 2027, skipping weekends and the January 18 and February 15 holidays.
-
-## Common mistakes
-
-- **Counting the start date twice or not at all.** Decide the convention first. NETWORKDAYS counts each endpoint only when it is a workday. Our calculator counts from the day after the start date by default. Mixing the two gives an answer that is off by one.
-- **Subtracting a weekend holiday twice.** Juneteenth 2027 falls on Saturday, June 19, and is observed Friday, June 18. Subtract Friday, June 18 once. Do not also subtract Saturday, June 19, because Saturdays never count anyway.
-- **Forgetting that the observed day moves.** Independence Day 2027 is Sunday, July 4, but the day off is Monday, July 5. Counting July 4 as the holiday misses the real day off by one.
-- **Using calendar days for a deadline.** A 10 day delivery promise starting Friday, January 8, 2027 lands on Monday, January 18 if you count calendar days, but that is Martin Luther King Jr. Day, so the first real delivery day is Tuesday, January 19. Count business days for promises, calendar days for spans.
-- **Assuming every employer follows the federal list.** Banks, schools, and private companies set their own holiday schedules. The federal list is the standard default, not a guarantee about your office.
-
-## When to count business days
-
-Payroll cutoffs, contract deadlines, shipping estimates, and notice periods all run on business days. A 30 day notice period starting Monday, January 4, 2027 is not 30 calendar days: it is 30 business days, which lands weeks later once weekends and the January 18 holiday are removed. For a plain span, like how long ago something happened, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) instead, or read our guide [How to Count Days Between Two Dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }}).
+| **Wording** | **How to count** | **Example or caution** |
+|---|---|---|
+| "Business days between" two dates | Count both end dates if they are business days | NETWORKDAYS(start, end, holidays) matches this reading. |
+| "5 business days after" a date | The start date is day 0 and is not counted | WORKDAY(start, 5, holidays) gives the deadline date. |
+| "Within 5 business days" of a date | Usually the next business day is day 1 and the fifth business day is the deadline | Check the contract or policy; some count the trigger date itself if it is a business day. |
+| Assumption to state | Monday-through-Friday week, named holiday list, both dates counted or not | Write the assumption next to the result so the count can be checked. |
+| Whose holidays? | The organization named in the contract or policy | Federal, bank, state, and employer calendars can all give different counts for the same dates. |
 
 <img src="{{ '/assets/images/how-to-count-business-days-between-two-dates-planning.webp' | relative_url }}" alt="A laptop and paper documents on a desk during business planning" width="1200" height="630" loading="lazy">
 
-For time zones, a deadline set in one zone can land on a different business day in another. Our [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) checks the local date before you count.
+## Common Mistakes When Counting Business Days
 
-## FAQ
+- Removing the official date instead of the observed date. When July 4 falls on a Saturday, the weekday that closes is Friday, July 3; removing July 4 changes nothing because it is already a weekend day.
+- Using last year's holiday list. A range that crosses into a new year needs that year's holidays too, including an observed date such as Friday, December 31, 2027.
+- Counting the start date in a deadline. "Five business days after Monday" does not count Monday, while "business days between Monday and Friday" usually counts both. Mixing the two rules shifts the answer by one.
+- Storing dates as text in Excel. NETWORKDAYS and WORKDAY need real date values; a date typed as text can return an error or a wrong count. Check that the cell holds a date serial, not a label.
+- Forgetting employer closures. Company shutdowns, school breaks, and state holidays are not federal holidays, so they have to be added to your own list.
+## Frequently Asked Questions
 
-**What counts as a business day?**
+**How many business days are there from December 21, 2026 to January 8, 2027?**
 
-A business day is a weekday, Monday to Friday, that is not a US federal holiday. Saturdays and Sundays never count. The 11 US federal holidays are also removed when the holidays option is on.
+There are 13 business days from Monday, December 21, 2026, through Friday, January 8, 2027, counting both end dates. The range has 19 calendar days, 4 weekend days, and 15 weekdays, minus Christmas Day and New Year's Day, which both fall on Fridays.
 
-**Does NETWORKDAYS count the start and end dates?**
+**Does NETWORKDAYS include both the start and end dates?**
 
-Yes, but only when each one is a workday. NETWORKDAYS counts an endpoint only if it is a weekday that is not on the holiday list. So the extra day over a count that starts the day after the start date appears only when the start date is a workday. If the start date is a Saturday, a Sunday or a holiday, it adds nothing, and the gap between the two counts can be 0. Same day start and end gives 1 on a weekday and 0 on a weekend day or a holiday, so check which convention your tool uses before you compare answers.
+Yes. NETWORKDAYS includes both the start date and the end date whenever they are working days. To count only the business days after the start date, subtract 1 when the start date is a business day, or use WORKDAY to move forward from it.
 
-**How many business days are in November 2026?**
+**How do I exclude holidays in NETWORKDAYS?**
 
-November 2026 has 21 weekdays. Thanksgiving falls on Thursday, November 26, 2026, so removing it leaves 20 business days.
+Add the holiday dates as the third argument, for example `=NETWORKDAYS(A2,B2,$D$2:$D$23)`, where D2:D23 holds the 2026 and 2027 federal holidays on their observed dates. Only holidays that fall on weekdays change the result.
 
-**Do state holidays count as business days?**
+**Do weekend holidays affect the count in 2027?**
 
-Only if your count includes them. The federal list covers federal offices. State holidays, company holidays, and school closures are separate, so add your own list for those.
+Yes. In 2027, Juneteenth is observed on Friday, June 18, Independence Day on Monday, July 5, and Christmas Day on Friday, December 24. New Year's Day 2028 is also observed early, on Friday, December 31, 2027. Counting only the official weekend dates would miss all four weekday closures.
 
-**What is the fastest way to count business days?**
+**How do I count business days if the weekend is Friday and Saturday?**
 
-Use our Business Days Calculator. Pick the two dates, keep the US federal holidays option on, and it counts workdays, shows the calendar days, and lists the holidays it subtracted.
+Use NETWORKDAYS.INTL with weekend code 7, or the custom string `0000110`, which marks Friday and Saturday as the weekend and counts Sunday as a working day. Add a holiday list as the last argument if holidays should also be removed.
+
+**What is the difference between NETWORKDAYS and WORKDAY?**
+
+NETWORKDAYS counts the business days between two dates, including both end dates. WORKDAY starts from one date and returns the date a given number of business days before or after it, without counting the start date. Use NETWORKDAYS to measure a range and WORKDAY to set a deadline.
 
 ## Related guides
 
-- [How to Count Days Between Two Dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }})
-- [How Many Days Are in a Year?]({{ '/blog/how-many-days-in-a-year/' | relative_url }})
-- [What Is a Leap Year?]({{ '/blog/what-is-a-leap-year/' | relative_url }})
+- [Count Days Between Dates by Hand]({{ '/blog/how-to-count-days-between-dates/' | relative_url }})
+- [How Many Work Days Are in a Year?]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }})
 
 </div>
