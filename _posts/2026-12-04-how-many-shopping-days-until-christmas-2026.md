@@ -3,7 +3,7 @@ layout: post
 title: How Many Shopping Days Until Christmas 2026?
 slug: how-many-shopping-days-until-christmas-2026
 date: '2026-12-04'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -63,9 +63,9 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-As of Friday, December 18, 2026, there are 6 shopping days until Christmas if you count Monday through Saturday, including today and Christmas Eve. If you also shop on Sundays, you have 7 calendar shopping days left. Christmas Day is Friday, December 25.
+Christmas Day 2026 is Friday, December 25. The live count below shows the shopping days left until Christmas Eve, counting Monday through Saturday and including today when it qualifies.
 
-That leaves one more Saturday, December 19, before the holiday. But the last day to shop in person is not necessarily the last day to order a gift online. Use the countdown and shipping deadlines below to work out which purchases need your attention first.
+The last day to shop in person is not necessarily the last day to order a gift online. Use the countdown and shipping deadlines below to work out which purchases need your attention first.
 
 ## Christmas Shopping Days Left at a Glance
 
