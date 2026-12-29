@@ -1,58 +1,59 @@
 ---
 layout: post
-title: "180 Days From Today: What Date Is It and How to Plan"
+title: 180 Days From Today
 slug: 180-days-from-today
 date: '2026-11-27'
-last_modified_at: 2026-12-13
+last_modified_at: '2026-12-29'
 status: Published
 author: Daniel Carter
 category: Date Arithmetic
 tags:
 - 180 days from today
-- 180 days from now
 - what date is 180 days from today
-- half year from today
+- 180 days from now
 - six months from today
+- half year from today
+
 primary_keyword: 180 days from today
 secondary_keywords:
 - what date is 180 days from today
 - 180 days from now
-- 180 days later date
 - six months from today
 - half year from today
-meta_title: "180 Days From Today: What Date Is It and How to Plan"
-meta_description: "Work out the date 180 days from today, the weeks, weekdays and US business days in the span, and a simple half-year plan for goals and deadlines."
-excerpt: "Counted from November 27, 2026, 180 days lands on Wednesday, May 26, 2027. See the live answer, weeks and business days."
+
+meta_title: '180 Days From Today: Exact Date, Weekday & Planning'
+meta_description: Find the exact date 180 days from today, 25 weeks and 5 days ahead. Compare six months, half-year dates and long-term planning milestones.
+excerpt: Find the exact date 180 days from today, 25 weeks and 5 days ahead. Compare six months, half-year dates and long-term planning milestones.
 featured_image: /assets/images/180-days-from-today.webp
 image_alt: Woman marking important dates on a large paper desk calendar with a blue pen
-read_time: 8 min read
-faqs_raw: 'What date is 180 days from today?
+read_time: 6 min read
+faqs_raw: 'How many weeks is 180 days?
 
-  The live answer at the top of this page is counted from your today. As a dated example, counted from Friday, November 27, 2026, it was Wednesday, May 26, 2027, a Wednesday in late May.
-
-  ---
-
-  How many weeks is 180 days?
-
-  25 weeks and 5 days. That is just short of 26 full weeks, so a half-year plan built on weekly check-ins has 25 full weeks plus a 5-day finish.
+  25 weeks and five days.
 
   ---
 
-  How many business days are in 180 days?
+  Is 180 days exactly half a year?
 
-  124 US business days. The span from November 27, 2026 to May 26, 2027 holds 128 weekdays, and 4 of them are US federal holidays: Christmas Day, New Year''s Day, Martin Luther King Jr. Day and Presidents Day.
-
-  ---
-
-  Is 180 days the same as 6 months?
-
-  No, not exactly. Six calendar months from November 27, 2026 is May 27, 2027, which is one day after the 180-day date of May 26, 2027. The gap comes from the short months in the span, because February 2027 has 28 days.
+  No. Half a common year is 182.5 days and half a leap year is 183. Six calendar months also vary in length.
 
   ---
 
-  How do I count 180 days from a date?
+  What is the midpoint of a 180-day plan?
 
-  Add 25 weeks to the start date, then add 5 more days. From November 27, 2026, 25 weeks lands on May 21, 2027, and 5 more days lands on May 26, 2027. For any other start date, use the Days From Today Calculator and enter 180.'
+  90 days after the starting date.
+
+  ---
+
+  Does a rolling 180-day window reset at the start of a calendar year?
+
+  Not necessarily. The applicable rule determines how a rolling window is defined; ordinary date arithmetic simply counts the interval.
+
+  ---
+
+  Do weekends and public holidays count?
+
+  Yes, in a calendar-day calculation. They are not skipped unless you specifically calculate business days.'
 permalink: /blog/180-days-from-today/
 tool_url: /days-from-today-calculator/
 tool_name: Days From Today Calculator
@@ -60,7 +61,7 @@ tool_name: Days From Today Calculator
 
 <div class="prose" markdown="1">
 
-**As a dated example, 180 days counted from Friday, November 27, 2026 lands on Wednesday, May 26, 2027.** That span is 25 weeks and 5 days, and it holds 128 weekdays, 52 weekend days and 124 US business days. The live answer below is counted from your today. Half a year is long enough to finish a real goal and short enough to plan in detail, so this post gives the exact date, the month by month count, the business days, and a simple six-month planning method. For any other start date, run the same count on our [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) and enter 180.
+180 days from December 29, 2026 is Sunday, June 27, 2027. That is 25 weeks and 5 days from the starting date. Today's date is day zero, so tomorrow counts as day one. The result includes Saturdays, Sundays and holidays.
 
 <p id="live-180-days" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live answer...</strong></p>
 
@@ -76,115 +77,120 @@ tool_name: Days From Today Calculator
 })();
 </script>
 
-## What is 180 days from today?
+Use this result when planning half-year comparisons and long-term planning. If your deadline is based on business days or calendar months instead of a fixed number of dates, choose the appropriate calculation below.
 
-Counted from Friday, November 27, 2026, 180 days later is Wednesday, May 26, 2027. The start date is not counted, so that example count starts on November 28 and ends on May 26. The month by month split adds up to exactly 180:
+## 180 Days From Now: Date at a Glance
 
-| Month | Days counted |
-|---|---|
-| November 2026 (Nov 28 to 30) | 3 |
-| December 2026 | 31 |
-| January 2027 | 31 |
-| February 2027 | 28 |
-| March 2027 | 31 |
-| April 2027 | 30 |
-| May 2027 (May 1 to 26) | 26 |
-| **Total** | **180** |
+- Starting date: Tuesday, December 29, 2026.
+- Future date: Sunday, June 27, 2027.
+- Length of interval: 25 weeks and 5 days.
+- Counting rule: exclude the start, include the destination.
 
-December, January and March are the three 31-day months in the span, and February 2027 is the shortest at 28 days, because 2027 is not a leap year. That short February is also why 180 days is one day less than six calendar months, which is covered below.
+These are dated reference values. The live date answer updates when the local calendar date changes.
 
-## How many weeks, weekdays and business days?
+## How to Calculate 180 Days From Any Date
 
-180 days breaks down as 25 full weeks plus 5 days. Inside that span there are 128 weekdays and 52 weekend days. The 52 weekend days are 26 Saturdays and 26 Sundays.
+Use the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) to find the same interval for a date other than today.
 
-For work planning, the number that matters is business days. There are 124 US business days between November 27, 2026 and May 26, 2027. The 128 weekdays lose 4 days to US federal holidays in the span:
+1. Enter the starting date or leave today's date selected.
+1. Enter 180 as the number and choose Days as the unit.
+1. Choose the forward direction and calculate the result.
+1. Check the resulting date and weekday. If the date is a deadline, verify whether a separate inclusion or nonworking-day rule applies.
 
-| Federal holiday | Date | Day of the week |
+The calculation adds 180 calendar dates. It does not assume every month has the same length or require a manual adjustment for February. The [timeanddate date calculator guide](https://www.timeanddate.com/date/dateadd-help.html) also distinguishes adding days from adding calendar months and years.
+
+## Example Dates Across Month and Year Boundaries
+
+The following fixed examples demonstrate the same 180-day offset from different start dates. They remain valid even after today's date changes.
+
+| **Starting date** | **Date 180 days later** | **Weekday** |
 |---|---|---|
-| Christmas Day | December 25, 2026 | Friday |
-| New Year's Day | January 1, 2027 | Friday |
-| Martin Luther King Jr. Day | January 18, 2027 | Monday |
-| Presidents Day | February 15, 2027 | Monday |
+| Dec 29, 2026 | Jun 27, 2027 | Sunday |
+| Dec 31, 2026 | Jun 29, 2027 | Tuesday |
+| Jan 31, 2027 | Jul 30, 2027 | Friday |
+| Feb 29, 2028 | Aug 27, 2028 | Sunday |
 
-Two of the four holidays fall on a Friday, so they create two long weekends in the span. If your workplace also closes on other days, such as Christmas Eve, check your own calendar, because those are not federal holidays and are not removed from the 124 count. The [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) gives the exact count for any two dates with your own holiday list.
+If the starting date itself counts as day one, use an offset of 179 instead. For example, 180 dates including December 29 end on Saturday, June 26, 2027. That is one date earlier than the ordinary 180-days-from-today result.
 
-## 180 days vs 6 months: the one-day gap
+## Is 180 Days Exactly Six Months?
 
-180 days and six months sound like the same thing, but they are not. Six calendar months from November 27, 2026 is Thursday, May 27, 2027, which is one day after the 180-day date of Wednesday, May 26, 2027.
+Six calendar months and 180 calendar days are not interchangeable. Six calendar months after December 29, 2026 is June 29, 2027, while 180 days later is June 27. The difference is two days.
 
-The gap comes from the months in the span. Six calendar months from late November to late May covers December, January, February, March, April and May. February 2027 has only 28 days, so the six-month span is 181 days long, not 180. In a span that included a 31-day February, which never happens, or a leap-year February with 29 days, the gap would be different, so always check which one your deadline means. A contract that says 180 days and a plan that says six months can point at different dates, and the one-day difference matters for a deadline.
+The first half of 2027, January through June, contains 181 calendar dates. The second half, July through December, contains 184. In 2028, February has an additional date, bringing the first half to 182. This is why 180 days should not be used as a universal half-year conversion.
 
-If you need the gap between two fixed dates instead, the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) gives the exact days, weeks and months between them.
+A date in a month with 31 days can also encounter a shorter destination month. When you add six calendar months to August 31, the destination is February, so a month-based calculation must handle the end-of-month adjustment. Adding 180 days instead always counts exactly 180 individual dates.
 
-## Half-year planning: how to use 180 days
+## Use 180 Days for Long-Term Planning
 
-Half a year is the sweet spot for a goal that is too big for a month and too vague for a year. The method below splits the 180 days into six 30-day blocks, with a review at the end of each block.
+A six-month-style planning period is long enough for a substantial project, a course, or a structured personal goal. The calendar result gives you a clear final date, but smaller milestones make it easier to monitor progress.
 
-**Set one outcome, not six.** Pick a single result for May 26, 2027, such as a finished project, a savings total, or a skill learned. One outcome keeps the plan simple enough to follow for six months.
+- Day 30: establish a measurable baseline and confirm the available resources.
+- Day 60: evaluate progress and revise assumptions that have changed.
+- Day 90: review the midpoint; exactly half of the fixed 180-day period has passed.
+- Day 120: complete major remaining work and identify dependencies.
+- Day 150: prepare for the final review and reserve time to address delays.
+- Day 180: compare the outcome with the original objective.
 
-**Work in 30-day blocks.** Each block is one month of work with one milestone:
+If your schedule begins December 29, the midpoint is March 29, 2027 and the final date is June 27, 2027. The final date falls on a Sunday, so a work-related review may need to be scheduled separately.
 
-| Block | Ends | Milestone |
+### Comparing 180 calendar days with workdays
+
+There are 25 full weeks and five extra dates in a 180-day interval. That produces between 128 and 130 weekdays before holidays. For work-capacity planning, count the actual weekdays and exclusions in the date range, including any observed holidays that cross calendar-year boundaries. Do not subtract a fixed holiday allowance for a period that may overlap different parts of the year.
+
+Some rules use rolling 180-day windows, while others use six calendar months or require days spent in a place rather than elapsed time. For immigration, eligibility, insurance, or contractual calculations, consult the applicable official rules. This date calculation alone cannot establish compliance.
+
+### Half-year length compared with 180 days
+
+| **Calendar span** | **2027** | **2028** |
 |---|---|---|
-| Days 1 to 30 | December 27, 2026 (Sunday) | First habits in place |
-| Days 31 to 60 | January 26, 2027 (Tuesday) | First real progress to show |
-| Days 61 to 90 | February 25, 2027 (Thursday) | Halfway point, honest review |
-| Days 91 to 120 | March 27, 2027 (Saturday) | Past the halfway slump |
-| Days 121 to 150 | April 26, 2027 (Monday) | Final push starts |
-| Days 151 to 180 | May 26, 2027 (Wednesday) | Goal reached |
+| January through June | 181 days | 182 days |
+| July through December | 184 days | 184 days |
+| Fixed 180-day period | 180 days | 180 days |
 
-**Review at the halfway point.** February 25, 2027 is day 90, exactly halfway. That is the review that matters most. If you are behind at day 90, cut the scope, not the deadline. If you are ahead, bring the finish forward instead of adding new work.
+## Calculate 180 Days From Today in Excel or Google Sheets
 
-**Plan around the holidays.** The span crosses Christmas, New Year, Martin Luther King Jr. Day and Presidents Day. Those weeks are slow for most people, so put light work there and heavy work in March and April, the two full months with no federal holiday in the span.
+A spreadsheet date is a value that can be used in arithmetic. To create a rolling future date, enter:
 
-**Use weekly check-ins.** 25 full weeks means 25 weekly check-ins. A 15-minute check each week, on the same weekday, is enough to catch a slip before it becomes a missed deadline.
+=TODAY()+180
 
-## Worked examples
+Format the cell as a date so that the displayed result is readable. The formula updates when the sheet recalculates. Microsoft's [TODAY function documentation](https://support.microsoft.com/en-us/excel/functions/today-function) explains the current-date behavior.
 
-**Example 1: a savings goal.** Saving $10 a day for 180 days gives $1,800 by May 26, 2027. Saving $10 on each of the 124 business days gives $1,240. Pick the daily version if you want a steady habit, or the business-day version if income only arrives on workdays.
+For a fixed start date in A2, enter:
 
-**Example 2: a project deadline.** A project that starts November 27, 2026 and must ship May 26, 2027 has 124 business days of work. If the team works in two-week sprints, that is about 12 full sprints plus a 4-day finish. The sprint that covers Christmas week will be short, so plan it as a cleanup sprint, not a delivery sprint.
+=A2+180
 
-**Example 3: a learning goal.** Studying 30 minutes a day for 180 days is 90 hours, which is enough for a solid beginner level in a new skill. Studying only on the 128 weekdays gives about 64 hours. The daily habit wins by 26 hours, which is why a small daily habit beats a bigger weekday-only plan over six months.
+This keeps the deadline stable even when the current date changes. If you want the weekday in another cell, format the result as a weekday or use TEXT with the format code dddd.
 
-**Example 4: a countdown to an event.** If an event falls on May 26, 2027, then November 27, 2026 is the day to start a 180-day countdown. Booking travel or a venue 180 days out usually means better prices and more choice than booking 90 days out, and the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}) can run the live count from today.
+If you instead need the number of eligible workdays between known start and end dates, use the [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }}) with the relevant holiday option and custom exclusions. See the [federal holiday schedule](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) for standard US observed holidays where applicable.
 
-## How to count 180 days yourself
+## What Date Was 180 Days Ago?
 
-The quickest manual method is weeks first, then days. Add 25 weeks to the start date, then add 5 more days.
+Counting backward uses the same interval but reverses the direction. From December 29, 2026, 180 days ago was Thursday, July 2, 2026.
 
-From November 27, 2026: 25 weeks lands on Friday, May 21, 2027. Add 5 days: Saturday May 22, Sunday May 23, Monday May 24, Tuesday May 25, Wednesday May 26, 2027.
+Choose Ago in the Days From Today Calculator or subtract 180 from a spreadsheet date. For a rolling result, use =TODAY()-180. If the purpose is to find the difference between two known dates, use the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) instead.
 
-For any other start date, the same method works, but watch out for February and for leap years, which change the month split. The [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}) does the count in one step and also shows the weeks, weekdays and business days. For a full list of upcoming dates, see [How Many Days Until New Year]({{ '/blog/how-many-days-until-new-year/' | relative_url }}).
+For related fixed offsets, see [120 days from today]({{ '/blog/120-days-from-today/' | relative_url }}) and [90 days from today]({{ '/blog/90-days-from-today/' | relative_url }}). Choose the interval that matches the actual requirement rather than rounding to a nearby month.
 
-## FAQ
-
-**What date is 180 days from today?**
-
-The live answer at the top of this page is counted from your today. As a dated example, counted from Friday, November 27, 2026, it was Wednesday, May 26, 2027, a Wednesday in late May.
+## Frequently Asked Questions
 
 **How many weeks is 180 days?**
 
-25 weeks and 5 days. That is just short of 26 full weeks, so a half-year plan built on weekly check-ins has 25 full weeks plus a 5-day finish.
+25 weeks and five days.
 
-**How many business days are in 180 days?**
+**Is 180 days exactly half a year?**
 
-124 US business days. The span from November 27, 2026 to May 26, 2027 holds 128 weekdays, and 4 of them are US federal holidays: Christmas Day, New Year's Day, Martin Luther King Jr. Day and Presidents Day.
+No. Half a common year is 182.5 days and half a leap year is 183. Six calendar months also vary in length.
 
-**Is 180 days the same as 6 months?**
+**What is the midpoint of a 180-day plan?**
 
-No, not exactly. Six calendar months from November 27, 2026 is May 27, 2027, which is one day after the 180-day date of May 26, 2027. The gap comes from the short months in the span, because February 2027 has 28 days.
+90 days after the starting date.
 
-**How do I count 180 days from a date?**
+**Does a rolling 180-day window reset at the start of a calendar year?**
 
-Add 25 weeks to the start date, then add 5 more days. From November 27, 2026, 25 weeks lands on May 21, 2027, and 5 more days lands on May 26, 2027. For any other start date, use the Days From Today Calculator and enter 180.
+Not necessarily. The applicable rule determines how a rolling window is defined; ordinary date arithmetic simply counts the interval.
 
-## Related guides
+**Do weekends and public holidays count?**
 
-- [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }})
-- [How Many Days Until New Year]({{ '/blog/how-many-days-until-new-year/' | relative_url }})
-- [Business Days Calculator]({{ '/business-days-calculator/' | relative_url }})
-- [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }})
-- [How Many Days Are Left in the Year? 2026 Count]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }})
+Yes, in a calendar-day calculation. They are not skipped unless you specifically calculate business days.
 
 </div>
