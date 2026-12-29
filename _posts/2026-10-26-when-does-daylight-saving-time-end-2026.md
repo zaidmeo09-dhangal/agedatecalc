@@ -1,9 +1,9 @@
 ---
 layout: post
-title: When Does Daylight Saving Time End in 2027?
+title: "When Does Daylight Saving Time End in 2027?"
 slug: when-does-daylight-saving-time-end
 date: '2026-10-26'
-last_modified_at: 2026-12-07
+last_modified_at: '2026-12-29'
 status: Published
 author: Daniel Carter
 category: Time & Time Zones
@@ -11,104 +11,185 @@ tags:
 - daylight saving time
 - fall back
 - DST 2027
+
 primary_keyword: when does daylight saving time end 2027
 secondary_keywords:
 - DST end date 2027
-- clock change November 2027
-meta_title: When Does Daylight Saving Time End in 2027?
-meta_description: Daylight saving time ends on Sunday, November 7, 2027 at 2:00 AM. Here is the 2027 US schedule, which states skip it, and what changes.
-excerpt: Daylight saving time ends on Sunday, November 7, 2027 at 2:00 AM. Here is the 2027 US schedule, which states skip it, and what changes.
-featured_image: /assets/images/when-does-daylight-saving-time-end.webp
-image_alt: A wall clock on a wooden wall surrounded by orange autumn leaves in warm afternoon light
-read_time: 4 min read
-faqs_raw: 'Why do we still change the clocks?
+- fall back 2027
+- when do clocks go back
 
-  The US has observed daylight saving under the Uniform Time Act of 1966, with the current March-to-November schedule set by the Energy Policy Act of 2005. The House passed the Sunshine Protection Act (H.R. 139) on July 14, 2026 (308 to 117), but the Senate has not voted and it is not law, so the twice-yearly clock change still applies under current law. Bill: https://www.congress.gov/bill/119th-congress/house-bill/139'
+meta_title: "When Does Daylight Saving Time End in 2027?"
+meta_description: "Daylight saving time ends Sunday, November 7, 2027 at 2:00 AM, when clocks fall back to 1:00 AM. See the US schedule and which states skip it."
+excerpt: "Daylight saving time ends Sunday, November 7, 2027 at 2:00 AM, when clocks fall back to 1:00 AM. See the US schedule and which states skip it."
+featured_image: /assets/images/when-does-daylight-saving-time-end.webp
+image_alt: "A wall clock on a wooden wall surrounded by orange autumn leaves in warm afternoon light"
+read_time: 8 min read
+faqs_raw: 'When does daylight saving time end in 2027?
+
+  Daylight saving time ends on Sunday, November 7, 2027, at 2:00 AM local time. Clocks fall back one hour to 1:00 AM, and standard time returns for the winter.
+
+  ---
+
+  Do we gain or lose an hour when daylight saving time ends?
+
+  You gain an hour. Clocks go back from 2:00 AM to 1:00 AM, so November 7, 2027 is a 25-hour day and you get an extra hour of sleep.
+
+  ---
+
+  Which states do not observe daylight saving time?
+
+  Hawaii and Arizona stay on standard time all year, except the Navajo Nation in northeastern Arizona, which does observe it. American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the US Virgin Islands also skip it.
+
+  ---
+
+  When does daylight saving time start again after November 2027?
+
+  Clocks spring forward on Sunday, March 12, 2028, at 2:00 AM local time, when 2:00 AM jumps ahead to 3:00 AM.
+
+  ---
+
+  Is daylight saving time ending permanently?
+
+  No. The Sunshine Protection Act passed the House on July 14, 2026, but the Senate has not voted on it and it is not law. The normal March and November clock changes still apply.
+
+  ---
+
+  Why do we still change the clocks?
+
+  The United States has observed daylight saving time under the Uniform Time Act of 1966, with the current second Sunday in March to first Sunday in November schedule set by the Energy Policy Act of 2005. That schedule stays in place until Congress changes the law.'
 permalink: /blog/when-does-daylight-saving-time-end/
 redirect_from:
-  - /blog/when-does-daylight-saving-time-end-2026/
+- /blog/when-does-daylight-saving-time-end-2026/
+
 tool_url: /time-zone-converter/
 tool_name: Time Zone Converter
 ---
 
 <div class="prose" markdown="1">
 
-In 2027, daylight saving time ends on **Sunday, November 7, at 2:00 AM local time**. At that moment clocks [fall back one hour](https://www.timeanddate.com/time/change/usa) to 1:00 AM, giving you an extra hour of sleep and marking the return to standard time for the winter. Daylight saving in 2027 runs from [Sunday, March 14]({{ '/blog/when-does-daylight-saving-time-start-2027/' | relative_url }}) to Sunday, November 7. Most people search for it as daylight savings time, with an S, so this guide uses both spellings: the official name is daylight saving time, and daylight savings is the common spelling. Check the change in your own time zone with the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}).
+Daylight saving time ends on Sunday, November 7, 2027, at 2:00 AM local time. At that moment, clocks fall back one hour to 1:00 AM and standard time returns for the winter. You gain an extra hour that night, so November 7 is a 25-hour day in the parts of the United States that observe daylight saving time.
 
-The 2026 switch was on November 1, 2026. The next one is November 7, 2027. Set a reminder now, because the devices you forget about are always the ones that stay wrong for a week.
+The date follows the federal rule: daylight saving time ends on the first Sunday in November. In 2027, that Sunday is November 7. The season begins on Sunday, March 14, 2027, so it lasts 238 days, exactly 34 weeks. You can check the change in your own time zone with the [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}).
 
-## When the 2027 season ends
+## The 2027 fall back at a glance
 
-Daylight saving time in 2027 ends on Sunday, November 7, 2027, at 2:00 AM, when clocks fall back to 1:00 AM and standard time returns for the winter. That closes a daylight saving season of 238 days, exactly 34 weeks, which began when clocks sprang forward on March 14. The end date follows the US rule of the first Sunday in November, so the fall back always lands in the first week of the month. See the spring change in our guide on [when daylight savings starts in 2027]({{ '/blog/when-does-daylight-saving-time-start-2027/' | relative_url }}).
+| **Detail** | **2027** |
+|---|---|
+| Daylight saving time ends | Sunday, November 7, 2027 |
+| Clock change | 2:00 AM falls back to 1:00 AM local time |
+| What you gain | One extra hour, a 25-hour day |
+| Season length | March 14 to November 7, 238 days |
+| Next spring forward | Sunday, March 12, 2028, at 2:00 AM |
 
-| The 2027 fall back | Date | Time |
-|---|---|---|
-| Ends (fall back) | Sunday, November 7, 2027 | 2:00 AM local time |
-| Season length | 238 days, exactly 34 weeks |  |
-| Next spring forward | Sunday, March 12, 2028 | 2:00 AM local time |
-
-## What actually happens on November 7
-
-At 2:00 AM, the clock jumps backward to 1:00 AM. The hour from 1:00 to 2:00 happens twice. Sunrise and sunset both shift one hour earlier on the clock: mornings get brighter, evenings get darker.
-
-Most phones, computers, and smart devices adjust themselves overnight. The troublemakers are wall clocks, ovens, microwaves, car dashboards, and older alarm clocks. Walk through your home on Sunday morning and fix them in one pass.
+Most people search for it as "daylight savings time," with an S. The official name is daylight saving time, without the S, but both spellings mean the same clock change.
 
 <img src="{{ '/assets/images/dst-end-spring-fall.webp' | relative_url }}" alt="A clock with two curved arrows, springing forward with green leaves and falling back with autumn leaves" width="1200" height="630" loading="lazy">
 
-## Which states do not change their clocks
+## What happens at 2:00 AM on November 7
 
-Two states skip daylight saving entirely and stay on standard time all year:
+At 2:00 AM daylight time, the clock jumps back to 1:00 AM standard time. The hour from 1:00 to 2:00 AM happens twice. If you are awake, you will see 1:59 AM followed by 1:00 AM again.
 
-- **Hawaii** (Hawaii-Aleutian Standard Time, UTC-10)
-- **Arizona** (Mountain Standard Time, UTC-7), except the Navajo Nation in the northeast, which does observe daylight saving
+Sunrise and sunset both shift one hour earlier on the clock from that Sunday. Mornings get light earlier, and evenings get dark earlier. That earlier evening darkness is the change most people notice in the first week.
 
-US territories also skip daylight saving: American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the US Virgin Islands.
+Phones, computers, and most smart devices adjust on their own overnight. The clocks that stay wrong are usually wall clocks, ovens, microwaves, car dashboards, and older alarm clocks. A quick walk through your home on Sunday morning fixes them all in one pass.
 
-Everywhere else in the US, including all major cities, falls back on November 7, 2027.
+## What time does each US time zone fall back?
 
-## The 2026 and 2027 schedule
+Every zone changes at 2:00 AM local time, so the switch sweeps across the country from east to west. In UTC, the change happens at a different moment in each zone:
 
-[US daylight saving](https://www.timeanddate.com/time/change/usa) runs from the second Sunday of March to the first Sunday of November:
+| **Time zone** | **Clock change on November 7, 2027** | **UTC time** |
+|---|---|---|
+| Eastern | 2:00 AM EDT to 1:00 AM EST | 06:00 UTC |
+| Central | 2:00 AM CDT to 1:00 AM CST | 07:00 UTC |
+| Mountain | 2:00 AM MDT to 1:00 AM MST | 08:00 UTC |
+| Pacific | 2:00 AM PDT to 1:00 AM PST | 09:00 UTC |
+| Alaska | 2:00 AM AKDT to 1:00 AM AKST | 10:00 UTC |
+| Hawaii-Aleutian (Adak area) | 2:00 AM HDT to 1:00 AM HST | 11:00 UTC |
 
-| Year | Starts (spring forward) | Ends (fall back) |
+This matters if you work a night shift, run a server, or schedule anything in the repeated 1:00 to 2:00 AM hour. A 1:30 AM meeting that Sunday is ambiguous unless you say which 1:30 you mean, daylight time or standard time. For anything across zones, our guide on [how to convert time zones]({{ '/blog/how-to-convert-time-zones/' | relative_url }}) explains the UTC method step by step.
+
+## Which states do not change their clocks?
+
+Two states stay on standard time all year and do not fall back on November 7:
+
+- Hawaii stays on Hawaii-Aleutian Standard Time (UTC-10) all year.
+- Arizona stays on Mountain Standard Time (UTC-7) all year, with one exception: the Navajo Nation in northeastern Arizona observes daylight saving time and does fall back. The Hopi Reservation, which sits inside the Navajo Nation, follows Arizona and does not change.
+
+US territories also skip daylight saving time: American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the US Virgin Islands.
+
+Everywhere else in the United States, including all major cities, clocks fall back on November 7, 2027. The [National Institute of Standards and Technology](https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst) lists the places that do not observe daylight saving time.
+
+Because Arizona and Hawaii stay put while the rest of the country moves, their time difference with other states changes twice a year. Phoenix has the same clock time as Los Angeles during daylight saving time, then sits one hour ahead of Los Angeles in winter.
+
+## US daylight saving schedule, 2026 to 2028
+
+Under current law, daylight saving time starts on the second Sunday in March and ends on the first Sunday in November, always at 2:00 AM local time:
+
+| **Year** | **Starts (spring forward)** | **Ends (fall back)** |
 |---|---|---|
 | 2026 | Sunday, March 8 | Sunday, November 1 |
 | 2027 | Sunday, March 14 | Sunday, November 7 |
 | 2028 | Sunday, March 12 | Sunday, November 5 |
 
-The 2028 dates assume current law stays in place. If the Sunshine Protection Act becomes law, the schedule changes.
+The 2026 season already ended on November 1, 2026. The next change is the spring forward on March 14, 2027, covered in our guide on [when daylight saving time starts in 2027]({{ '/blog/when-does-daylight-saving-time-start-2027/' | relative_url }}). The 2028 dates assume current law stays in place.
 
-Europe follows a different rhythm (last Sunday of March to last Sunday of October), which is why US-Europe meeting times drift for a few weeks each spring and fall. In Europe, daylight saving in 2027 runs from Sunday, March 28 to Sunday, October 31. Our [Time Zone Converter]({{ '/time-zone-converter/' | relative_url }}) applies the right rules automatically if you schedule across the Atlantic.
+Europe changes on different dates, the last Sunday in March and the last Sunday in October. In 2027, Europe falls back on Sunday, October 31, a week before the United States. That one-week gap is why US to Europe meeting times shift in late October. The Time Zone Converter applies the right rules for each side automatically.
+
+## Will daylight saving time end for good?
+
+Not yet. The Sunshine Protection Act (H.R. 139), which would make daylight saving time permanent nationwide, passed the House of Representatives on July 14, 2026, by 308 votes to 117. It was referred to a Senate committee on July 15, 2026, and the Senate has not voted on it. Until a bill passes both chambers and is signed into law, the twice-yearly clock change stays. You can follow the bill on [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/139).
+
+So plan on the normal schedule: clocks fall back on November 7, 2027, and spring forward again on March 12, 2028. If the law changes, this page will be updated.
+
+## 5 things to do before the clocks change
+
+1. Check your alarms. A 6:30 AM alarm still rings at 6:30 AM, but your body may feel like it is 5:30 AM for a few days.
+1. Confirm early Sunday plans. Anything scheduled between 1:00 and 2:00 AM on November 7 happens in a repeated hour. Night-shift workers should confirm which hour their shift uses.
+1. Fix manual clocks on Sunday morning. Oven, microwave, wall clocks, thermostats, and car dashboards are the usual ones left behind.
+1. Check recurring calendar events. Meetings with people in Arizona, Hawaii, or Europe shift by an hour relative to you after November 7.
+1. Use the extra hour. It is the one 25-hour day of the year. Sleep in, or take a walk in the earlier morning light.
+
+## Sleep and the fall back
+
+The fall back is the easier of the two clock changes because it gives you an hour instead of taking one away. Even so, the earlier darkness in the evening can throw off sleep for a few days while your body clock adjusts.
+
+The CDC notes that the spring change, when an hour is lost, is the one linked to shortened sleep and higher health and safety risks. For both changes, the advice is the same: keep a regular sleep and wake time, get morning light, and aim for at least 7 hours of sleep a night. Read the [CDC guidance on adapting to daylight saving time](https://www.cdc.gov/niosh/bulletin/2022/time-change.html).
 
 <img src="{{ '/assets/images/dst-end-sunrise.webp' | relative_url }}" alt="An early autumn sunrise over a farm field on the morning the clocks go back" width="1200" height="630" loading="lazy">
 
-## 5 things to do before the clock changes
+## Counting down to November 7, 2027
 
-1. **Check recurring alarms.** A 6:30 AM weekday alarm still rings at 6:30 AM, but your body will feel like it is 5:30 for a few days.
-2. **Confirm Sunday appointments.** Anything scheduled for the early hours of November 7 exists in a duplicated hour. If you have a 1:30 AM commitment (night-shift workers, this means you), clarify which 1:30 with the other party.
-3. **Fix the manual clocks.** Oven, microwave, car, wall clocks, thermostats. Do it Sunday morning with coffee, not Monday in a rush.
-4. **Check your car clock against your phone** after the change. Many car dashboards do not update themselves, so compare them on Sunday morning.
-5. **Use the extra hour well.** It is the one day of the year with 25 hours. Go for a walk in the new morning light, or just enjoy the sleep.
+Want to know exactly how long is left until the clocks go back? Put November 7, 2027, 2:00 AM into the [Countdown Timer]({{ '/countdown-timer/' | relative_url }}) and it will count down the days, hours, and minutes for you. It is handy for shift planners and anyone coordinating the change across time zones.
 
-## Sleep and health: the fall back is the easier change
+## Frequently Asked Questions
 
-The fall back is the gentler of the two clock changes, because it gives you an extra hour instead of taking one away. Even so, the shift in light and time can disrupt sleep and circadian rhythms for a few days: mornings get light earlier, evenings go dark earlier, and the body needs about a week to adjust. The measured risks sit with the spring change, where the CDC notes evidence of shortened sleep and adverse health and safety effects, including up to a 30% higher risk of heart attacks and a 6% rise in fatal traffic accidents, with the highest risk in the morning. The same advice covers both changes: keep a regular sleep and wake time, get morning light, and aim for at least 7 hours of sleep a night, the amount the CDC recommends for adults. Read the CDC guidance on [adapting to daylight saving time](https://www.cdc.gov/niosh/bulletin/2022/time-change.html).
+**When does daylight saving time end in 2027?**
 
-## Counting down to the switch
+Daylight saving time ends on Sunday, November 7, 2027, at 2:00 AM local time. Clocks fall back one hour to 1:00 AM, and standard time returns for the winter.
 
-Want to see exactly how much time is left? Drop November 7, 2027, 2:00 AM into our [Countdown Timer]({{ '/countdown-timer/' | relative_url }}) and watch the days tick down. Handy for shift planners and anyone coordinating the change across time zones.
+**Do we gain or lose an hour when daylight saving time ends?**
 
-## FAQ
+You gain an hour. Clocks go back from 2:00 AM to 1:00 AM, so November 7, 2027 is a 25-hour day and you get an extra hour of sleep.
+
+**Which states do not observe daylight saving time?**
+
+Hawaii and Arizona stay on standard time all year, except the Navajo Nation in northeastern Arizona, which does observe it. American Samoa, Guam, the Northern Mariana Islands, Puerto Rico, and the US Virgin Islands also skip it.
+
+**When does daylight saving time start again after November 2027?**
+
+Clocks spring forward on Sunday, March 12, 2028, at 2:00 AM local time, when 2:00 AM jumps ahead to 3:00 AM.
+
+**Is daylight saving time ending permanently?**
+
+No. The Sunshine Protection Act passed the House on July 14, 2026, but the Senate has not voted on it and it is not law. The normal March and November clock changes still apply.
 
 **Why do we still change the clocks?**
 
-The US has observed daylight saving under the Uniform Time Act of 1966, with the current March-to-November schedule set by the Energy Policy Act of 2005. The House passed the Sunshine Protection Act (H.R. 139) on July 14, 2026 (308 to 117), but the Senate has not voted and it is not law, so the twice-yearly clock change still applies under current law. See the bill on [Congress.gov](https://www.congress.gov/bill/119th-congress/house-bill/139).
+The United States has observed daylight saving time under the Uniform Time Act of 1966, with the current second Sunday in March to first Sunday in November schedule set by the Energy Policy Act of 2005. That schedule stays in place until Congress changes the law.
 
 ## Related guides
 
-- [When Does Daylight Saving Time Start in 2027?]({{ '/blog/when-does-daylight-saving-time-start-2027/' | relative_url }})
 - [Time Zones Explained]({{ '/blog/time-zones-explained/' | relative_url }})
 - [AM/PM vs 24-Hour Clock]({{ '/blog/am-pm-vs-24-hour-clock/' | relative_url }})
-- [How Many Days Are in a Year?]({{ '/blog/how-many-days-in-a-year/' | relative_url }})
 
 </div>
