@@ -1,9 +1,9 @@
 ---
 layout: post
-title: How Many Days Are in a Year? 365 vs 366 Explained
+title: "How Many Days Are in a Year?"
 slug: how-many-days-in-a-year
 date: '2026-10-24'
-last_modified_at: 2026-12-07
+last_modified_at: '2026-12-29'
 status: Published
 author: Daniel Carter
 category: Calendar
@@ -11,156 +11,175 @@ tags:
 - days in a year
 - leap year
 - calendar
+
 primary_keyword: how many days in a year
 secondary_keywords:
+- 365 or 366 days in a year
 - days in each month
-- 365 or 366 days
-meta_title: How Many Days Are in a Year? 365 vs 366 Days
-meta_description: Is it 365 or 366 days in a year? Learn when each applies, how leap years decide it, and why the answer matters for age and date math.
-excerpt: Is it 365 or 366 days in a year? Learn when each applies, how leap years decide it, and why the answer matters for age and date math.
+- hours in a year
+- weeks in a year
+- minutes in a year
+
+meta_title: "How Many Days Are in a Year? 365 vs. 366 Days"
+meta_description: "A common year has 365 days and a leap year has 366. See month lengths, weeks, hours, minutes and seconds with accurate calendar examples."
+excerpt: "A common year has 365 days and a leap year has 366. See month lengths, weeks, hours, minutes and seconds with accurate calendar examples."
 featured_image: /assets/images/how-many-days-in-a-year.webp
-image_alt: Two calendar pages side by side, one for a 365-day common year and one for a 366-day leap year with February 29 marked
+image_alt: "Two calendar pages side by side, one for a 365-day common year and one for a 366-day leap year with February 29 marked"
 read_time: 5 min read
-faqs_raw: 'How many days are in 2026?
+faqs_raw: 'How many days are in 2027?
 
-  2026 has 365 days. It is a common year because 2026 does not divide evenly by 4, so February 2026 has 28 days.
-
-  ---
-
-  How many weeks are in a year?
-
-  A common year has 52 weeks and 1 extra day, since 52 times 7 is 364. A leap year has 52 weeks and 2 extra days. Under the ISO week system, most years have 52 weeks, but a year has 53 ISO weeks when it starts on a Thursday, as 2026 does, or when a leap year starts on a Wednesday, as 2020 did.
+  There are 365 calendar days. February has 28 days.
 
   ---
 
-  How many days are in August?
+  How many days are in 2028?
 
-  August has 31 days, in every year. It is one of the seven 31-day months: January, March, May, July, August, October and December.'
+  There are 366 days, including February 29.
+
+  ---
+
+  Is a year 365.25 days?
+
+  Not as a single Gregorian calendar year. The calendar uses whole days. The figure 365.25 is a rough average based on adding one day every four years without the century corrections.
+
+  ---
+
+  How many months have 31 days?
+
+  Seven: January, March, May, July, August, October and December.
+
+  ---
+
+  Does a leap year add another week?
+
+  No. It adds one day to a common year''s length, giving 52 complete weeks and two extra days.'
 permalink: /blog/how-many-days-in-a-year/
+
 tool_url: /date-difference-calculator/
 tool_name: Date Difference Calculator
 ---
 
 <div class="prose" markdown="1">
 
-**Short answer:** [a common year](https://www.timeanddate.com/date/common-year.html) has 365 days, and a leap year has 366.
+A common Gregorian calendar year has 365 days. A leap year has 366 days because February contains an extra date, February 29. The year 2026 is a common year, as is 2027. The next leap year is 2028.
 
-## When each applies
+The difference of one day changes the total number of calendar weeks and the duration of a year when expressed in fixed 24-hour days.
 
-Most years have 365 days. Leap years, which occur roughly every four years, add February 29 for a total of 366. The most recent leap years were 2020 and 2024. The next one is 2028.
+## Days, Weeks, Hours, Minutes and Seconds in a Year
 
-The full rule: [a year is a leap year if divisible by 4](https://www.timeanddate.com/date/leapyear.html), except century years, which must also be divisible by 400. That is why 2000 was a leap year but 1900 was not. Check any year with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}).
+| **Unit** | **Common year** | **Leap year** |
+|---|---|---|
+| Days | 365 | 366 |
+| Complete weeks plus days | 52 weeks + 1 day | 52 weeks + 2 days |
+| Hours (24 per day) | 8,760 | 8,784 |
+| Minutes (60 per hour) | 525,600 | 527,040 |
+| Seconds (60 per minute) | 31,536,000 | 31,622,400 |
+
+The hour, minute and second totals assume every day contains exactly 24 hours. They are useful for unit conversion. Changes in UTC offset and leap-second handling can affect actual elapsed durations between local timestamps.
+
+## How Many Days Are in Each Month?
+
+Seven months have 31 days, four months have 30, and February has 28 or 29.
+
+| **Month** | **Common year** | **Leap year** |
+|---|---|---|
+| January | 31 | 31 |
+| February | 28 | 29 |
+| March | 31 | 31 |
+| April | 30 | 30 |
+| May | 31 | 31 |
+| June | 30 | 30 |
+| July | 31 | 31 |
+| August | 31 | 31 |
+| September | 30 | 30 |
+| October | 31 | 31 |
+| November | 30 | 30 |
+| December | 31 | 31 |
+| Total | 365 | 366 |
+
+To check the common-year total, calculate seven times 31 (217), four times 30 (120), and add 28. The sum is 365. In a leap year add one more date.
 
 <img src="{{ '/assets/images/how-many-days-in-a-year-months.webp' | relative_url }}" alt="A ribbon timeline divided into twelve segments representing the twelve months of a year" width="1200" height="630" loading="lazy">
 
-## How many days in each year, 2024 to 2030
+## Why Isn't Every Year Exactly 365 Days?
 
-| Year | Days | Leap year? |
-|---|---|---|
-| 2024 | 366 | Yes |
-| 2025 | 365 | No |
-| 2026 | 365 | No |
-| 2027 | 365 | No |
-| 2028 | 366 | Yes |
-| 2029 | 365 | No |
-| 2030 | 365 | No |
+The calendar approximates the cycle of the seasons, which takes about 365.2422 days according to the [US Naval Observatory](https://aa.usno.navy.mil/faq/leap_years). Gregorian leap years add a date to keep the calendar from drifting too far away from the seasons.
 
-## 366 days in a year
+The Gregorian rule generally adds February 29 in years divisible by four. It excludes century years unless they are divisible by 400. Learn the full rule in [what is a leap year?]({{ '/blog/what-is-a-leap-year/' | relative_url }}).
 
-**Short answer:** a year has 366 days only when it is a leap year. A leap year adds February 29, so February has 29 days instead of 28 and the year total rises from 365 to 366. A common year has 365 days.
-
-Years have 366 days because Earth takes about 365.2422 days to orbit the Sun. Adding one day roughly every four years keeps the calendar in step with the seasons. A year is a leap year if it divides evenly by 4, except century years, which must also divide by 400. Check any year with the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}).
-
-| Year | Days | Type |
-|---|---|---|
-| 2024 | 366 | Leap year |
-| 2025 | 365 | Common year |
-| 2026 | 365 | Common year |
-| 2027 | 365 | Common year |
-| 2028 | 366 | Leap year |
-| 2032 | 366 | Leap year |
-
-2028 is the next year with 366 days. For the full list and what February 29 means for birthdays, see [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }}).
-
-### 366 days contract
-
-A "366 days contract" means a contract period of 366 days, which is one leap year in length. It does not mean one calendar year in every case, because a calendar year is 365 days unless it is a leap year.
-
-How a 366-day span works depends on whether it covers a February 29. A 366-day span that starts on January 1, 2028 ends on January 1, 2029, the same calendar date one year later, because the span covers February 29, 2028. A 366-day span that starts after February 29, for example March 1, 2028, ends on March 2, 2029, one day later than the same calendar date, because that span covers no February 29.
-
-Worked example: a contract starting February 29, 2028 runs 366 days to March 1, 2029, not February 28, 2029. February 28, 2029 is only 365 days after February 29, 2028, because 2029 is not a leap year and has no February 29. So when a 366-day contract starts on February 29 itself, the end date falls one day past the February 28 anniversary.
-
-## How many days into the year are we?
-
-This is the question people ask mid-year: how many days into the year are we, or in other words, how many days are we in the year. Count the days from January 1 to the date you want. For example, on November 22, 2026, the day number is 326, which means 325 days have already passed and 39 days are left in the year. 2026 has 365 days, so day 326 is about 89.3 percent of the way through.
-
-To find the day number for any date, enter January 1 of that year and your date in the [Date Difference Calculator]({{ '/date-difference-calculator/' | relative_url }}) and add 1 to the result, because the calculator counts the gap between the two dates and January 1 itself is day 1.
-
-## ISO weeks: 52 or 53?
-
-A calendar year is not a whole number of weeks, so the count depends on which week system is used. Find the current week with the [Week Number Calculator]({{ '/week-number-calculator/' | relative_url }}).
-
-## Days in each month
-
-| Month | Days |
-|---|---|
-| January | 31 |
-| February | 28 (29 in leap years) |
-| March | 31 |
-| April | 30 |
-| May | 31 |
-| June | 30 |
-| July | 31 |
-| August | 31 |
-| September | 30 |
-| October | 31 |
-| November | 30 |
-| December | 31 |
-
-A classic memory aid is the knuckle trick. Make a fist and count the months across your knuckles, starting with January on the first knuckle. Every month that lands on a knuckle has 31 days; every month in a valley has 30, except February. It works because the 31-day months genuinely alternate that way, with July and August as the one place two knuckles sit side by side.
-
-## The century rule in one line
-
-The "divisible by 400" exception keeps the average year at 365.2425 days: 2000 had a February 29, but 2100, 2200, and 2300 will not. If you are computing spans that cross 2100, those missing leap days change the total. The full rules, with the 1900 vs 2000 proof, are in [what is a leap year]({{ '/blog/what-is-a-leap-year/' | relative_url }}).
+Over the 400-year Gregorian cycle, 303 years contain 365 days and 97 contain 366. The average is 365.2425 calendar days. This average is not the length of any single calendar year.
 
 <img src="{{ '/assets/images/how-many-days-in-a-year-seasons.webp' | relative_url }}" alt="A wheel showing the four seasons of a year: spring blossoms, summer sun, autumn leaves and winter snow" width="1200" height="630" loading="lazy">
 
-## Why the answer is not exactly 365.25
+## Year Lengths from 2026 to 2032
 
-Note the two numbers: 365.25 days is the Julian average, one leap day every four years, not the measured orbit. The measured tropical year is 365.2422 days. The leap year system (adding a day every 4 years, skipping most century years) averages the calendar year to 365.2425 days, astonishingly close to reality. The leftover drift amounts to about one day every 3,000 years.
+| **Year** | **Days** | **Type** |
+|---|---|---|
+| 2026 | 365 | Common |
+| 2027 | 365 | Common |
+| 2028 | 366 | Leap |
+| 2029 | 365 | Common |
+| 2030 | 365 | Common |
+| 2031 | 365 | Common |
+| 2032 | 366 | Leap |
 
-## When the difference matters
+Use the [Leap Year Calculator]({{ '/leap-year-calculator/' | relative_url }}) to check a particular year.
 
-- **Age calculations:** total days lived changes depending on how many leap days fall in your lifetime.
-- **Contracts and interest:** a 366-day year shifts daily-rate math slightly.
-- **Anniversaries:** events anchored to February 29 need a rule for non-leap years.
-- **Loan and savings interest:** banks often compute daily interest as the annual rate divided by 365, even in leap years (the "actual/365" convention), while others use 366. On a large balance, that one-day difference is real money.
-- **Subscriptions and warranties:** a one-year subscription bought on March 1, 2023 ends March 1, 2024, which spans 366 days because it includes February 29, 2024. Bought March 1, 2024, the same "one year" is 365 days.
-- **Payroll:** salaried staff paid monthly earn the same per month either way, but daily-rate contractors working through a leap year log one extra billable day if they work February 29.
+## Is a Year Exactly 52 Weeks?
 
-Our [Age Calculator]({{ '/age-calculator/' | relative_url }}) counts every leap day in your lifetime automatically.
+No. Fifty-two weeks contain 364 days. A common year has one additional day and a leap year has two. This explains why January 1 can fall on a different weekday in the next year.
 
-## A year is not always 365 or 366 days
+ISO weeks start on Monday, and week 1 contains January 4. Some ISO week-numbering years contain 53 weeks even though the Gregorian year contains only 52 complete seven-day intervals plus extra dates. Use the [Week Number Calculator]({{ '/week-number-calculator/' | relative_url }}) to check the ISO week of a date.
 
-Astronomers use several different "years." The tropical year (365.2422 days) is what the calendar tracks. The sidereal year (365.2564 days) measures one full orbit relative to the stars. A lunar year, 12 lunar months, is about 354 days, which is why lunar calendars drift about 11 days a year against the Gregorian calendar. And calendar history has oddities: when Britain adopted the Gregorian calendar in 1752, the year had only 355 days because 11 days were skipped outright. For every modern calculation, though, the answer stays 365 or 366.
+## One Calendar Year vs. 365 Days
 
-## FAQ
+Adding one calendar year and adding 365 days can produce different dates. If you start on January 1, 2028, adding 365 days reaches December 31, 2028. Adding one calendar year reaches January 1, 2029, because 2028 contains February 29.
 
-**How many days are in 2026?**
+For anniversaries on February 29, the destination year may not contain the same month-and-day combination. Different calendar applications can use different conventions. Confirm the chosen rule if the result will affect a deadline.
 
-2026 has 365 days. It is a common year because 2026 does not divide evenly by 4, so February 2026 has 28 days.
+You can compare fixed day and calendar-year offsets using the [Days From Today Calculator]({{ '/days-from-today-calculator/' | relative_url }}). Its year-offset method clamps an unavailable day to the last day of the destination month.
 
-**How many weeks are in a year?**
+## How Many Working Days Are in a Year?
 
-A common year has 52 weeks and 1 extra day, since 52 times 7 is 364. A leap year has 52 weeks and 2 extra days. Under the ISO week system, most years have 52 weeks, but a year has 53 ISO weeks when it starts on a Thursday, as 2026 does, or when a leap year starts on a Wednesday, as 2020 did.
+The calendar total includes Saturdays, Sundays and public holidays. A Monday-through-Friday schedule typically has 260, 261 or 262 weekdays in a calendar year, depending on weekday alignment and whether the year is a leap year.
 
-**How many days are in August?**
+Subtract observed holidays and other nonworking dates only after identifying the weekdays. For a complete annual breakdown, see [how many work days in a year]({{ '/blog/how-many-work-days-in-a-year/' | relative_url }}).
 
-August has 31 days, in every year. It is one of the seven 31-day months: January, March, May, July, August, October and December.
+## How to Calculate the Length of a Year
+
+Subtract January 1 of the selected year from January 1 of the following year. The starting date is day zero. In Excel, if A2 contains a supported year:
+
+=DATE(A2+1,1,1)-DATE(A2,1,1)
+
+The result for 2026 is 365 and for 2028 it is 366. Excel's date system has historical limitations, so use the Gregorian rule directly for years outside its reliable date range.
+
+To find the number of dates remaining in the current year rather than its full length, see [how many days are left in the year]({{ '/blog/how-many-days-left-in-the-year/' | relative_url }}).
+
+## Frequently Asked Questions
+
+**How many days are in 2027?**
+
+There are 365 calendar days. February has 28 days.
+
+**How many days are in 2028?**
+
+There are 366 days, including February 29.
+
+**Is a year 365.25 days?**
+
+Not as a single Gregorian calendar year. The calendar uses whole days. The figure 365.25 is a rough average based on adding one day every four years without the century corrections.
+
+**How many months have 31 days?**
+
+Seven: January, March, May, July, August, October and December.
+
+**Does a leap year add another week?**
+
+No. It adds one day to a common year's length, giving 52 complete weeks and two extra days.
 
 ## Related guides
 
-- [What Is a Leap Year?]({{ '/blog/what-is-a-leap-year/' | relative_url }})
-- [How to Calculate Your Exact Age]({{ '/blog/how-to-calculate-age/' | relative_url }})
+- [Is 2028 a Leap Year?]({{ '/blog/is-2028-a-leap-year/' | relative_url }})
+- [How to Count Days Between Two Dates]({{ '/blog/how-to-count-days-between-dates/' | relative_url }})
 
 </div>
