@@ -3,7 +3,7 @@ layout: post
 title: How Many Days Are Left in the Year?
 slug: how-many-days-left-in-the-year
 date: '2026-11-18'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -61,7 +61,7 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-As of Friday, December 18, 2026, there are 13 calendar days left in the year after today, or 14 if you include today. December 18 is day 352 of 365. There is one full week and six extra days remaining after today, and 96.2% of the year was complete at the start of December 18.
+The live count below shows exactly how many calendar days are left in the current year, counted from today to December 31. It excludes today, so add one if you want to include today in your own count.
 
 Use the current-year figures below to see how much time is still available for deadlines, appointments, or personal goals. The main days-left count stops on December 31 and excludes today.
 
