@@ -150,7 +150,7 @@ You can celebrate on February 28 or another date if you prefer. The March 1 rule
 
 Your golden birthday is the birthday on which your age matches the day of the month you were born. If you were born on the 25th, your golden birthday is when you turn 25.
 
-For example, someone born on December 25, 2001, has their golden birthday on Friday, December 25, 2026. The calculator identifies whether the golden birthday is upcoming or has passed. A person born on February 29 reaches age 29 in a common year, so their golden birthday falls on March 1 under this calculator's convention.
+For example, someone born on December 25, 2001, has their golden birthday on Friday, December 25, 2026. The calculator identifies whether the golden birthday is upcoming or has passed. A person born on February 29 reaches age 29 in a common year, so their golden birthday falls on March 1 under this calculator's convention. Read [what a golden birthday is]({{ '/blog/what-is-a-golden-birthday/' | relative_url }}) for the full chart by birth day.
 
 ## Count Down to a Milestone Birthday
 
