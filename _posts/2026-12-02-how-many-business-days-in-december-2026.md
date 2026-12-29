@@ -3,7 +3,7 @@ layout: post
 title: How Many Business Days Are in December 2026?
 slug: how-many-business-days-in-december-2026
 date: '2026-12-02'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Business Days
@@ -64,7 +64,7 @@ tool_name: Business Days Calculator
 
 December 2026 has 23 weekdays, eight weekend days, and 22 standard US business days after excluding Christmas Day on Friday, December 25. A special federal executive order also closes covered executive departments and agencies on Thursday, December 24, subject to exceptions. For workers affected by both closures, the December count is 21 working days.
 
-As of December 18, 2026, there are 8 standard US business days remaining after today. If the additional December 24 closure applies to you, there are 7. Here is the complete month breakdown and how to adjust the calculation for your own schedule.
+The live count below shows how many standard US business days are left in December 2026, including today and after today. If the additional December 24 closure applies to you, subtract one more day. Here is the complete month breakdown and how to adjust the calculation for your own schedule.
 
 <p id="dec-business-live-count" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live count...</strong></p>
 
