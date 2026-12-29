@@ -3,7 +3,7 @@ layout: post
 title: How Many Days Until New Year?
 slug: how-many-days-until-new-year
 date: '2026-11-17'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -61,7 +61,7 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-New Year's Day 2027 falls on Friday, January 1. As of Friday, December 18, 2026, there are 14 calendar days until New Year, equal to 2 weeks. The live countdown below shows the time until midnight in your local time zone.
+New Year's Day 2027 falls on Friday, January 1. The live countdown below shows exactly how many calendar days are left from today, and the time until midnight in your local time zone.
 
 ## Live New Year Countdown
 
