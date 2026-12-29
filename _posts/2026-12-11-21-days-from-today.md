@@ -3,7 +3,7 @@ layout: post
 title: 21 Days From Today
 slug: 21-days-from-today
 date: '2026-12-11'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Date Arithmetic
@@ -61,7 +61,7 @@ tool_name: Days From Today Calculator
 
 <div class="prose" markdown="1">
 
-21 days from December 18, 2026 is Friday, January 8, 2027. That is 3 weeks from the starting date. Today's date is day zero, so tomorrow counts as day one. The result includes Saturdays, Sundays and holidays.
+21 days from today is exactly 3 weeks from the starting date. The live answer below gives the date for today. Today's date is day zero, so tomorrow counts as day one. The result includes Saturdays, Sundays and holidays.
 
 <p id="live-21-days" class="result-note" style="text-align:center" aria-live="polite"><strong>Loading live answer...</strong></p>
 
