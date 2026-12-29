@@ -3,7 +3,7 @@ layout: post
 title: How Many Days Until Thanksgiving?
 slug: how-many-days-until-thanksgiving
 date: '2026-11-20'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -60,7 +60,7 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-The next US Thanksgiving Day is Thursday, November 25, 2027. As of December 18, 2026, there are 342 calendar days until Thanksgiving, or 48 weeks and 6 days. The countdown uses your local date and excludes today.
+US Thanksgiving Day falls on the fourth Thursday of November. In 2027 that is Thursday, November 25. The live countdown below shows exactly how many calendar days are left from today. It uses your local date and excludes today.
 
 ## Live Thanksgiving Countdown
 
