@@ -3,7 +3,7 @@ layout: post
 title: How Many Days Until Christmas?
 slug: how-many-days-until-christmas
 date: '2026-11-12'
-last_modified_at: '2026-12-18'
+last_modified_at: 2026-12-29
 status: Published
 author: Daniel Carter
 category: Countdowns
@@ -64,7 +64,7 @@ tool_name: Countdown Timer
 
 <div class="prose" markdown="1">
 
-As of December 18, 2026, there are 7 days until Christmas, or 1 week. Christmas Day is Friday, December 25, 2026. The countdown below updates using your local date and time.
+Christmas Day is December 25. In 2026 it falls on a Friday. The live countdown below shows exactly how many days are left from today, using your local date and time.
 
 Whether you're counting sleeps with your family or working out how many days you have to finish your holiday preparations, the live figures below help you choose the right count.
 
